@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T11:16:23.235080+00:00",
+ "updated": "2026-11-28T19:27:36.045755+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -63,6 +63,46 @@
   }
  ],
  "articles": [
+  {
+   "title": "Can a Language Model Write Like an Economist?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html?utm_source=rss&utm_medium=rss&utm_campaign=can-a-language-model-write-like-an-economist",
+   "excerpt": "In most comparisons against economists’ prose, outside judges told them apart even with detailed rules and examples. On one rented GPU we fine-tuned an open model without explicit rules on 5,267 pairs of drafts and…",
+   "date": "2026-11-28T19:24:06+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Saturday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-588",
+   "excerpt": "1. When the Great Stagnation ended. Me from 2020. 2. How history’s great minds architecht their days. 3. Is regulating robots the key? 4. “Not merely another scriptural portal—an original, end-to-end verse-by-verse…",
+   "date": "2026-11-28T15:29:06+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Being scammed is 'such a challenge to overcome'",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Ollie Griggs says he was scammed two years ago when someone phoned him pretending to be from a bank.",
+   "date": "2026-11-28T15:05:00+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Christmas market 'absolutely vital' for businesses",
+   "link": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The Truro market began on 21 November.",
+   "date": "2026-11-28T12:09:09+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Poundland closure 'big loss' for former mining town",
+   "link": "https://www.bbc.co.uk/news/videos/ckvg20jj2r1po?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Shoppers and staff reflect on the possible closure of the Poundland store in Camborne.",
+   "date": "2026-11-28T12:07:08+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
   {
    "title": "Butcher blames costs for closure after 127 years",
    "link": "https://www.bbc.co.uk/news/articles/cqe9k3m9mvexo?at_medium=RSS&at_campaign=rss",
@@ -152,14 +192,6 @@
    "topic": "Business"
   },
   {
-   "title": "The food bank helping pet owners with rising bills",
-   "link": "https://www.bbc.co.uk/news/articles/c623jgz7zmg8o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "RSPCA hands out food, vet vouchers, cat litter and toys to pet owners struggling with bills.",
-   "date": "2026-11-27T06:11:13+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "My podcast with Hasan",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/11/my-podcast-with-hasan.html?utm_source=rss&utm_medium=rss&utm_campaign=my-podcast-with-hasan",
    "excerpt": "Excellent questions, mostly fresh material, and interesting throughout. Here is the basic info: Watch on Substack or YouTube Listen on Apple Podcasts or Spotify Read the full transcript on Substack Here is one excerpt:…",
@@ -188,22 +220,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss",
    "excerpt": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
    "date": "2026-11-27T00:02:19+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "UK to pay 'participation' fee to deliver EU deals",
-   "link": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Details of the contribution towards EU running costs have been revealed in new legal documents.",
-   "date": "2026-11-26T23:17:12+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Asia made a big AI bet on Nvidia. What happens now?",
-   "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
-   "date": "2026-11-26T23:08:12+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -278,22 +294,6 @@
    "date": "2026-11-25T19:49:25+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
-  },
-  {
-   "title": "AI in research",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/ai-in-research.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-in-research",
-   "excerpt": "We found that recent frontier models are now consistently proposing research designs that human and LLM graders alike judge more compelling than what the very top expert in the field has been developing. Yet these…",
-   "date": "2026-11-25T18:51:23+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Wednesday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/wednesday-assorted-links-581.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-581",
-   "excerpt": "1. Macrohistory in six facts. 2. Patrick Collison on Tocqueville. 3. The minimum wage: current vs. lifetime perspectives. By Francisco Libano-Monteiro, on the economics job market from LSE. 4. Kurt Rosenwinkel, Ruby My…",
-   "date": "2026-11-25T17:20:25+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
