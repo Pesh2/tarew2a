@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:24:11.758983+00:00",
+ "updated": "2026-11-29T19:50:46.460273+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,12 +64,36 @@
  ],
  "articles": [
   {
-   "title": "Table for one: Why my self-care treat is a fancy meal on my own",
+   "title": "First blood drawn",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/first-blood-drawn.html?utm_source=rss&utm_medium=rss&utm_campaign=first-blood-drawn",
+   "excerpt": "The move 31…Qd2 was a major error by Gukesh, who had played extremely well in all of the games and indeed in pretty much all of the moves up until then. You can see the whole game here. Sindarov is now a full point up,…",
+   "date": "2026-11-29T18:27:51+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Sunday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/sunday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-592",
+   "excerpt": "1. Is Noeri Hayekian plural intelligence? 2. Analyzing Apollo 12 UAP data. And here is a toolkit for UAP video analysis. 3. On the Stanford Encyclopedia of Philosophy. 4. Agentic spending on Black Friday is up. 5. GPT…",
+   "date": "2026-11-29T16:31:16+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Why solo dining is a rising self-care trend",
    "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
    "excerpt": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
-   "date": "2026-11-29T10:42:17+00:00",
+   "date": "2026-11-29T14:37:52+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "Mike Love, RIP",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/mike-love-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=mike-love-rip",
+   "excerpt": "The post Mike Love, RIP appeared first on Marginal REVOLUTION .",
+   "date": "2026-11-29T13:08:18+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
   },
   {
    "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
@@ -168,6 +192,14 @@
    "topic": "Economy"
   },
   {
+   "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+   "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+   "excerpt": "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops.",
+   "date": "2026-11-28T01:12:28+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
    "title": "Friday assorted links",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-601",
    "excerpt": "1. Handbook of Blockchain and Society (open access). 2. Interview with Lars Peter Hansen. 3. A behavioral cost of living index, by Hubert Wu, on the job market from Oxford. 4. Cracking the Indus civilization script? 5.…",
@@ -224,42 +256,10 @@
    "topic": "Tech"
   },
   {
-   "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
-   "link": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Networks of plumbers and electricians are scamming people on a large scale, the BBC reveals.",
-   "date": "2026-11-27T00:58:49+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "HumanFish — Predicting Who Actually Wins a Human Chess Game",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/11/humanfish-predicting-who-actually-wins-a-human-chess-game.html?utm_source=rss&utm_medium=rss&utm_campaign=humanfish-predicting-who-actually-wins-a-human-chess-game",
    "excerpt": "The eval bar on a chess broadcast answers the wrong question. It tells you what happens if two 3600-Elo engines play perfectly with infinite time. What you actually want to know while watching humans play is: who is…",
    "date": "2026-11-26T19:29:17+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Thanksgiving assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/thanksgiving-assorted-links-6.html?utm_source=rss&utm_medium=rss&utm_campaign=thanksgiving-assorted-links-6",
-   "excerpt": "1. What is Rockabilly? (short video) 2. What is the plan to grow Chicago? 3. On Chinese clinical trials. 4. The economy is booming. 5. Seb Krier, on Pinker. 6. At least one attempt at asteroid deflection succeeded. 7.…",
-   "date": "2026-11-26T16:45:28+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "What we are grateful for",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/what-we-are-grateful-for.html?utm_source=rss&utm_medium=rss&utm_campaign=what-we-are-grateful-for",
-   "excerpt": "Here is The Free Press symposium. Here is an excerpt from my piece, which has a chance of turning out to be prescient by a day: Since I was born in 1962, what has been the biggest fundamental theoretical breakthrough?…",
-   "date": "2026-11-26T12:14:54+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Five Facts About Stablecoins",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/five-facts-about-stablecoins.html?utm_source=rss&utm_medium=rss&utm_campaign=five-facts-about-stablecoins",
-   "excerpt": "We document five facts about payment stablecoins using wallet-level blockchain data from 2020 to 2025. First, stablecoins serve as a transaction currency: onchain volume exceeds Bitcoin’s despite a much smaller supply,…",
-   "date": "2026-11-26T10:50:37+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
   },
