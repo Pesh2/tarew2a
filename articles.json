@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:50:46.460273+00:00",
+ "updated": "2026-11-30T02:23:44.253530+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -63,6 +63,38 @@
   }
  ],
  "articles": [
+  {
+   "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+   "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+   "date": "2026-11-30T00:02:13+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "What's a tax code? And why you should check yours",
+   "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Millions of people will receive their tax code digitally rather than through the post from February.",
+   "date": "2026-11-30T00:01:31+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "What's a tax code? And why you should check yours",
+   "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Millions of people will receive their tax code digitally rather than through the post from February.",
+   "date": "2026-11-30T00:01:31+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Egg production kills more animals than beef, pork, and lamb combined",
+   "link": "https://ourworldindata.org/egg-production-kills-more-animals-than-beef-pork-and-lamb-combined",
+   "excerpt": "Technology now offers us the opportunity to prevent billions of these deaths.",
+   "date": "2026-11-30T00:00:00+00:00",
+   "source": "Our World in Data",
+   "topic": "Data"
+  },
   {
    "title": "First blood drawn",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/11/first-blood-drawn.html?utm_source=rss&utm_medium=rss&utm_campaign=first-blood-drawn",
@@ -160,14 +192,6 @@
    "topic": "Economy"
   },
   {
-   "title": "Being scammed is 'such a challenge to overcome'",
-   "link": "https://www.bbc.co.uk/news/articles/c6vg2n8px3rko?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Ollie Griggs says he was scammed two years ago when someone phoned him pretending to be from a bank.",
-   "date": "2026-11-28T15:05:00+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Christmas market 'absolutely vital' for businesses",
    "link": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss",
    "excerpt": "The Truro market began on 21 November.",
@@ -208,14 +232,6 @@
    "topic": "Economy"
   },
   {
-   "title": "Will new energy fixes cost more in January?",
-   "link": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
-   "date": "2026-11-27T16:05:32+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "India is on the Move",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/11/india-is-on-the-move.html?utm_source=rss&utm_medium=rss&utm_campaign=india-is-on-the-move",
    "excerpt": "When people talk about India’s economy, they almost always compare it negatively with China’s, it has not industrialized as fast, its bureaucracy is still maddening, its cities are still choked with traffic and smog.…",
@@ -230,14 +246,6 @@
    "date": "2026-11-27T09:01:02+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "How much is your rent in Birmingham?",
-   "link": "https://www.bbc.co.uk/news/videos/ckg5r02mqp4no?at_medium=RSS&at_campaign=rss",
-   "excerpt": "We ask people in the UK's second biggest how much they pay for their homes.",
-   "date": "2026-11-27T06:11:32+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "My podcast with Hasan",
@@ -732,14 +740,6 @@
    "link": "https://ourworldindata.org/a-never-ending-childhood-of-malaria",
    "excerpt": "How often do people in high-burden areas get malaria? Studies suggest that many children can experience five or more malaria infections a year.",
    "date": "2026-09-07T00:00:00+00:00",
-   "source": "Our World in Data",
-   "topic": "Data"
-  },
-  {
-   "title": "Beef production in Brazil has been the largest driver of global deforestation in recent decades",
-   "link": "https://ourworldindata.org/beef-production-in-brazil-has-been-the-largest-driver-of-global-deforestation-in-recent-decades",
-   "excerpt": "Most beef production in Brazil is to meet domestic rather than international demand.",
-   "date": "2026-08-31T00:00:00+00:00",
    "source": "Our World in Data",
    "topic": "Data"
   },
