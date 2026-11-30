@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:23:44.253530+00:00",
+ "updated": "2026-11-30T12:50:47.601757+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,33 +64,153 @@
  ],
  "articles": [
   {
-   "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
-   "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
-   "date": "2026-11-30T00:02:13+00:00",
+   "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+   "date": "2026-11-30T12:22:00+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "What's a tax code? And why you should check yours",
-   "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Millions of people will receive their tax code digitally rather than through the post from February.",
-   "date": "2026-11-30T00:01:31+00:00",
+   "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+   "date": "2026-11-30T12:22:00+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "What's a tax code? And why you should check yours",
-   "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Millions of people will receive their tax code digitally rather than through the post from February.",
-   "date": "2026-11-30T00:01:31+00:00",
+   "title": "Will Everything Be Cracked?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/will-everything-be-cracked.html?utm_source=rss&utm_medium=rss&utm_campaign=will-everything-be-cracked",
+   "excerpt": "From Andrew Curran: Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier…",
+   "date": "2026-11-30T12:12:45+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Some Scots in higher council tax bands to get £100 energy payment",
+   "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
+   "date": "2026-11-30T11:56:56+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "Some Scots in higher council tax bands to get £100 energy payment",
+   "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
+   "date": "2026-11-30T11:56:56+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+   "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+   "date": "2026-11-30T10:17:10+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Should I fix my energy bill? Four things to consider as prices soar",
+   "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+   "date": "2026-11-30T10:13:20+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Should I fix my energy bill? Four things to consider as prices soar",
+   "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+   "date": "2026-11-30T10:13:20+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Are you paying too much tax? Here's how to check",
+   "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Millions of people will receive their tax code digitally rather than through the post from February.",
+   "date": "2026-11-30T09:33:20+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Are you paying too much tax? Here's how to check",
+   "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Millions of people will receive their tax code digitally rather than through the post from February.",
+   "date": "2026-11-30T09:33:20+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
+   "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+   "date": "2026-11-30T09:30:36+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "CPI excluding energy commodities",
+   "link": "https://fred.stlouisfed.org/blog/2026/11/cpi-excluding-energy-commodities",
+   "excerpt": "The St. Louis Fed now publishes a version of CPI without energy commodities, to reduce the volatility in this price index.",
+   "date": "2026-11-30T08:00:00-06:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
+   "title": "Words of wisdom",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/words-of-wisdom-18.html?utm_source=rss&utm_medium=rss&utm_campaign=words-of-wisdom-18",
+   "excerpt": "IMO the way this is all playing out validates the idea that the best possible world is one or two leading US labs who are at the frontier can coordinate with industry and authorities around safety rather than Chinese…",
+   "date": "2026-11-30T07:34:59+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+   "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
+   "date": "2026-11-30T06:07:45+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "What I’ve been reading",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/what-ive-been-reading-299.html?utm_source=rss&utm_medium=rss&utm_campaign=what-ive-been-reading-299",
+   "excerpt": "Stephen H. Smith, Albion’s Glory: A Celebration of Twentieth Century English Composers. Do you wish to know which works by Herbert Howells to listen to and why? If so, this is the book for you. And yes that is I. Wasif…",
+   "date": "2026-11-30T06:07:24+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Warm hub expecting more users after energy bill rise",
+   "link": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Charity bosses say they expect user numbers to \"grow and grow\" as bills rise by 26% in January.",
+   "date": "2026-11-30T05:57:57+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "A new model helps AI and humans team up effectively",
+   "link": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
+   "excerpt": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
+   "date": "2026-11-30T00:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
   },
   {
    "title": "Egg production kills more animals than beef, pork, and lamb combined",
    "link": "https://ourworldindata.org/egg-production-kills-more-animals-than-beef-pork-and-lamb-combined",
    "excerpt": "Technology now offers us the opportunity to prevent billions of these deaths.",
+   "date": "2026-11-30T00:00:00+00:00",
+   "source": "Our World in Data",
+   "topic": "Data"
+  },
+  {
+   "title": "We’re hiring a Communications and Editorial Officer",
+   "link": "https://ourworldindata.org/were-hiring-a-communications-and-editorial-officer",
+   "excerpt": "We’re looking for a new colleague to help us communicate our work and make sure it reaches the people who need it.",
    "date": "2026-11-30T00:00:00+00:00",
    "source": "Our World in Data",
    "topic": "Data"
@@ -112,60 +232,12 @@
    "topic": "Economy"
   },
   {
-   "title": "Why solo dining is a rising self-care trend",
-   "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
-   "date": "2026-11-29T14:37:52+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Mike Love, RIP",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/11/mike-love-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=mike-love-rip",
    "excerpt": "The post Mike Love, RIP appeared first on Marginal REVOLUTION .",
    "date": "2026-11-29T13:08:18+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-   "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
-   "date": "2026-11-29T08:54:20+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-   "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
-   "date": "2026-11-29T08:54:20+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Independent shops pin hopes on Christmas events",
-   "link": "https://www.bbc.co.uk/news/articles/ckregvpv2de5o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Some traders in uphill Lincoln expect people to shop closer to Christmas due to financial pressures.",
-   "date": "2026-11-29T07:36:49+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "How to cut the cost of Christmas, from dinners to days out",
-   "link": "https://www.bbc.co.uk/news/articles/cqn70d8n50jxo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Three content creators from the West Midlands who post about budgeting online share their top tips.",
-   "date": "2026-11-29T07:08:06+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "What do people think of Translink's off-peak discount ending?",
-   "link": "https://www.bbc.co.uk/news/videos/cqly4vxekgpdo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "There will no longer be a 25% discount on fares after 09:30 due to financial pressures, Translink says.",
-   "date": "2026-11-29T06:50:21+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Can America grow its way out of debt?",
@@ -192,36 +264,12 @@
    "topic": "Economy"
   },
   {
-   "title": "Christmas market 'absolutely vital' for businesses",
-   "link": "https://www.bbc.co.uk/news/videos/cx1l0evzj54qo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The Truro market began on 21 November.",
-   "date": "2026-11-28T12:09:09+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Poundland closure 'big loss' for former mining town",
-   "link": "https://www.bbc.co.uk/news/videos/ckvg20jj2r1po?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Shoppers and staff reflect on the possible closure of the Poundland store in Camborne.",
-   "date": "2026-11-28T12:07:08+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Disempowerment vs. net disempowerment",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/11/disempowerment-vs-net-disempowerment.html?utm_source=rss&utm_medium=rss&utm_campaign=disempowerment-vs-net-disempowerment",
    "excerpt": "Here was my prompt: There are many discussions of “disempowerment” as a result of strong AI, and of whether humans “lose control” or agency. Do any of these discussions offer specific, detailed comparisons of how strong…",
    "date": "2026-11-28T06:02:07+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
-   "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
-   "excerpt": "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops.",
-   "date": "2026-11-28T01:12:28+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Friday assorted links",
@@ -240,36 +288,12 @@
    "topic": "Economy"
   },
   {
-   "title": "The mental illness theory of politics is modestly underrated",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/the-mental-illness-theory-of-politics-is-modestly-underrated.html?utm_source=rss&utm_medium=rss&utm_campaign=the-mental-illness-theory-of-politics-is-modestly-underrated",
-   "excerpt": "Using a large national panel dataset, we find that receiving counseling from mental health professionals decreases the likelihood of protesting in subsequent weeks by 34%–39%. Experimental results are broadly consistent…",
-   "date": "2026-11-27T09:01:02+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "My podcast with Hasan",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/my-podcast-with-hasan.html?utm_source=rss&utm_medium=rss&utm_campaign=my-podcast-with-hasan",
-   "excerpt": "Excellent questions, mostly fresh material, and interesting throughout. Here is the basic info: Watch on Substack or YouTube Listen on Apple Podcasts or Spotify Read the full transcript on Substack Here is one excerpt:…",
-   "date": "2026-11-27T05:58:24+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "Engineering antibiotics could expand the pool of new drug candidates",
    "link": "https://news.mit.edu/2026/engineering-antibiotics-could-expand-new-drug-candidates-pool-1127",
    "excerpt": "MIT researchers have found a way to make existing drug compounds safer for human cells, potentially making it easier to develop new antibiotics.",
    "date": "2026-11-27T05:00:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
-  },
-  {
-   "title": "HumanFish — Predicting Who Actually Wins a Human Chess Game",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/humanfish-predicting-who-actually-wins-a-human-chess-game.html?utm_source=rss&utm_medium=rss&utm_campaign=humanfish-predicting-who-actually-wins-a-human-chess-game",
-   "excerpt": "The eval bar on a chess broadcast answers the wrong question. It tells you what happens if two 3600-Elo engines play perfectly with infinite time. What you actually want to know while watching humans play is: who is…",
-   "date": "2026-11-26T19:29:17+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "How Wearables Can Turn Your Body Into a Dashboard",
@@ -476,14 +500,6 @@
    "link": "https://news.mit.edu/2026/tiny-superconducting-sandwich-could-help-computers-use-less-energy-1120",
    "excerpt": "MIT researchers combined superconducting and magnetic layers in a tiny device offering persistent memory and signal control for more energy-efficient computing.",
    "date": "2026-11-20T16:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "New approach enables physically consistent AI models of chaotic systems",
-   "link": "https://news.mit.edu/new-approach-enables-physically-consistent-ai-models-chaotic-systems-1120",
-   "excerpt": "Enforcing physics-based constraints prevents AI models from generating unreliable predictions for complex nonlinear systems in weather, climate, and turbulent flows.",
-   "date": "2026-11-20T15:00:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
   },
@@ -696,14 +712,6 @@
    "topic": "Data"
   },
   {
-   "title": "Is the Treasury convenience yield rebounding?",
-   "link": "https://fred.stlouisfed.org/blog/2026/10/Is-the-Treasury-convenience-yield-rebounding",
-   "excerpt": "The spread between AAA corporate bonds and Treasuries has widened since October 2025, suggesting a partial recovery in the Treasury convenience yield.",
-   "date": "2026-10-15T08:00:00-05:00",
-   "source": "FRED Blog",
-   "topic": "Economy"
-  },
-  {
    "title": "A 73% average decline in wildlife populations: an overview of the 2026 Living Planet Index report",
    "link": "https://ourworldindata.org/2026-lpi-update",
    "excerpt": "A guide to understanding the Living Planet Index and what it does and doesn’t mean.",
@@ -732,14 +740,6 @@
    "link": "https://ourworldindata.org/is-organic-farming-better-for-the-environment-than-conventional-farming",
    "excerpt": "Organic farming often wins when we compare impacts on one unit of land, but there is no clear winner when we look at impacts per unit of food production.",
    "date": "2026-09-14T00:00:00+00:00",
-   "source": "Our World in Data",
-   "topic": "Data"
-  },
-  {
-   "title": "A never-ending childhood of malaria",
-   "link": "https://ourworldindata.org/a-never-ending-childhood-of-malaria",
-   "excerpt": "How often do people in high-burden areas get malaria? Studies suggest that many children can experience five or more malaria infections a year.",
-   "date": "2026-09-07T00:00:00+00:00",
    "source": "Our World in Data",
    "topic": "Data"
   },
