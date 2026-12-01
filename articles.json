@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:50:47.601757+00:00",
+ "updated": "2026-12-01T05:24:31.464845+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,10 +64,122 @@
  ],
  "articles": [
   {
+   "title": "AI is about to expose you",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-about-to-expose-you.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-is-about-to-expose-you",
+   "excerpt": "That is the title and theme of my latest Free Press column, here is one excerpt: Many people are revealed by their AI usage not to be frauds but simply lazy. They use it to do their homework or work assignments, or to…",
+   "date": "2026-12-01T05:23:25+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
+   "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The scandal saw more than 900 sub-postmasters wrongly prosecuted due incorrect information provided by the Horizon computer system.",
+   "date": "2026-12-01T04:37:10+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "US issues rare warning over risks of doing business in China",
+   "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
+   "date": "2026-12-01T01:55:03+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+   "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+   "excerpt": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+   "date": "2026-12-01T00:04:39+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "New study improves error correction in quantum systems",
+   "link": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201",
+   "excerpt": "Researchers introduce SOGRAND, a faster, more accurate way to fix errors in long, complex quantum computations.",
+   "date": "2026-12-01T00:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "How to Build a Secure Password Generator with Python",
+   "link": "https://www.freecodecamp.org/news/how-to-build-a-secure-password-generator-with-python/",
+   "excerpt": "A while ago I decided to build a password generator just to practice some Python. I fired up the editor, put together a script with the random module, and it worked great: if you give it a length, it",
+   "date": "2026-11-30T23:06:53+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
+   "link": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
+   "date": "2026-11-30T18:40:42+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "East Midlands Railway to enter public ownership in May",
+   "link": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The transfer comes as part of the government's programme to move passenger rail services into public ownership.",
+   "date": "2026-11-30T18:28:22+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Monday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-588",
+   "excerpt": "1. “A study of classical concertgoers has revealed that over a quarter admit to “faking” their enjoyment of the music being performed. More than a third, meanwhile, admit to having willed a piece to end, and many even…",
+   "date": "2026-11-30T16:58:10+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Some Scots in higher council tax bands to get £100 energy payment",
+   "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
+   "date": "2026-11-30T16:04:08+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Some Scots in higher council tax bands to get £100 energy payment",
+   "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
+   "date": "2026-11-30T16:04:08+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
+   "link": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
+   "excerpt": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
+   "date": "2026-11-30T16:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Sound intuition",
+   "link": "https://news.mit.edu/2026/sound-intuition-how-we-infer-objects-create-sounds-1130",
+   "excerpt": "A rich intuition for the way sound works lets people infer what kinds of objects created the noises they hear, scientists report.",
+   "date": "2026-11-30T16:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Does Behavior Emerge From Beyond the Physical World?",
+   "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+   "excerpt": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems. The post Does Behavior Emerge From Beyond the Physical…",
+   "date": "2026-11-30T15:14:15+00:00",
+   "source": "Quanta Magazine",
+   "topic": "Math & Science"
+  },
+  {
    "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
    "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
    "excerpt": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-   "date": "2026-11-30T12:22:00+00:00",
+   "date": "2026-11-30T15:11:54+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -75,9 +187,17 @@
    "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
    "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
    "excerpt": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-   "date": "2026-11-30T12:22:00+00:00",
+   "date": "2026-11-30T15:11:54+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS",
+   "link": "https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs/",
+   "excerpt": "Authentication is one of those topics that seems like it would be simple. A user submits a username and password, the server verifies the credentials, and the application returns a token. But a secure",
+   "date": "2026-11-30T14:58:03+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
   },
   {
    "title": "Will Everything Be Cracked?",
@@ -86,22 +206,6 @@
    "date": "2026-11-30T12:12:45+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Some Scots in higher council tax bands to get £100 energy payment",
-   "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
-   "date": "2026-11-30T11:56:56+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Some Scots in higher council tax bands to get £100 energy payment",
-   "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
-   "date": "2026-11-30T11:56:56+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
@@ -128,30 +232,6 @@
    "topic": "Business"
   },
   {
-   "title": "Are you paying too much tax? Here's how to check",
-   "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Millions of people will receive their tax code digitally rather than through the post from February.",
-   "date": "2026-11-30T09:33:20+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Are you paying too much tax? Here's how to check",
-   "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Millions of people will receive their tax code digitally rather than through the post from February.",
-   "date": "2026-11-30T09:33:20+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "DWP deploys 600 extra staff with services still offline after cyber attack",
-   "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
-   "date": "2026-11-30T09:30:36+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "CPI excluding energy commodities",
    "link": "https://fred.stlouisfed.org/blog/2026/11/cpi-excluding-energy-commodities",
    "excerpt": "The St. Louis Fed now publishes a version of CPI without energy commodities, to reduce the volatility in this price index.",
@@ -168,28 +248,12 @@
    "topic": "Economy"
   },
   {
-   "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
-   "link": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
-   "date": "2026-11-30T06:07:45+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "What I’ve been reading",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/11/what-ive-been-reading-299.html?utm_source=rss&utm_medium=rss&utm_campaign=what-ive-been-reading-299",
    "excerpt": "Stephen H. Smith, Albion’s Glory: A Celebration of Twentieth Century English Composers. Do you wish to know which works by Herbert Howells to listen to and why? If so, this is the book for you. And yes that is I. Wasif…",
    "date": "2026-11-30T06:07:24+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Warm hub expecting more users after energy bill rise",
-   "link": "https://www.bbc.co.uk/news/articles/cqp86z46l0gro?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Charity bosses say they expect user numbers to \"grow and grow\" as bills rise by 26% in January.",
-   "date": "2026-11-30T05:57:57+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "A new model helps AI and humans team up effectively",
@@ -268,22 +332,6 @@
    "link": "https://marginalrevolution.com/marginalrevolution/2026/11/disempowerment-vs-net-disempowerment.html?utm_source=rss&utm_medium=rss&utm_campaign=disempowerment-vs-net-disempowerment",
    "excerpt": "Here was my prompt: There are many discussions of “disempowerment” as a result of strong AI, and of whether humans “lose control” or agency. Do any of these discussions offer specific, detailed comparisons of how strong…",
    "date": "2026-11-28T06:02:07+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Friday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/friday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-601",
-   "excerpt": "1. Handbook of Blockchain and Society (open access). 2. Interview with Lars Peter Hansen. 3. A behavioral cost of living index, by Hubert Wu, on the job market from Oxford. 4. Cracking the Indus civilization script? 5.…",
-   "date": "2026-11-27T17:39:47+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "India is on the Move",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/india-is-on-the-move.html?utm_source=rss&utm_medium=rss&utm_campaign=india-is-on-the-move",
-   "excerpt": "When people talk about India’s economy, they almost always compare it negatively with China’s, it has not industrialized as fast, its bureaucracy is still maddening, its cities are still choked with traffic and smog.…",
-   "date": "2026-11-27T12:17:03+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
   },
@@ -424,14 +472,6 @@
    "topic": "Tech"
   },
   {
-   "title": "J-PAL North America launches Medicaid Learning Lab to help state agencies test, learn, and improve health care delivery",
-   "link": "https://news.mit.edu/2026/j-pal-north-america-launches-medicaid-learning-lab-1123",
-   "excerpt": "The lab will support four state Medicaid agencies in building capacity to use evidence in their decision-making.",
-   "date": "2026-11-23T15:55:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "The Incredible, Elegant DNA Repair System Makes Gene Editing Work",
    "link": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/",
    "excerpt": "Genetic information is sturdy, but its physical structure is sensitive. Natural tools for repairing a cell’s thousands of daily injuries are fundamental to gene-editing technologies. The post The Incredible, Elegant DNA…",
@@ -472,36 +512,12 @@
    "topic": "Economy"
   },
   {
-   "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
-   "link": "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
-   "excerpt": "The “SLIC” training method enables a small LLM to compete with much more resource-intensive models in complex circuit design tasks.",
-   "date": "2026-11-23T00:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "Federal Reserve announces College Fed Challenge winners",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
    "excerpt": "Federal Reserve announces College Fed Challenge winners",
    "date": "2026-11-20T21:15:00+00:00",
    "source": "Federal Reserve",
    "topic": "Economy"
-  },
-  {
-   "title": "How to Write an API Migration Guide (With a Real Example)",
-   "link": "https://www.freecodecamp.org/news/how-to-write-an-api-migration-guide/",
-   "excerpt": "When an API releases a new version, every developer using it has to update their code. If they only get a changelog entry that says “pagination now uses cursors,” then they’ll have to figure things ou",
-   "date": "2026-11-20T18:40:04+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
-   "title": "A tiny superconducting sandwich could help computers use less energy",
-   "link": "https://news.mit.edu/2026/tiny-superconducting-sandwich-could-help-computers-use-less-energy-1120",
-   "excerpt": "MIT researchers combined superconducting and magnetic layers in a tiny device offering persistent memory and signal control for more energy-efficient computing.",
-   "date": "2026-11-20T16:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
   },
   {
    "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
@@ -518,14 +534,6 @@
    "date": "2026-11-20T14:50:41+00:00",
    "source": "Quanta Magazine",
    "topic": "Math & Science"
-  },
-  {
-   "title": "How to Generate Synthetic Healthcare Data Using Synthea: A Hands On Tutorial",
-   "link": "https://www.freecodecamp.org/news/how-to-generate-synthetic-healthcare-data-using-synthea-a-hands-on-tutorial/",
-   "excerpt": "Healthcare generates huge amounts of data every day, from patient visits and lab results to diagnoses, medications, and medical imaging. For developers and data engineers building healthcare applicati",
-   "date": "2026-11-19T22:00:42+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
   },
   {
    "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
@@ -556,14 +564,6 @@
    "link": "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118/",
    "excerpt": "The artist had no formal math education, yet as a new exhibition shows, the insights revealed in his artwork became an enduring inspiration to mathematicians. The post How M.C. Escher’s Art Creates Bizarre Mathematical…",
    "date": "2026-11-18T15:51:40+00:00",
-   "source": "Quanta Magazine",
-   "topic": "Math & Science"
-  },
-  {
-   "title": "What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.",
-   "link": "https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/",
-   "excerpt": "An era-defining galaxy survey has released its final results. They don’t quite fit the leading theory of cosmology. The post What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing. first appeared on…",
-   "date": "2026-11-16T15:15:33+00:00",
    "source": "Quanta Magazine",
    "topic": "Math & Science"
   },
