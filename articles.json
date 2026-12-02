@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:24:31.464845+00:00",
+ "updated": "2026-12-02T00:57:34.401402+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,36 +64,212 @@
  ],
  "articles": [
   {
+   "title": "Could hackers take control of your car?",
+   "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
+   "date": "2026-12-02T00:49:42+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
+   "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The US philanthropist nicknamed the \"the Sage of Omaha\" urged fellow billionaires to donate half their wealth.",
+   "date": "2026-12-02T00:09:36+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
+   "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
+   "date": "2026-12-01T22:23:25+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
+   "date": "2026-12-01T21:10:26+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+   "excerpt": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+   "date": "2026-12-01T21:00:00+00:00",
+   "source": "Federal Reserve",
+   "topic": "Economy"
+  },
+  {
+   "title": "Michael Caine, RIP",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=michael-caine-rip",
+   "excerpt": "Sleuth (1972) is a wonderful movie. Of course he had many others. The post Michael Caine, RIP appeared first on Marginal REVOLUTION .",
+   "date": "2026-12-01T17:38:32+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Tuesday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-597.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-597",
+   "excerpt": "1. A quick take on post-quantum lattice-based algorithms. 2. Is this the socialist left-wing vision for Europe? How about financial repression, implied tax hikes, partial default on debt, inflation, and then…what…?…",
+   "date": "2026-12-01T17:31:23+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "How Social Engineering Attacks work and How to Defend Against Them",
+   "link": "https://www.freecodecamp.org/news/social-engineering-attacks-developers/",
+   "excerpt": "Developers spend a lot of time making sure their code is secure. They check dependencies, fix vulnerabilities, review pull requests, and try to catch anything that could put their applications at risk",
+   "date": "2026-12-01T17:01:07+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "Children, AI, and chatbots",
+   "link": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+   "excerpt": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
+   "date": "2026-12-01T17:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Below-inflation public sector pay would be a 'disgrace', union says",
+   "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The Treasury has warned government departments against offering more than they can afford next year.",
+   "date": "2026-12-01T16:46:54+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "How to Standardize Healthcare Data Using OMOP CDM and PySpark",
+   "link": "https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark/",
+   "excerpt": "Healthcare data comes from various systems like electronic health records (EHRs), laboratory systems, pharmacies, medical imaging systems, and billing applications. And each system may use different d",
+   "date": "2026-12-01T16:43:13+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "A new form of memory helps robots learn complex skills",
+   "link": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+   "excerpt": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
+   "date": "2026-12-01T16:35:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Balancing performance while transforming as an integrated power business",
+   "link": "https://news.mit.edu/2026/balancing-performance-while-transforming-integrated-power-business-1201",
+   "excerpt": "At MIT, Equinor U.S. SVP Molly Morris outlined how the company leverages operational expertise to become a broader energy company and continue to evolve within the energy market.",
+   "date": "2026-12-01T16:10:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "An unexpected player in the response to low oxygen",
+   "link": "https://news.mit.edu/2026/unexpected-player-response-to-low-oxygen-1201",
+   "excerpt": "To cope with low levels of oxygen, cells call on a quality-control system for RNA, new research finds.",
+   "date": "2026-12-01T16:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Learn Cybersecurity for Back End Developers",
+   "link": "https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/",
+   "excerpt": "STRIDE is a checklist for spotting what could go wrong in an application at design time, and the OWASP Top 10 is a shared list of the web vulnerabilities that developers most often release into live a",
+   "date": "2026-12-01T15:48:08+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "Lincoln Laboratory’s Pamela Evans appointed chair of Air Force Scientific Advisory Board",
+   "link": "https://news.mit.edu/2026/pamela-evans-appointed-air-force-scientific-advisory-board-chair-1201",
+   "excerpt": "She will lead an independent panel advising senior US Air Force and US Space Force leadership.",
+   "date": "2026-12-01T15:45:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "What in the World",
+   "link": "https://www.bbc.co.uk/sounds/play/w3ct990r?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The impact clothing dupes have on their original creators",
+   "date": "2026-12-01T14:30:00+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Ford to end car production in Germany after more than 100 years",
+   "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
+   "date": "2026-12-01T13:54:09+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "The Further Misadventures of Cliff Booth",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-further-misadventures-of-cliff-booth.html?utm_source=rss&utm_medium=rss&utm_campaign=the-further-misadventures-of-cliff-booth",
+   "excerpt": "The Further Mis-Adventures of Cliff Booth—written by Quentin Tarantino and directed by David Fincher—is a sequel of sorts to Once Upon a Time… in Hollywood, and it’s a blast: a thoroughly enjoyable 2 hours and 21…",
+   "date": "2026-12-01T12:17:11+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
+   "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
+   "excerpt": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
+   "date": "2026-12-01T11:49:59+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Thames Water's lenders submit last ditch rescue plan",
+   "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
+   "date": "2026-12-01T10:46:08+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "How Nvidia became a money-making machine worth trillions",
+   "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+   "excerpt": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
+   "date": "2026-12-01T10:22:28+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
+   "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+   "excerpt": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
+   "date": "2026-12-01T08:40:34+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Who Benefits from Remote Work?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-remote-work",
+   "excerpt": "We examine how remote work affects productivity and employment outcomes for firms at different stages of their lifecycle. Using an instrumental variables design based on pre-pandemic occupational remote work…",
+   "date": "2026-12-01T08:16:23+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "More islanders struggling financially, report says",
+   "link": "https://www.bbc.co.uk/news/articles/cmewv4j5r4pdo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Citizen Advice Guernsey says more people are going through financial hardship, especially families.",
+   "date": "2026-12-01T06:23:23+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
    "title": "AI is about to expose you",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-about-to-expose-you.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-is-about-to-expose-you",
    "excerpt": "That is the title and theme of my latest Free Press column, here is one excerpt: Many people are revealed by their AI usage not to be frauds but simply lazy. They use it to do their homework or work assignments, or to…",
    "date": "2026-12-01T05:23:25+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
-   "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The scandal saw more than 900 sub-postmasters wrongly prosecuted due incorrect information provided by the Horizon computer system.",
-   "date": "2026-12-01T04:37:10+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "US issues rare warning over risks of doing business in China",
-   "link": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The move comes despite Donald Trump touting his strong ties with his Chinese counterpart Xi Jinping.",
-   "date": "2026-12-01T01:55:03+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
-   "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-   "excerpt": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-   "date": "2026-12-01T00:04:39+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "New study improves error correction in quantum systems",
@@ -112,44 +288,12 @@
    "topic": "Tech"
   },
   {
-   "title": "Flights resume at Edinburgh Airport after 'scary' EasyJet plane incident",
-   "link": "https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.",
-   "date": "2026-11-30T18:40:42+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "East Midlands Railway to enter public ownership in May",
-   "link": "https://www.bbc.co.uk/news/articles/c5vg2k1949w8o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The transfer comes as part of the government's programme to move passenger rail services into public ownership.",
-   "date": "2026-11-30T18:28:22+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Monday assorted links",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-588",
    "excerpt": "1. “A study of classical concertgoers has revealed that over a quarter admit to “faking” their enjoyment of the music being performed. More than a third, meanwhile, admit to having willed a piece to end, and many even…",
    "date": "2026-11-30T16:58:10+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Some Scots in higher council tax bands to get £100 energy payment",
-   "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
-   "date": "2026-11-30T16:04:08+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Some Scots in higher council tax bands to get £100 energy payment",
-   "link": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
-   "date": "2026-11-30T16:04:08+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
@@ -176,22 +320,6 @@
    "topic": "Math & Science"
   },
   {
-   "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-   "date": "2026-11-30T15:11:54+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Chancellor to advise households to consider fixing energy prices ahead of January increase",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-   "date": "2026-11-30T15:11:54+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "How to Build a Production-Ready Authentication & Authorization System with Angular and NestJS",
    "link": "https://www.freecodecamp.org/news/how-to-build-a-production-ready-authentication-authorization-system-with-angular-and-nestjs/",
    "excerpt": "Authentication is one of those topics that seems like it would be simple. A user submits a username and password, the server verifies the credentials, and the application returns a token. But a secure",
@@ -206,30 +334,6 @@
    "date": "2026-11-30T12:12:45+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-   "link": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-   "date": "2026-11-30T10:17:10+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Should I fix my energy bill? Four things to consider as prices soar",
-   "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
-   "date": "2026-11-30T10:13:20+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Should I fix my energy bill? Four things to consider as prices soar",
-   "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
-   "date": "2026-11-30T10:13:20+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "CPI excluding energy commodities",
@@ -304,38 +408,6 @@
    "topic": "Economy"
   },
   {
-   "title": "Can America grow its way out of debt?",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/can-america-grow-its-way-out-of-debt.html?utm_source=rss&utm_medium=rss&utm_campaign=can-america-grow-its-way-out-of-debt",
-   "excerpt": "Justin Wolfers say no and gives some numbers here. Here he extends the basic argument to AI-driven growth, same logic. I do not agree with these arguments. The most thorough look at this question, by Dynan, Elmendorf,…",
-   "date": "2026-11-29T06:05:34+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Can a Language Model Write Like an Economist?",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/can-a-language-model-write-like-an-economist.html?utm_source=rss&utm_medium=rss&utm_campaign=can-a-language-model-write-like-an-economist",
-   "excerpt": "In most comparisons against economists’ prose, outside judges told them apart even with detailed rules and examples. On one rented GPU we fine-tuned an open model without explicit rules on 5,267 pairs of drafts and…",
-   "date": "2026-11-28T19:24:06+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Saturday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/saturday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-588",
-   "excerpt": "1. When the Great Stagnation ended. Me from 2020. 2. How history’s great minds architecht their days. 3. Is regulating robots the key? 4. “Not merely another scriptural portal—an original, end-to-end verse-by-verse…",
-   "date": "2026-11-28T15:29:06+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Disempowerment vs. net disempowerment",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/disempowerment-vs-net-disempowerment.html?utm_source=rss&utm_medium=rss&utm_campaign=disempowerment-vs-net-disempowerment",
-   "excerpt": "Here was my prompt: There are many discussions of “disempowerment” as a result of strong AI, and of whether humans “lose control” or agency. Do any of these discussions offer specific, detailed comparisons of how strong…",
-   "date": "2026-11-28T06:02:07+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "Engineering antibiotics could expand the pool of new drug candidates",
    "link": "https://news.mit.edu/2026/engineering-antibiotics-could-expand-new-drug-candidates-pool-1127",
    "excerpt": "MIT researchers have found a way to make existing drug compounds safer for human cells, potentially making it easier to develop new antibiotics.",
@@ -352,17 +424,17 @@
    "topic": "Tech"
   },
   {
-   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "excerpt": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+   "excerpt": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
    "date": "2026-11-25T20:00:00+00:00",
    "source": "Federal Reserve",
    "topic": "Economy"
   },
   {
-   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-   "excerpt": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+   "excerpt": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
    "date": "2026-11-25T20:00:00+00:00",
    "source": "Federal Reserve",
    "topic": "Economy"
@@ -424,51 +496,11 @@
    "topic": "Economy"
   },
   {
-   "title": "3 Questions: Tackling energy challenges in a changing world",
-   "link": "https://news.mit.edu/2026/3-questions-tackling-energy-challenges-changing-world-1124",
-   "excerpt": "As the MIT Energy Initiative marks 20 years since its founding, Director William Green reflects on past successes and future challenges to solve.",
-   "date": "2026-11-24T17:25:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "Pass the Microsoft Azure AI Fundamentals (AI-901) Certification Exam",
    "link": "https://www.freecodecamp.org/news/pass-the-microsoft-azure-ai-fundamentals-ai-901-certification-exam/",
    "excerpt": "The Microsoft Azure AI Fundamentals (AI-901) is an entry-level certification that covers AI concepts, Microsoft Foundry, and a set of Azure AI services. It replaces the AI-900, and its exam guide is o",
    "date": "2026-11-24T15:54:49+00:00",
    "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
-   "title": "Agentic system personalizes physical controls to help users “DJ their art”",
-   "link": "https://news.mit.edu/2026/tangimap-agentic-system-personalizes-physical-controls-help-users-dj-their-art-1124",
-   "excerpt": "“TangiMap” uses an AI agent to reprogram how buttons, knobs, and sliders are used, helping users do things like edit photos and perform music in a more dynamic, tactile way.",
-   "date": "2026-11-24T14:30:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "What if excess renewable energy could power new industrial processes?",
-   "link": "https://news.mit.edu/2026/excess-renewable-energy-could-power-new-industrial-processes-1124",
-   "excerpt": "Excess electricity from solar and wind generation could become widely available across the U.S. and then tapped to manufacture materials or run data centers, scientists say.",
-   "date": "2026-11-24T11:30:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "Arianna Doss: Prescribing change",
-   "link": "https://news.mit.edu/2026/arianna-doss-prescribes-change-1124",
-   "excerpt": "When she isn’t scoring on the soccer field, the MIT senior and 2027 Rhodes Scholar works toward a future as a physician and policymaker advancing health equity.",
-   "date": "2026-11-24T00:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "Many languages, one common neural code",
-   "link": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
-   "excerpt": "Analyzing speakers of 21 languages, an MIT study using multilingual AI finds the human brain may represent meaning in much the same way.",
-   "date": "2026-11-23T16:15:00-05:00",
-   "source": "MIT News",
    "topic": "Tech"
   },
   {
@@ -478,30 +510,6 @@
    "date": "2026-11-23T15:27:11+00:00",
    "source": "Quanta Magazine",
    "topic": "Math & Science"
-  },
-  {
-   "title": "How to Use the GitHub CLI with GitHub Actions",
-   "link": "https://www.freecodecamp.org/news/how-to-use-the-github-cli-with-github-actions/",
-   "excerpt": "GitHub CLI is a command-line tool that lets you manage GitHub's web features right in your local terminal. You can manage repositories, issues, pull requests, and automation workflows without needing",
-   "date": "2026-11-23T15:17:35+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
-   "title": "How to Standardize MLOps Reporting and Evaluation using an Open Source Python Package",
-   "link": "https://www.freecodecamp.org/news/how-to-standardize-mlops-reporting-and-evaluation-using-an-open-source-python-package/",
-   "excerpt": "Working on machine learning projects in production can be a bit challenging. If you've built models in real-world environments, you know how quickly things get complicated once you step outside the cl",
-   "date": "2026-11-23T15:13:31+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
-   "title": "AI Network Firewalls for Enterprise Security Architecture",
-   "link": "https://www.freecodecamp.org/news/ai-network-firewalls-for-enterprise-security-architecture/",
-   "excerpt": "Enterprise AI traffic is hard to secure because security-relevant information is often inside an otherwise legitimate connection. A developer can send source code to a coding assistant over HTTPS. An",
-   "date": "2026-11-23T15:12:49+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
   },
   {
    "title": "State and metro employment: Third quarter 2026",
@@ -621,14 +629,6 @@
    "excerpt": "Median PCE inflation data from the Cleveland Fed help track the underlying trend in consumer prices.",
    "date": "2026-11-12T08:00:00-06:00",
    "source": "FRED Blog",
-   "topic": "Economy"
-  },
-  {
-   "title": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261109a.htm",
-   "excerpt": "Federal Reserve Board announces approval of two applications by Mutual Federal Bancorp, MHC, and MFB Bancorp, Inc.",
-   "date": "2026-11-09T21:00:00+00:00",
-   "source": "Federal Reserve",
    "topic": "Economy"
   },
   {
