@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:57:34.401402+00:00",
+ "updated": "2026-12-03T01:29:13.001934+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,36 +64,188 @@
  ],
  "articles": [
   {
-   "title": "Could hackers take control of your car?",
-   "link": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Automotive security experts warn that cars are increasingly likely to be attacked by hackers.",
-   "date": "2026-12-02T00:49:42+00:00",
+   "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+   "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.",
+   "date": "2026-12-03T00:10:18+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "Warren Buffett: 'The world's greatest investor' who pledged to give his fortune away",
-   "link": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The US philanthropist nicknamed the \"the Sage of Omaha\" urged fellow billionaires to donate half their wealth.",
-   "date": "2026-12-02T00:09:36+00:00",
+   "title": "'It used to be against my morals': The young defence entrepreneurs",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
+   "date": "2026-12-03T00:08:05+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "Discount retailer Poundstretcher up for sale, boss tells staff",
-   "link": "https://www.bbc.co.uk/news/articles/c5kg7drm3gv0o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The discount chain has been put on the market just days after the collapse of rival Poundland.",
-   "date": "2026-12-01T22:23:25+00:00",
+   "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
+   "link": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
+   "date": "2026-12-03T00:01:33+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-   "date": "2026-12-01T21:10:26+00:00",
+   "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+   "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+   "date": "2026-12-03T00:01:15+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
+   "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
+   "date": "2026-12-03T00:01:15+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "'I'm on a low income. This economy's like a bin fire'",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Scots on a range of incomes talk about their finances and how the Scottish Budget affects them.",
+   "date": "2026-12-02T22:48:25+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Decision on Rosebank oil field likely to be pushed into next year",
+   "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
+   "date": "2026-12-02T22:37:03+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Government confirm 'historic' £1.7bn rail fleet deal",
+   "link": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
+   "date": "2026-12-02T22:00:36+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+   "link": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Ford said owners \"can continue to drive their vehicles\" however urged people to stay alert for issues including the smell of exhaust fumes.",
+   "date": "2026-12-02T21:35:09+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "AI will help fix some of the problems with the internet",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-will-help-fix-some-of-the-problems-with-the-internet.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-will-help-fix-some-of-the-problems-with-the-internet",
+   "excerpt": "We could say the utility of accessing information on an interface like Twitter outweighed the costs. However, the costs are going through the attention trenches and seeing productive debate warped or mutated by…",
+   "date": "2026-12-02T19:06:07+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "The Math Behind Using LoRA to Fine-Tune LLMs",
+   "link": "https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/",
+   "excerpt": "If you've been following the world of Large Language Models (LLMs), one term you have likely come across is fine-tuning. But what actually happens under the hood? What does it do to the LLM? In this a",
+   "date": "2026-12-02T18:08:06+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "Wednesday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-582",
+   "excerpt": "1. Tracker of AI-enabled science? 2. “I’m confused by people who think that: 1) An aligned AI will be powerful enough to take all jobs; and 2) We can’t use the AI to figure out how to have meaning Why can’t we just ask…",
+   "date": "2026-12-02T17:15:15+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "How to Use SQLAlchemy ORM to Work with Databases in Python",
+   "link": "https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/",
+   "excerpt": "Python applications often store their data in relational databases. When you write the SQL yourself, you also have to turn rows into objects, link related records, and protect queries against SQL inje",
+   "date": "2026-12-02T16:40:20+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+   "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
+   "date": "2026-12-02T16:12:07+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
+   "date": "2026-12-02T15:15:51+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+   "link": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+   "excerpt": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know. The post With a Counterexample, Mathematicians Show That It’s an Unfair World first appeared on Quanta Magazine",
+   "date": "2026-12-02T14:55:39+00:00",
+   "source": "Quanta Magazine",
+   "topic": "Math & Science"
+  },
+  {
+   "title": "Open second bank account in case of cyber shutdown, Britons told",
+   "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
+   "date": "2026-12-02T14:48:03+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Protective casing for microbes may enable therapies for bacterial vaginosis, improving women’s health globally",
+   "link": "https://news.mit.edu/2026/protective-casing-microbes-may-enable-bacterial-vaginosis-therapies-1202",
+   "excerpt": "A new formulation improves the viability of therapeutic bacteria that could restore balance to the vaginal microbiome, reducing the risk of STIs and preterm birth.",
+   "date": "2026-12-02T14:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "The Great Levelling",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-levelling.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-levelling",
+   "excerpt": "In an important new paper, Andrés Irarrázaval, who is on the job market from LSE, shows that income inequality has fallen much more than we think when measured in a realistic manner: This paper reveals a global Great…",
+   "date": "2026-12-02T12:18:13+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Bond-breaking reactions have a surprising preference for loops",
+   "link": "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202",
+   "excerpt": "For the first time, chemists have shown that some enzymes preferentially target bonds based on the three-dimensional connectivity of the molecule where they’re located.",
+   "date": "2026-12-02T11:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Henry Oliver on AI and writing styles",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/henry-oliver-on-ai-and-writing-styles.html?utm_source=rss&utm_medium=rss&utm_campaign=henry-oliver-on-ai-and-writing-styles",
+   "excerpt": "I have a more “jagged” view of this situation. Rather than “AI is clearly able to beat a human being in a blinded test of writing ability” I would say that a particular sub-set of modern writing is being taken over by…",
+   "date": "2026-12-02T08:12:49+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Testing Greg Clark’s views on genetics and social status",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/testing-greg-clarks-views-on-genetics-and-social-status.html?utm_source=rss&utm_medium=rss&utm_campaign=testing-greg-clarks-views-on-genetics-and-social-status",
+   "excerpt": "From a new NBER working paper by Zachary Ward: A prominent view holds that social mobility is largely indistinguishable from genetic inheritance (Clark 2023). In this model, parents pass social status through the genes…",
+   "date": "2026-12-02T05:30:11+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "We’re hiring a Finance and Operations Manager",
+   "link": "https://ourworldindata.org/were-hiring-a-finance-and-operations-manager",
+   "excerpt": "We’re hiring a Finance and Operations Manager to lead our finance function and make sure our organization is well run as our work grows.",
+   "date": "2026-12-02T00:00:00+00:00",
+   "source": "Our World in Data",
+   "topic": "Data"
   },
   {
    "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
@@ -134,14 +286,6 @@
    "date": "2026-12-01T17:00:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
-  },
-  {
-   "title": "Below-inflation public sector pay would be a 'disgrace', union says",
-   "link": "https://www.bbc.co.uk/news/articles/cw8083nzje0jo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The Treasury has warned government departments against offering more than they can afford next year.",
-   "date": "2026-12-01T16:46:54+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "How to Standardize Healthcare Data Using OMOP CDM and PySpark",
@@ -192,22 +336,6 @@
    "topic": "Tech"
   },
   {
-   "title": "What in the World",
-   "link": "https://www.bbc.co.uk/sounds/play/w3ct990r?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The impact clothing dupes have on their original creators",
-   "date": "2026-12-01T14:30:00+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Ford to end car production in Germany after more than 100 years",
-   "link": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The carmaker plans to stop making cars at its factory in Cologne, because it cannot see a way to make the site profitable.",
-   "date": "2026-12-01T13:54:09+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "The Further Misadventures of Cliff Booth",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-further-misadventures-of-cliff-booth.html?utm_source=rss&utm_medium=rss&utm_campaign=the-further-misadventures-of-cliff-booth",
    "excerpt": "The Further Mis-Adventures of Cliff Booth—written by Quentin Tarantino and directed by David Fincher—is a sequel of sorts to Once Upon a Time… in Hollywood, and it’s a blast: a thoroughly enjoyable 2 hours and 21…",
@@ -216,52 +344,12 @@
    "topic": "Economy"
   },
   {
-   "title": "Post Office Horizon scandal victim calls for action as inquiry focuses on 15 suspects",
-   "link": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss",
-   "excerpt": "More than 900 sub-postmasters were wrongly prosecuted due to incorrect information provided by the Horizon computer system.",
-   "date": "2026-12-01T11:49:59+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Thames Water's lenders submit last ditch rescue plan",
-   "link": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The lenders offer to write off 40% of Thames Water's £17bn debt, inject new funds and set aside £1.5bn to pay for future fines.",
-   "date": "2026-12-01T10:46:08+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "How Nvidia became a money-making machine worth trillions",
-   "link": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-   "excerpt": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
-   "date": "2026-12-01T10:22:28+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Anthropic says it has found theoretical weaknesses in encryption technology",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-   "excerpt": "It says the results do not have consequences for today’s security systems but raise questions about the future of online security.",
-   "date": "2026-12-01T08:40:34+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Who Benefits from Remote Work?",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-remote-work",
    "excerpt": "We examine how remote work affects productivity and employment outcomes for firms at different stages of their lifecycle. Using an instrumental variables design based on pre-pandemic occupational remote work…",
    "date": "2026-12-01T08:16:23+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "More islanders struggling financially, report says",
-   "link": "https://www.bbc.co.uk/news/articles/cmewv4j5r4pdo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Citizen Advice Guernsey says more people are going through financial hardship, especially families.",
-   "date": "2026-12-01T06:23:23+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "AI is about to expose you",
@@ -344,22 +432,6 @@
    "topic": "Economy"
   },
   {
-   "title": "Words of wisdom",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/words-of-wisdom-18.html?utm_source=rss&utm_medium=rss&utm_campaign=words-of-wisdom-18",
-   "excerpt": "IMO the way this is all playing out validates the idea that the best possible world is one or two leading US labs who are at the frontier can coordinate with industry and authorities around safety rather than Chinese…",
-   "date": "2026-11-30T07:34:59+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "What I’ve been reading",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/what-ive-been-reading-299.html?utm_source=rss&utm_medium=rss&utm_campaign=what-ive-been-reading-299",
-   "excerpt": "Stephen H. Smith, Albion’s Glory: A Celebration of Twentieth Century English Composers. Do you wish to know which works by Herbert Howells to listen to and why? If so, this is the book for you. And yes that is I. Wasif…",
-   "date": "2026-11-30T06:07:24+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "A new model helps AI and humans team up effectively",
    "link": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
    "excerpt": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
@@ -382,30 +454,6 @@
    "date": "2026-11-30T00:00:00+00:00",
    "source": "Our World in Data",
    "topic": "Data"
-  },
-  {
-   "title": "First blood drawn",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/first-blood-drawn.html?utm_source=rss&utm_medium=rss&utm_campaign=first-blood-drawn",
-   "excerpt": "The move 31…Qd2 was a major error by Gukesh, who had played extremely well in all of the games and indeed in pretty much all of the moves up until then. You can see the whole game here. Sindarov is now a full point up,…",
-   "date": "2026-11-29T18:27:51+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Sunday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/sunday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-592",
-   "excerpt": "1. Is Noeri Hayekian plural intelligence? 2. Analyzing Apollo 12 UAP data. And here is a toolkit for UAP video analysis. 3. On the Stanford Encyclopedia of Philosophy. 4. Agentic spending on Black Friday is up. 5. GPT…",
-   "date": "2026-11-29T16:31:16+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Mike Love, RIP",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/mike-love-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=mike-love-rip",
-   "excerpt": "The post Mike Love, RIP appeared first on Marginal REVOLUTION .",
-   "date": "2026-11-29T13:08:18+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "Engineering antibiotics could expand the pool of new drug candidates",
@@ -456,34 +504,10 @@
    "topic": "Math & Science"
   },
   {
-   "title": "Draining peatlands leaves a long legacy of warming",
-   "link": "https://news.mit.edu/2026/draining-peatlands-leaves-long-warming-legacy-1125",
-   "excerpt": "A new study finds the long-term decomposition of drained bogs, fens, and swamps is responsible for about 3 percent of human-caused climate warming.",
-   "date": "2026-11-25T11:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "How to Set Up and Customize Light and Dark Mode in shadcn with Next.js",
    "link": "https://www.freecodecamp.org/news/how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js/",
    "excerpt": "If you've created a Next.js project with shadcn/ui recently, there's a good chance dark mode is already set up. I noticed this while looking through a fresh project. I opened app/globals.css expecting",
    "date": "2026-11-25T00:14:03+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
-   "title": "Electric seaglider created by MIT alumni takes flight",
-   "link": "https://news.mit.edu/2026/electric-seaglider-from-mit-alumni-takes-flight-1125",
-   "excerpt": "Hoping to combine the speed of planes with the affordability of ferries, Regent Craft is developing a quiet, more sustainable mode of maritime transportation.",
-   "date": "2026-11-25T00:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "How Phishing Attacks Actually Work (And How Developers Can Spot Them)",
-   "link": "https://www.freecodecamp.org/news/how-phishing-attacks-work/",
-   "excerpt": "Phishing attacks are getting harder to recognize. And no, it isn't just because hackers have become better at hiding spelling mistakes. Some phishing emails now look almost identical to genuine securi",
-   "date": "2026-11-24T22:32:36+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
   },
@@ -494,14 +518,6 @@
    "date": "2026-11-24T19:00:00+00:00",
    "source": "Federal Reserve",
    "topic": "Economy"
-  },
-  {
-   "title": "Pass the Microsoft Azure AI Fundamentals (AI-901) Certification Exam",
-   "link": "https://www.freecodecamp.org/news/pass-the-microsoft-azure-ai-fundamentals-ai-901-certification-exam/",
-   "excerpt": "The Microsoft Azure AI Fundamentals (AI-901) is an entry-level certification that covers AI concepts, Microsoft Foundry, and a set of Azure AI services. It replaces the AI-900, and its exam guide is o",
-   "date": "2026-11-24T15:54:49+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
   },
   {
    "title": "The Incredible, Elegant DNA Repair System Makes Gene Editing Work",
@@ -566,14 +582,6 @@
    "date": "2026-11-18T19:00:00+00:00",
    "source": "Federal Reserve",
    "topic": "Economy"
-  },
-  {
-   "title": "How M.C. Escher’s Art Creates Bizarre Mathematical Worlds",
-   "link": "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118/",
-   "excerpt": "The artist had no formal math education, yet as a new exhibition shows, the insights revealed in his artwork became an enduring inspiration to mathematicians. The post How M.C. Escher’s Art Creates Bizarre Mathematical…",
-   "date": "2026-11-18T15:51:40+00:00",
-   "source": "Quanta Magazine",
-   "topic": "Math & Science"
   },
   {
    "title": "Geographic differences in unemployment definitions",
@@ -732,14 +740,6 @@
    "link": "https://ourworldindata.org/how-high-is-current-immigration-to-the-united-states-in-historical-perspective",
    "excerpt": "We use long-run census data to understand the scale of recent US migration trends, and how these compare to previous centuries.",
    "date": "2026-09-21T00:00:00+00:00",
-   "source": "Our World in Data",
-   "topic": "Data"
-  },
-  {
-   "title": "Is organic farming better for the environment than conventional farming?",
-   "link": "https://ourworldindata.org/is-organic-farming-better-for-the-environment-than-conventional-farming",
-   "excerpt": "Organic farming often wins when we compare impacts on one unit of land, but there is no clear winner when we look at impacts per unit of food production.",
-   "date": "2026-09-14T00:00:00+00:00",
    "source": "Our World in Data",
    "topic": "Data"
   },
