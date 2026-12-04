@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:29:13.001934+00:00",
+ "updated": "2026-12-04T03:50:15.526817+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,76 +64,196 @@
  ],
  "articles": [
   {
-   "title": "What we've learned and what we still don't know as Jensen Huang appears for public hearing",
+   "title": "Number of billionaires hits record high, banking giant says",
+   "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+   "date": "2026-12-04T01:51:56+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Why people see totally different social media comments",
+   "link": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Why do Facebook and Instagram show different comments to different people and does it matter?",
+   "date": "2026-12-04T00:14:54+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Three pairs of scissors? How to win at Secret Santa gifting",
+   "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+   "date": "2026-12-04T00:09:49+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+   "date": "2026-12-03T23:02:31+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "The biggest revelations of Jensen Huang's week in Washington",
    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The Nvidia boss is set to be questioned again in a US Senate hearing on Thursday.",
-   "date": "2026-12-03T00:10:18+00:00",
+   "excerpt": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+   "date": "2026-12-03T22:51:27+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "'It used to be against my morals': The young defence entrepreneurs",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The war in Ukraine has sparked a global growth in young people forming defence sector start-ups.",
-   "date": "2026-12-03T00:08:05+00:00",
+   "title": "Licence fee decision will be made with cost of living in mind, PM says",
+   "link": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC.",
+   "date": "2026-12-03T21:29:18+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "Made in Chelsea's Jamie Laing: It took me a long time to gain credibility",
-   "link": "https://www.bbc.co.uk/news/articles/crlyex48927go?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The Candy Kittens founder on the cost of taking shortcuts, and building a personal brand.",
-   "date": "2026-12-03T00:01:33+00:00",
+   "title": "Scottish Budget 2027-28: What could you be paying in tax?",
+   "link": "https://www.bbc.co.uk/news/articles/cw9876neegg6o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "A guide to how your tax bill will affected by the latest Scottish government budget.",
+   "date": "2026-12-03T19:07:34+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-   "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
-   "date": "2026-12-03T00:01:15+00:00",
+   "title": "China seeks to regulate relationships between humans and robots",
+   "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
+   "date": "2026-12-03T18:53:03+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-   "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
-   "date": "2026-12-03T00:01:15+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "'I'm on a low income. This economy's like a bin fire'",
+   "title": "'There's nothing tangible in this Budget - it's performative empathy'",
    "link": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Scots on a range of incomes talk about their finances and how the Scottish Budget affects them.",
-   "date": "2026-12-02T22:48:25+00:00",
+   "excerpt": "Scots on a range of incomes react to the Scottish Budget and how it will affect them",
+   "date": "2026-12-03T18:00:36+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "Decision on Rosebank oil field likely to be pushed into next year",
-   "link": "https://www.bbc.co.uk/news/articles/ck7823xn27q9o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The debate over whether to approve the oil field is proving to be highly divisive among Labour MPs.",
-   "date": "2026-12-02T22:37:03+00:00",
+   "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+   "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The government says it supports the decision by Neso's board that fresh leadership was needed",
+   "date": "2026-12-03T17:49:22+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "Government confirm 'historic' £1.7bn rail fleet deal",
-   "link": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
-   "date": "2026-12-02T22:00:36+00:00",
+   "title": "How working toward climate goals might affect housing affordability",
+   "link": "https://news.mit.edu/2026/how-working-toward-climate-goals-might-affect-housing-affordability-1203",
+   "excerpt": "A new study suggests that while building energy codes help reduce carbon emissions, the financial burden falls disproportionately on low-income communities.",
+   "date": "2026-12-03T17:10:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Thursday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-580",
+   "excerpt": "1. They no longer call it John Wayne Airport (NYT). 2. The divorce predictor app? 3. Trifonov discovers Latin American music (NYT). 4. Humanity was hitting a wall before AI came along. 5. Liechenstein has a funny kind…",
+   "date": "2026-12-03T17:04:10+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Could AI be used to predict pregnancy complications?",
+   "link": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
+   "excerpt": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
+   "date": "2026-12-03T17:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "How to Deploy Genkit Apps on Cloudflare Workers",
+   "link": "https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/",
+   "excerpt": "Genkit is an open-source framework built by Google you can use to build AI-powered applications. The framework gives you structured output and tool calling, RAG, streaming, and generative UI. It also",
+   "date": "2026-12-03T16:59:35+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "Seeing the future with enterprise AI",
+   "link": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
+   "excerpt": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
+   "date": "2026-12-03T16:35:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
+   "link": "https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/",
+   "excerpt": "An AI agent is an LLM that is given a goal, a set of tools, and the autonomy to decide which tools to use in a loop until the goal is complete. The agent built in this course researches each new sales",
+   "date": "2026-12-03T15:50:52+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "The Briefing Room",
+   "link": "https://www.bbc.co.uk/sounds/play/m0034z78?at_medium=RSS&at_campaign=rss",
+   "excerpt": "David Aaronovitch looks at what's wrong with the UK's rental sector.",
+   "date": "2026-12-03T15:17:00+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
-   "link": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Ford said owners \"can continue to drive their vehicles\" however urged people to stay alert for issues including the smell of exhaust fumes.",
-   "date": "2026-12-02T21:35:09+00:00",
+   "title": "Free Christmas Day lunch for those facing hardship",
+   "link": "https://www.bbc.co.uk/news/articles/c68083x9240ko?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Little Marrakesh is arranging a free takeaway meal on Christmas Day.",
+   "date": "2026-12-03T15:07:38+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "The cryptography rumors?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-cryptography-rumors.html?utm_source=rss&utm_medium=rss&utm_campaign=the-cryptography-rumors",
+   "excerpt": "Here is one version, here is another version. And another view. Proceed with caution, and do note that many accounts of what is going on may be exaggerated. But you should be monitoring this issue closely. You will note…",
+   "date": "2026-12-03T13:00:20+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Podcast with Shruti Rajagopalan",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/podcast-with-shruti-rajagopalan.html?utm_source=rss&utm_medium=rss&utm_campaign=podcast-with-shruti-rajagopalan",
+   "excerpt": "With the excellent Ashlee Vance, find it here. I’m quite convinced that Shruti Rajagopalan has changed the course of India. In recent years, she’s been dishing out no-strings-attached grants to youngsters across the…",
+   "date": "2026-12-03T10:11:33+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Solve for the (Haitian) equilibrium?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/solve-for-the-haitian-equilibrium-2.html?utm_source=rss&utm_medium=rss&utm_campaign=solve-for-the-haitian-equilibrium-2",
+   "excerpt": "The force of some 2,500 Salvadorans, as many as the GSF, is presenting a challenge to the volatile mix of Haitian police and soldiers, international troops, private security contractors and vigilantes trying to beat…",
+   "date": "2026-12-03T08:09:09+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Is the world economy moving in sync?",
+   "link": "https://fred.stlouisfed.org/blog/2026/12/is-the-world-economy-moving-in-sync",
+   "excerpt": "Since 2000, economic growth rates around the world have increasingly risen and fallen together.",
+   "date": "2026-12-03T08:00:00-06:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
+   "title": "Emergent Ventures, 61st cohort",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html?utm_source=rss&utm_medium=rss&utm_campaign=emergent-ventures-61st-cohort",
+   "excerpt": "Naomi Couriel, Buenos Aires, to become leading Spanish-language explainer of AI on YouTube. Vartan Shadarevian, Princeton economics, AI agents. Guntur Iqbal, Jakarta, writings on government and progress in Indonesia.…",
+   "date": "2026-12-03T06:28:46+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Exploring the “quality of life” factor in drug development",
+   "link": "https://news.mit.edu/2026/thea-appelbaum-licht-quality-life-drug-development-1203",
+   "excerpt": "HASTS doctoral student Thea Applebaum Licht researches the institutional, financial, and societal forces shaping the pharmaceutical industry.",
+   "date": "2026-12-03T00:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
   },
   {
    "title": "AI will help fix some of the problems with the internet",
@@ -168,36 +288,12 @@
    "topic": "Tech"
   },
   {
-   "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
-   "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The Nvidia CEO was questioned by lawmakers for about 12 hours and is meeting with the House Intelligence panel on Wednesday.",
-   "date": "2026-12-02T16:12:07+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Buffett's plainspoken approach to life and business set him apart from his peers - both in the world of finance and among the super-rich.",
-   "date": "2026-12-02T15:15:51+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
    "link": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
    "excerpt": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know. The post With a Counterexample, Mathematicians Show That It’s an Unfair World first appeared on Quanta Magazine",
    "date": "2026-12-02T14:55:39+00:00",
    "source": "Quanta Magazine",
    "topic": "Math & Science"
-  },
-  {
-   "title": "Open second bank account in case of cyber shutdown, Britons told",
-   "link": "https://www.bbc.co.uk/news/articles/c9j3k88vmek7o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The AI minister tells the BBC people should consider having two bank accounts as a precaution.",
-   "date": "2026-12-02T14:48:03+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Protective casing for microbes may enable therapies for bacterial vaginosis, improving women’s health globally",
@@ -312,14 +408,6 @@
    "topic": "Tech"
   },
   {
-   "title": "An unexpected player in the response to low oxygen",
-   "link": "https://news.mit.edu/2026/unexpected-player-response-to-low-oxygen-1201",
-   "excerpt": "To cope with low levels of oxygen, cells call on a quality-control system for RNA, new research finds.",
-   "date": "2026-12-01T16:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "Learn Cybersecurity for Back End Developers",
    "link": "https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/",
    "excerpt": "STRIDE is a checklist for spotting what could go wrong in an application at design time, and the OWASP Top 10 is a shared list of the web vulnerabilities that developers most often release into live a",
@@ -334,30 +422,6 @@
    "date": "2026-12-01T15:45:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
-  },
-  {
-   "title": "The Further Misadventures of Cliff Booth",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-further-misadventures-of-cliff-booth.html?utm_source=rss&utm_medium=rss&utm_campaign=the-further-misadventures-of-cliff-booth",
-   "excerpt": "The Further Mis-Adventures of Cliff Booth—written by Quentin Tarantino and directed by David Fincher—is a sequel of sorts to Once Upon a Time… in Hollywood, and it’s a blast: a thoroughly enjoyable 2 hours and 21…",
-   "date": "2026-12-01T12:17:11+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Who Benefits from Remote Work?",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-remote-work.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-remote-work",
-   "excerpt": "We examine how remote work affects productivity and employment outcomes for firms at different stages of their lifecycle. Using an instrumental variables design based on pre-pandemic occupational remote work…",
-   "date": "2026-12-01T08:16:23+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "AI is about to expose you",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-about-to-expose-you.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-is-about-to-expose-you",
-   "excerpt": "That is the title and theme of my latest Free Press column, here is one excerpt: Many people are revealed by their AI usage not to be frauds but simply lazy. They use it to do their homework or work assignments, or to…",
-   "date": "2026-12-01T05:23:25+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "New study improves error correction in quantum systems",
@@ -376,25 +440,9 @@
    "topic": "Tech"
   },
   {
-   "title": "Monday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/monday-assorted-links-588.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-588",
-   "excerpt": "1. “A study of classical concertgoers has revealed that over a quarter admit to “faking” their enjoyment of the music being performed. More than a third, meanwhile, admit to having willed a piece to end, and many even…",
-   "date": "2026-11-30T16:58:10+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
    "link": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
    "excerpt": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
-   "date": "2026-11-30T16:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "Sound intuition",
-   "link": "https://news.mit.edu/2026/sound-intuition-how-we-infer-objects-create-sounds-1130",
-   "excerpt": "A rich intuition for the way sound works lets people infer what kinds of objects created the noises they hear, scientists report.",
    "date": "2026-11-30T16:00:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
@@ -416,28 +464,12 @@
    "topic": "Tech"
   },
   {
-   "title": "Will Everything Be Cracked?",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/11/will-everything-be-cracked.html?utm_source=rss&utm_medium=rss&utm_campaign=will-everything-be-cracked",
-   "excerpt": "From Andrew Curran: Anthropic has made a major breakthrough in theoretical cryptanalysis. The results were presented less than two weeks ago, on November 17th, at an invitation-only gathering called the Lattice Frontier…",
-   "date": "2026-11-30T12:12:45+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "CPI excluding energy commodities",
    "link": "https://fred.stlouisfed.org/blog/2026/11/cpi-excluding-energy-commodities",
    "excerpt": "The St. Louis Fed now publishes a version of CPI without energy commodities, to reduce the volatility in this price index.",
    "date": "2026-11-30T08:00:00-06:00",
    "source": "FRED Blog",
    "topic": "Economy"
-  },
-  {
-   "title": "A new model helps AI and humans team up effectively",
-   "link": "https://news.mit.edu/2026/new-model-helps-ai-and-humans-team-up-effectively-1130",
-   "excerpt": "MIT researchers developed a system that determines when AI assistance is likely to help or hurt human performance, and offers guidance to improve collaboration.",
-   "date": "2026-11-30T00:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
   },
   {
    "title": "Egg production kills more animals than beef, pork, and lamb combined",
@@ -454,14 +486,6 @@
    "date": "2026-11-30T00:00:00+00:00",
    "source": "Our World in Data",
    "topic": "Data"
-  },
-  {
-   "title": "Engineering antibiotics could expand the pool of new drug candidates",
-   "link": "https://news.mit.edu/2026/engineering-antibiotics-could-expand-new-drug-candidates-pool-1127",
-   "excerpt": "MIT researchers have found a way to make existing drug compounds safer for human cells, potentially making it easier to develop new antibiotics.",
-   "date": "2026-11-27T05:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
   },
   {
    "title": "How Wearables Can Turn Your Body Into a Dashboard",
@@ -488,28 +512,12 @@
    "topic": "Economy"
   },
   {
-   "title": "How to Deploy to Amazon S3 Using GitLab CI/CD and AWS OIDC Without AWS Access Keys",
-   "link": "https://www.freecodecamp.org/news/how-to-deploy-to-amazon-s3-using-gitlab-ci-cd-and-aws-oidc-without-aws-access-keys/",
-   "excerpt": "When you're learning AWS, Amazon S3 is one of the services you're likely to come across early. Storage is one of the core components of cloud computing, and S3 makes it easy to store and manage files",
-   "date": "2026-11-25T19:49:25+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
    "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
    "link": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
    "excerpt": "Scientists are inventing new ways to search for the missing mass of the universe. The post Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter first appeared on Quanta Magazine",
    "date": "2026-11-25T14:00:49+00:00",
    "source": "Quanta Magazine",
    "topic": "Math & Science"
-  },
-  {
-   "title": "How to Set Up and Customize Light and Dark Mode in shadcn with Next.js",
-   "link": "https://www.freecodecamp.org/news/how-to-set-up-and-customize-light-and-dark-mode-in-shadcn-with-next-js/",
-   "excerpt": "If you've created a Next.js project with shadcn/ui recently, there's a good chance dark mode is already set up. I noticed this while looking through a fresh project. I opened app/globals.css expecting",
-   "date": "2026-11-25T00:14:03+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
   },
   {
    "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
@@ -700,14 +708,6 @@
    "link": "https://fred.stlouisfed.org/blog/2026/10/early-signs-of-ai-driven-productivity-growth-in-information-sector",
    "excerpt": "Since the advent of GenAI, productivity in the information sector has grown much faster than usual and much faster than the overall economy.",
    "date": "2026-10-22T08:00:00-05:00",
-   "source": "FRED Blog",
-   "topic": "Economy"
-  },
-  {
-   "title": "Which businesses are using AI technology?",
-   "link": "https://fred.stlouisfed.org/blog/2026/10/which-businesses-are-using-ai-technology",
-   "excerpt": "More than half of all businesses paid for an artificial intelligence (AI) product or service. Adoption rates jumped after ChatGPT's public launch in late 2022 and have risen steadily since.",
-   "date": "2026-10-19T08:00:00-05:00",
    "source": "FRED Blog",
    "topic": "Economy"
   },
