@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:50:15.526817+00:00",
+ "updated": "2026-12-04T14:13:37.635645+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,12 +64,92 @@
  ],
  "articles": [
   {
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+   "date": "2026-12-04T12:41:08+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Designer Sir Paul Smith pledges estate to foundation",
+   "link": "https://www.bbc.co.uk/news/articles/crx20wvxpkk0o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Smith, who launched his long career from a tiny shop in Nottingham, has long supported new talent.",
+   "date": "2026-12-04T12:37:44+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "OECD upgrades UK growth outlook but says inflation risks remain",
+   "link": "https://www.bbc.co.uk/news/articles/ckj05n9p4v3mo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The research organisation says higher energy costs and weather volatility could undermine growth next year.",
+   "date": "2026-12-04T12:17:21+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "'It's powerful to see yourself reflected on screen': Anthony Boyle on new film centring working-class voices",
+   "link": "https://www.bbc.co.uk/news/articles/crq5vywwg971o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "A new film set in Birmingham shows a group of friends realising that dreams and reality don't always match.",
+   "date": "2026-12-04T11:44:26+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Bitcoin hits two-year low over AI encryption fears",
+   "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+   "date": "2026-12-04T10:09:32+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "What if the past internet became decryptable?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html?utm_source=rss&utm_medium=rss&utm_campaign=what-if-the-past-internet-became-decryptable",
+   "excerpt": "I understand this and the NSA announcement to mean “migrate off of P256/RSA-2048 ASAP” But even if we do so perfectly and immediately, essentially everything transmitted over the internet over the last 25 years is about…",
+   "date": "2026-12-04T08:14:26+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Who are the winners and losers from the Scottish Budget?",
+   "link": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
+   "date": "2026-12-04T06:26:00+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Who are the winners and losers from the Scottish Budget?",
+   "link": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
+   "date": "2026-12-04T06:26:00+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Giorcelligate and reinstatement",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/giorcelligate-and-reinstatement.html?utm_source=rss&utm_medium=rss&utm_campaign=giorcelligate-and-reinstatement",
+   "excerpt": "My colleague Vincent Geloso raised the question of, under what conditions, and after how much time, we might reinstate fraud-committing scholars to the regular research community. I do not recall anyone ever saying that…",
+   "date": "2026-12-04T05:31:18+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
    "title": "Number of billionaires hits record high, banking giant says",
    "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
    "excerpt": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
    "date": "2026-12-04T01:51:56+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "How to Localize a React App for German-Speaking Users with i18next",
+   "link": "https://www.freecodecamp.org/news/localize-react-app-german-i18next/",
+   "excerpt": "If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few unexpected challenges. Take German, for example. A simpl",
+   "date": "2026-12-04T00:49:50+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
   },
   {
    "title": "Why people see totally different social media comments",
@@ -80,18 +160,10 @@
    "topic": "Business"
   },
   {
-   "title": "Three pairs of scissors? How to win at Secret Santa gifting",
+   "title": "Silly, practical or thoughtful - what makes the best Secret Santa gift?",
    "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
    "excerpt": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
    "date": "2026-12-04T00:09:49+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-   "date": "2026-12-03T23:02:31+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -108,38 +180,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss",
    "excerpt": "Andy Burnham's comments come after speculation that streaming subscribers may be made to pay a levy to fund the BBC.",
    "date": "2026-12-03T21:29:18+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Scottish Budget 2027-28: What could you be paying in tax?",
-   "link": "https://www.bbc.co.uk/news/articles/cw9876neegg6o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "A guide to how your tax bill will affected by the latest Scottish government budget.",
-   "date": "2026-12-03T19:07:34+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "China seeks to regulate relationships between humans and robots",
-   "link": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-   "date": "2026-12-03T18:53:03+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "'There's nothing tangible in this Budget - it's performative empathy'",
-   "link": "https://www.bbc.co.uk/news/articles/cqx2elgnjyr0o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Scots on a range of incomes react to the Scottish Budget and how it will affect them",
-   "date": "2026-12-03T18:00:36+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-   "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The government says it supports the decision by Neso's board that fresh leadership was needed",
-   "date": "2026-12-03T17:49:22+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -190,22 +230,6 @@
    "date": "2026-12-03T15:50:52+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
-  },
-  {
-   "title": "The Briefing Room",
-   "link": "https://www.bbc.co.uk/sounds/play/m0034z78?at_medium=RSS&at_campaign=rss",
-   "excerpt": "David Aaronovitch looks at what's wrong with the UK's rental sector.",
-   "date": "2026-12-03T15:17:00+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Free Christmas Day lunch for those facing hardship",
-   "link": "https://www.bbc.co.uk/news/articles/c68083x9240ko?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Little Marrakesh is arranging a free takeaway meal on Christmas Day.",
-   "date": "2026-12-03T15:07:38+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "The cryptography rumors?",
@@ -352,22 +376,6 @@
    "topic": "Economy"
   },
   {
-   "title": "Michael Caine, RIP",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/michael-caine-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=michael-caine-rip",
-   "excerpt": "Sleuth (1972) is a wonderful movie. Of course he had many others. The post Michael Caine, RIP appeared first on Marginal REVOLUTION .",
-   "date": "2026-12-01T17:38:32+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Tuesday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-597.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-597",
-   "excerpt": "1. A quick take on post-quantum lattice-based algorithms. 2. Is this the socialist left-wing vision for Europe? How about financial repression, implied tax hikes, partial default on debt, inflation, and then…what…?…",
-   "date": "2026-12-01T17:31:23+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "How Social Engineering Attacks work and How to Defend Against Them",
    "link": "https://www.freecodecamp.org/news/social-engineering-attacks-developers/",
    "excerpt": "Developers spend a lot of time making sure their code is secure. They check dependencies, fix vulnerabilities, review pull requests, and try to catch anything that could put their applications at risk",
@@ -486,14 +494,6 @@
    "date": "2026-11-30T00:00:00+00:00",
    "source": "Our World in Data",
    "topic": "Data"
-  },
-  {
-   "title": "How Wearables Can Turn Your Body Into a Dashboard",
-   "link": "https://www.freecodecamp.org/news/how-wearables-can-turn-your-body-into-a-dashboard/",
-   "excerpt": "Have you ever found yourself waking up feeling perfectly normal and then being told by your wearable app that you've slept poorly? And perhaps not only that, but somehow finding yourself starting to f",
-   "date": "2026-11-25T20:11:21+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
   },
   {
    "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
