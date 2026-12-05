@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:43:29.137812+00:00",
+ "updated": "2026-12-05T15:03:56.804966+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -58,11 +58,35 @@
   },
   {
    "source": "FRED Blog",
-   "ok": false,
-   "error": "The read operation timed out"
+   "ok": true,
+   "count": 12
   }
  ],
  "articles": [
+  {
+   "title": "Community cafe tackles food poverty and isolation",
+   "link": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "New community kitchen will help those struggling with the cost of living and loneliness.",
+   "date": "2026-12-05T12:20:06+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Charter city for St. Nevis?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html?utm_source=rss&utm_medium=rss&utm_campaign=charter-city-for-st-nevis",
+   "excerpt": "A libertarian Caribbean enclave proposed by a bitcoin investor will receive sweeping powers, including its own court system and exemption from tax and environmental laws, according to a new government bill. The island…",
+   "date": "2026-12-05T08:06:57+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Thousands of toys on offer from £1 at charity sale",
+   "link": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.",
+   "date": "2026-12-05T07:16:33+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
   {
    "title": "Microinsurance sales from Kalshi?",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html?utm_source=rss&utm_medium=rss&utm_campaign=microinsurance-sales-from-kalshi",
@@ -168,17 +192,17 @@
    "topic": "Tech"
   },
   {
-   "title": "How much ££ on a Secret Santa present?",
+   "title": "How much do you spend on a Secret Santa present?",
    "link": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "For this week's Money Question, we're asking people about Secret Santa presents - how much to spend and the worst present they've received...",
+   "excerpt": "For this week's Money Question, we're asking people about Secret Santa presents - how much to spend and the worst present they've received.",
    "date": "2026-12-04T15:31:24+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "How much ££ on a Secret Santa present?",
+   "title": "How much do you spend on a Secret Santa present?",
    "link": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "For this week's Money Question, we're asking people about Secret Santa presents - how much to spend and the worst present they've received...",
+   "excerpt": "For this week's Money Question, we're asking people about Secret Santa presents - how much to spend and the worst present they've received.",
    "date": "2026-12-04T15:31:24+00:00",
    "source": "BBC Business",
    "topic": "Business"
@@ -196,22 +220,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
    "excerpt": "Economists had expected the economy to add 90,000 in the month.",
    "date": "2026-12-04T14:59:42+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Wall Street to launch all-night share trading",
-   "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-   "date": "2026-12-04T13:26:00+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-   "date": "2026-12-04T12:41:08+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -312,6 +320,14 @@
    "topic": "Economy"
   },
   {
+   "title": "Is the world economy moving in sync?",
+   "link": "https://fred.stlouisfed.org/blog/2026/12/is-the-world-economy-moving-in-sync",
+   "excerpt": "Since 2000, economic growth rates around the world have increasingly risen and fallen together.",
+   "date": "2026-12-03T08:00:00-06:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
    "title": "Emergent Ventures, 61st cohort",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html?utm_source=rss&utm_medium=rss&utm_campaign=emergent-ventures-61st-cohort",
    "excerpt": "Naomi Couriel, Buenos Aires, to become leading Spanish-language explainer of AI on YouTube. Vartan Shadarevian, Princeton economics, AI agents. Guntur Iqbal, Jakarta, writings on government and progress in Indonesia.…",
@@ -342,14 +358,6 @@
    "date": "2026-12-02T18:08:06+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
-  },
-  {
-   "title": "Wednesday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-582",
-   "excerpt": "1. Tracker of AI-enabled science? 2. “I’m confused by people who think that: 1) An aligned AI will be powerful enough to take all jobs; and 2) We can’t use the AI to figure out how to have meaning Why can’t we just ask…",
-   "date": "2026-12-02T17:15:15+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "How to Use SQLAlchemy ORM to Work with Databases in Python",
@@ -480,6 +488,14 @@
    "topic": "Math & Science"
   },
   {
+   "title": "CPI excluding energy commodities",
+   "link": "https://fred.stlouisfed.org/blog/2026/11/cpi-excluding-energy-commodities",
+   "excerpt": "The St. Louis Fed now publishes a version of CPI without energy commodities, to reduce the volatility in this price index.",
+   "date": "2026-11-30T08:00:00-06:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
    "title": "Egg production kills more animals than beef, pork, and lamb combined",
    "link": "https://ourworldindata.org/egg-production-kills-more-animals-than-beef-pork-and-lamb-combined",
    "excerpt": "Technology now offers us the opportunity to prevent billions of these deaths.",
@@ -536,6 +552,14 @@
    "topic": "Math & Science"
   },
   {
+   "title": "State and metro employment: Third quarter 2026",
+   "link": "https://fred.stlouisfed.org/blog/2026/11/state-and-metro-employment-third-quarter-2026",
+   "excerpt": "",
+   "date": "2026-11-23T08:54:00-06:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
    "title": "Federal Reserve announces College Fed Challenge winners",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
    "excerpt": "Federal Reserve announces College Fed Challenge winners",
@@ -560,11 +584,27 @@
    "topic": "Economy"
   },
   {
+   "title": "PCE price index excluding energy goods",
+   "link": "https://fred.stlouisfed.org/blog/2026/11/pce-price-index-excluding-energy-goods",
+   "excerpt": "The St Louis Fed now publishes a PCE price index without energy goods, to reduce the volatility in this price index.",
+   "date": "2026-11-19T08:00:00-06:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
    "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
    "excerpt": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
    "date": "2026-11-18T19:00:00+00:00",
    "source": "Federal Reserve",
+   "topic": "Economy"
+  },
+  {
+   "title": "Geographic differences in unemployment definitions",
+   "link": "https://fred.stlouisfed.org/blog/2026/11/geographic-differences-in-unemployment-definitions",
+   "excerpt": "There are six definitions of unemployment, with some constants and some variations, including regional differences.",
+   "date": "2026-11-16T08:00:00-06:00",
+   "source": "FRED Blog",
    "topic": "Economy"
   },
   {
@@ -600,6 +640,38 @@
    "topic": "Economy"
   },
   {
+   "title": "Price inflation measured by the Cleveland Fed's median PCE index",
+   "link": "https://fred.stlouisfed.org/blog/2026/11/price-inflation-measured-by-the-cleveland-feds-median-PCE-index",
+   "excerpt": "Median PCE inflation data from the Cleveland Fed help track the underlying trend in consumer prices.",
+   "date": "2026-11-12T08:00:00-06:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
+   "title": "How the AIES helps BEA measure industry output",
+   "link": "https://fred.stlouisfed.org/blog/2026/11/how-the-aies-helps-bea-measure-industry-output",
+   "excerpt": "The U.S. Census Bureau's Annual Integrated Economic Survey (AIES) is one of the building blocks of the Bureau of Economic Analysis (BEA) industry accounts.",
+   "date": "2026-11-09T08:00:00-06:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
+   "title": "Using the Annual Integrated Survey to recalibrate the monthly data",
+   "link": "https://fred.stlouisfed.org/blog/2026/11/using-the-annual-integrated-survey-to-recalibrate-the-monthly-data",
+   "excerpt": "The Census Bureau's Annual Integrated Economic Survey (AIES) is a benchmark to adjust speedier surveys that are released at higher frequencies",
+   "date": "2026-11-05T08:00:00-06:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
+   "title": "How do global merchandise exports change over time?",
+   "link": "https://fred.stlouisfed.org/blog/2026/11/how-do-global-merchandise-exports-change-over-time",
+   "excerpt": "Global merchandise exports ebb and flow and undergo large changes in relatively short spans.",
+   "date": "2026-11-02T08:00:00-06:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
    "title": "Around half of people will experience a mental health issue in their lifetime",
    "link": "https://ourworldindata.org/around-half-of-people-will-experience-a-mental-health-issue-in-their-lifetime",
    "excerpt": "What is someone’s risk of developing depression, anxiety, or other mental health issues at some point in their life?",
@@ -608,12 +680,36 @@
    "topic": "Data"
   },
   {
+   "title": "Updates to MSA maps in FRED",
+   "link": "https://fred.stlouisfed.org/blog/2026/10/updates-to-MSA-maps-in-FRED",
+   "excerpt": "FRED updates its metropolitan statistical area (MSA) maps to reflect the U.S. Census Bureau's core-based statistical area delineations.",
+   "date": "2026-10-29T08:00:00-05:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
+   "title": "Net domestic product",
+   "link": "https://fred.stlouisfed.org/blog/2026/10/net-domestic-product",
+   "excerpt": "Gross domestic product measures all production. Net domestic product removes production that replaces depreciated goods.",
+   "date": "2026-10-26T08:00:00-05:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
    "title": "How much development aid is spent on climate change?",
    "link": "https://ourworldindata.org/how-much-development-aid-is-spent-on-climate-change",
    "excerpt": "Around one-fifth of development aid is spent on climate-related projects. But what does climate-related mean, and does it crowd out other aid projects?",
    "date": "2026-10-26T00:00:00+00:00",
    "source": "Our World in Data",
    "topic": "Data"
+  },
+  {
+   "title": "Early signs of AI-driven productivity growth in the information sector?",
+   "link": "https://fred.stlouisfed.org/blog/2026/10/early-signs-of-ai-driven-productivity-growth-in-information-sector",
+   "excerpt": "Since the advent of GenAI, productivity in the information sector has grown much faster than usual and much faster than the overall economy.",
+   "date": "2026-10-22T08:00:00-05:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
   },
   {
    "title": "When do people experience mental health conditions for the first time?",
