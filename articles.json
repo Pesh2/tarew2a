@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:04:28.704722+00:00",
+ "updated": "2026-12-06T23:50:31.112767+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,6 +64,30 @@
  ],
  "articles": [
   {
+   "title": "The show so far",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html?utm_source=rss&utm_medium=rss&utm_campaign=the-show-so-far-2",
+   "excerpt": "New reporting from Reuters: – Google, OpenAI, and Anthropic have frozen all cryptography research at the request of the NSA. Anthropic stopped in October. Google stopped in November. – The NSA is considering new…",
+   "date": "2026-12-06T22:31:10+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+   "date": "2026-12-06T18:46:09+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Sunday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-593",
+   "excerpt": "1. You still can visit Cap-Haitien (Bloomberg). 2. Joan Didion favorite books? 3. Matt Huang on where cryptography is at right now. 4. The Nazi Party membership dataset. 5. Best Latin American albums of the year? And…",
+   "date": "2026-12-06T17:19:41+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
    "title": "Business secretary warns against laws to slow AI development",
    "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
    "excerpt": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
@@ -82,7 +106,7 @@
   {
    "title": "LaMonte Young, RIP",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/lamonte-young-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=lamonte-young-rip",
-   "excerpt": "One of the truly great and original composers of his time… The post LaMonte Young, RIP appeared first on Marginal REVOLUTION .",
+   "excerpt": "One of the truly great and original composers of his time, here is coverage from Pitchfork. The post LaMonte Young, RIP appeared first on Marginal REVOLUTION .",
    "date": "2026-12-06T12:34:05+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
@@ -216,14 +240,6 @@
    "topic": "Economy"
   },
   {
-   "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-   "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-   "date": "2026-12-05T03:44:06+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Federal Reserve Board announces approval of application by First Bancorp",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
    "excerpt": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -280,14 +296,6 @@
    "topic": "Economy"
   },
   {
-   "title": "Giorcelligate and reinstatement",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/giorcelligate-and-reinstatement.html?utm_source=rss&utm_medium=rss&utm_campaign=giorcelligate-and-reinstatement",
-   "excerpt": "My colleague Vincent Geloso raised the question of, under what conditions, and after how much time, we might reinstate fraud-committing scholars to the regular research community. I do not recall anyone ever saying that…",
-   "date": "2026-12-04T05:31:18+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "How to Localize a React App for German-Speaking Users with i18next",
    "link": "https://www.freecodecamp.org/news/localize-react-app-german-i18next/",
    "excerpt": "If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few unexpected challenges. Take German, for example. A simpl",
@@ -302,14 +310,6 @@
    "date": "2026-12-03T17:10:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
-  },
-  {
-   "title": "Thursday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-580.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-580",
-   "excerpt": "1. They no longer call it John Wayne Airport (NYT). 2. The divorce predictor app? 3. Trifonov discovers Latin American music (NYT). 4. Humanity was hitting a wall before AI came along. 5. Liechenstein has a funny kind…",
-   "date": "2026-12-03T17:04:10+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "Could AI be used to predict pregnancy complications?",
