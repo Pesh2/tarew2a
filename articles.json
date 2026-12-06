@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:44:55.108038+00:00",
+ "updated": "2026-12-06T05:27:07.006872+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -58,11 +58,43 @@
   },
   {
    "source": "FRED Blog",
-   "ok": false,
-   "error": "The read operation timed out"
+   "ok": true,
+   "count": 12
   }
  ],
  "articles": [
+  {
+   "title": "Incentives matter, installment #1637",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html?utm_source=rss&utm_medium=rss&utm_campaign=incentives-matter-installment-1637-3",
+   "excerpt": "This paper examines the association between judges’ financial holdings and the outcome of legal cases. Using novel data on financial disclosures of judges and the civil case information of public firms across district…",
+   "date": "2026-12-06T05:24:49+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Do you need a back-up bank account? Why millions of people already have one",
+   "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+   "date": "2026-12-06T00:57:49+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "People going without heating due to 'diabolical' price of oil",
+   "link": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
+   "date": "2026-12-06T00:04:01+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Carmen Guerra-Garcia: Exploring the physics of electrified gases",
+   "link": "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206",
+   "excerpt": "The associate professor’s research could advance lightning protection for planes, fuel combustion on land, and atmospheric conversion on Mars.",
+   "date": "2026-12-06T00:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
   {
    "title": "Saturday assorted links",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-589",
@@ -208,28 +240,12 @@
    "topic": "Business"
   },
   {
-   "title": "How much do you spend on a Secret Santa present?",
-   "link": "https://www.bbc.co.uk/news/videos/cv4gnr6kp3eeo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "For this week's Money Question, we're asking people about Secret Santa presents - how much to spend and the worst present they've received.",
-   "date": "2026-12-04T15:31:24+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
    "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
    "excerpt": "Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the animal kingdom. The post ‘They Should Be Dead’: How Snow Insects Survive Freezing…",
    "date": "2026-12-04T15:16:26+00:00",
    "source": "Quanta Magazine",
    "topic": "Math & Science"
-  },
-  {
-   "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Economists had expected the economy to add 90,000 in the month.",
-   "date": "2026-12-04T14:59:42+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "What if the past internet became decryptable?",
@@ -328,11 +344,11 @@
    "topic": "Economy"
   },
   {
-   "title": "Emergent Ventures, 61st cohort",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/emergent-ventures-61st-cohort.html?utm_source=rss&utm_medium=rss&utm_campaign=emergent-ventures-61st-cohort",
-   "excerpt": "Naomi Couriel, Buenos Aires, to become leading Spanish-language explainer of AI on YouTube. Vartan Shadarevian, Princeton economics, AI agents. Guntur Iqbal, Jakarta, writings on government and progress in Indonesia.…",
-   "date": "2026-12-03T06:28:46+00:00",
-   "source": "Marginal Revolution",
+   "title": "Is the world economy moving in sync?",
+   "link": "https://fred.stlouisfed.org/blog/2026/12/is-the-world-economy-moving-in-sync",
+   "excerpt": "Since 2000, economic growth rates around the world have increasingly risen and fallen together.",
+   "date": "2026-12-03T08:00:00-06:00",
+   "source": "FRED Blog",
    "topic": "Economy"
   },
   {
@@ -464,20 +480,20 @@
    "topic": "Tech"
   },
   {
-   "title": "At MIT, Darío Gil SM ’00, PhD ’03 says, “we are in the middle of a computing revolution”",
-   "link": "https://news.mit.edu/2026/mit-dario-gil-says-we-are-middle-computing-revolution-1130",
-   "excerpt": "The U.S. under secretary for science spoke at the 2026 Nano Summit about the Genesis mission, AI acceleration, and the future of education.",
-   "date": "2026-11-30T16:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "Does Behavior Emerge From Beyond the Physical World?",
    "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
    "excerpt": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems. The post Does Behavior Emerge From Beyond the Physical…",
    "date": "2026-11-30T15:14:15+00:00",
    "source": "Quanta Magazine",
    "topic": "Math & Science"
+  },
+  {
+   "title": "CPI excluding energy commodities",
+   "link": "https://fred.stlouisfed.org/blog/2026/11/cpi-excluding-energy-commodities",
+   "excerpt": "The St. Louis Fed now publishes a version of CPI without energy commodities, to reduce the volatility in this price index.",
+   "date": "2026-11-30T08:00:00-06:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
   },
   {
    "title": "Egg production kills more animals than beef, pork, and lamb combined",
@@ -536,6 +552,14 @@
    "topic": "Math & Science"
   },
   {
+   "title": "State and metro employment: Third quarter 2026",
+   "link": "https://fred.stlouisfed.org/blog/2026/11/state-and-metro-employment-third-quarter-2026",
+   "excerpt": "",
+   "date": "2026-11-23T08:54:00-06:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
    "title": "Federal Reserve announces College Fed Challenge winners",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
    "excerpt": "Federal Reserve announces College Fed Challenge winners",
@@ -560,11 +584,27 @@
    "topic": "Economy"
   },
   {
+   "title": "PCE price index excluding energy goods",
+   "link": "https://fred.stlouisfed.org/blog/2026/11/pce-price-index-excluding-energy-goods",
+   "excerpt": "The St Louis Fed now publishes a PCE price index without energy goods, to reduce the volatility in this price index.",
+   "date": "2026-11-19T08:00:00-06:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
    "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
    "excerpt": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
    "date": "2026-11-18T19:00:00+00:00",
    "source": "Federal Reserve",
+   "topic": "Economy"
+  },
+  {
+   "title": "Geographic differences in unemployment definitions",
+   "link": "https://fred.stlouisfed.org/blog/2026/11/geographic-differences-in-unemployment-definitions",
+   "excerpt": "There are six definitions of unemployment, with some constants and some variations, including regional differences.",
+   "date": "2026-11-16T08:00:00-06:00",
+   "source": "FRED Blog",
    "topic": "Economy"
   },
   {
@@ -600,6 +640,38 @@
    "topic": "Economy"
   },
   {
+   "title": "Price inflation measured by the Cleveland Fed's median PCE index",
+   "link": "https://fred.stlouisfed.org/blog/2026/11/price-inflation-measured-by-the-cleveland-feds-median-PCE-index",
+   "excerpt": "Median PCE inflation data from the Cleveland Fed help track the underlying trend in consumer prices.",
+   "date": "2026-11-12T08:00:00-06:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
+   "title": "How the AIES helps BEA measure industry output",
+   "link": "https://fred.stlouisfed.org/blog/2026/11/how-the-aies-helps-bea-measure-industry-output",
+   "excerpt": "The U.S. Census Bureau's Annual Integrated Economic Survey (AIES) is one of the building blocks of the Bureau of Economic Analysis (BEA) industry accounts.",
+   "date": "2026-11-09T08:00:00-06:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
+   "title": "Using the Annual Integrated Survey to recalibrate the monthly data",
+   "link": "https://fred.stlouisfed.org/blog/2026/11/using-the-annual-integrated-survey-to-recalibrate-the-monthly-data",
+   "excerpt": "The Census Bureau's Annual Integrated Economic Survey (AIES) is a benchmark to adjust speedier surveys that are released at higher frequencies",
+   "date": "2026-11-05T08:00:00-06:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
+   "title": "How do global merchandise exports change over time?",
+   "link": "https://fred.stlouisfed.org/blog/2026/11/how-do-global-merchandise-exports-change-over-time",
+   "excerpt": "Global merchandise exports ebb and flow and undergo large changes in relatively short spans.",
+   "date": "2026-11-02T08:00:00-06:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
    "title": "Around half of people will experience a mental health issue in their lifetime",
    "link": "https://ourworldindata.org/around-half-of-people-will-experience-a-mental-health-issue-in-their-lifetime",
    "excerpt": "What is someone’s risk of developing depression, anxiety, or other mental health issues at some point in their life?",
@@ -608,12 +680,36 @@
    "topic": "Data"
   },
   {
+   "title": "Updates to MSA maps in FRED",
+   "link": "https://fred.stlouisfed.org/blog/2026/10/updates-to-MSA-maps-in-FRED",
+   "excerpt": "FRED updates its metropolitan statistical area (MSA) maps to reflect the U.S. Census Bureau's core-based statistical area delineations.",
+   "date": "2026-10-29T08:00:00-05:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
+   "title": "Net domestic product",
+   "link": "https://fred.stlouisfed.org/blog/2026/10/net-domestic-product",
+   "excerpt": "Gross domestic product measures all production. Net domestic product removes production that replaces depreciated goods.",
+   "date": "2026-10-26T08:00:00-05:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
    "title": "How much development aid is spent on climate change?",
    "link": "https://ourworldindata.org/how-much-development-aid-is-spent-on-climate-change",
    "excerpt": "Around one-fifth of development aid is spent on climate-related projects. But what does climate-related mean, and does it crowd out other aid projects?",
    "date": "2026-10-26T00:00:00+00:00",
    "source": "Our World in Data",
    "topic": "Data"
+  },
+  {
+   "title": "Early signs of AI-driven productivity growth in the information sector?",
+   "link": "https://fred.stlouisfed.org/blog/2026/10/early-signs-of-ai-driven-productivity-growth-in-information-sector",
+   "excerpt": "Since the advent of GenAI, productivity in the information sector has grown much faster than usual and much faster than the overall economy.",
+   "date": "2026-10-22T08:00:00-05:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
   },
   {
    "title": "When do people experience mental health conditions for the first time?",
