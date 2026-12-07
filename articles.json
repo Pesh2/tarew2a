@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:49:31.404594+00:00",
+ "updated": "2026-12-07T18:13:01.949669+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,44 +64,196 @@
  ],
  "articles": [
   {
-   "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+   "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+   "date": "2026-12-07T17:49:22+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Monday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-589",
+   "excerpt": "1. Embarrassment. Uh oh. And from a lawyer. And more yet. And an AI investigation. And some biting comments from Ben Ansell. 2. How did octopus brains get so big? (NYT) 3. Our World in Data is hiring a writer. 4. NYT…",
+   "date": "2026-12-07T16:54:21+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Report calls for government spending transparency",
+   "link": "https://www.bbc.co.uk/news/articles/cmewv781exqgo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Report says it is more important than ever the government can demonstrate how public money is spent.",
+   "date": "2026-12-07T15:36:27+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+   "link": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+   "excerpt": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick. The post What Can We Learn From the Absurdity of…",
+   "date": "2026-12-07T15:30:54+00:00",
+   "source": "Quanta Magazine",
+   "topic": "Math & Science"
+  },
+  {
+   "title": "How to Build a Retro Dashboard with WebDataRocks, Highcharts, and Pure CSS",
+   "link": "https://www.freecodecamp.org/news/how-to-build-a-retro-dashboard-with-webdatarocks-highcharts-and-pure-css/",
+   "excerpt": "Hi! I'm Daria, and I'm back with another data visualization pet project. In my previous tutorial, I built a university ranking dashboard that you can check out here. This time, I wanted to try somethi",
+   "date": "2026-12-07T14:55:53+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "I save £10k a year in childcare by crossing the border",
+   "link": "https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&at_campaign=rss",
+   "excerpt": "One parent from Northern Ireland says she saves £10,000 a year by sending her child to a nursery in the Republic.",
+   "date": "2026-12-07T14:52:24+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "What Changed in DMARC in 2026? How to Update Your Records for RFC 9989",
+   "link": "https://www.freecodecamp.org/news/dmarc-rfc-9989-changes/",
+   "excerpt": "If you own a domain that sends email, whether it's for a company, an app that sends password resets and receipts, or a personal website, DMARC is one way to keep email that pretends to come from your",
+   "date": "2026-12-07T14:51:47+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+   "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "A combination of the two companies would have marked one of the largest mergers in history.",
+   "date": "2026-12-07T14:50:45+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "What does Bezos investment mean for Liverpool?",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ck4gnxrxz34qo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "BBC Sport's Sam Harris breaks down Jeff Bezos' new investment into Liverpool.",
+   "date": "2026-12-07T14:06:15+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "What this remote location reveals about your energy bills",
+   "link": "https://www.bbc.co.uk/news/videos/cqm25k82zgpdo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Millions of families face steep rises in energy bills this January when the cap that controls what most households pay for energy is predicted to go up by more than 15 per cent. Zoe Conway investigates why Britain's…",
+   "date": "2026-12-07T13:11:04+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "The Economics of Trinity: Who Really Benefits from a Giant Gas Discovery?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery",
+   "excerpt": "The new Netflix thriller, Trinity, opens with three world powers converging on a region near the Antarctic in order to take control of a giant, newly-discovered, gas field. As an economist, my reaction was meh–just let…",
+   "date": "2026-12-07T12:17:17+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Structural Macroeconomics with AI Agents",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html?utm_source=rss&utm_medium=rss&utm_campaign=structural-macroeconomics-with-ai-agents",
+   "excerpt": "We propose a method for estimating and simulating dynamic structural models in which the rational-expectations decision rule is replaced by the forward pass of a pre-trained large language model. We consider a…",
+   "date": "2026-12-07T12:01:05+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "New 23-hour-a-day Wall Street trading kicks off",
    "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
-   "date": "2026-12-07T04:25:00+00:00",
+   "excerpt": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+   "date": "2026-12-07T11:56:44+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "India wants to be a chip powerhouse. What's standing in its way?",
-   "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
-   "date": "2026-12-07T00:28:13+00:00",
+   "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
+   "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
+   "date": "2026-12-07T10:47:52+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+   "title": "Distilleries say tax rises forcing them to change how they work",
+   "link": "https://www.bbc.co.uk/news/articles/ckn801pp80g4o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Two Warwickshire distillers speak as the duty paid on a bottle of gin will rise again in February.",
+   "date": "2026-12-07T09:30:42+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Are you already spending too much? Here's how to stop",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+   "date": "2026-12-07T09:11:39+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Are you already spending too much? Here's how to stop",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+   "date": "2026-12-07T09:11:39+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Warning ticket prices will rise if more budget airlines collapse",
    "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
    "excerpt": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-   "date": "2026-12-07T00:05:38+00:00",
+   "date": "2026-12-07T09:09:20+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
-   "date": "2026-12-07T00:05:33+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
+   "title": "What does it mean to be a scientist in a world with AI?",
+   "link": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
+   "excerpt": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
+   "date": "2026-12-07T09:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
   },
   {
-   "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
-   "date": "2026-12-07T00:05:33+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
+   "title": "Real GDP by county: 2025",
+   "link": "https://fred.stlouisfed.org/blog/2026/12/real-gdp-by-county-2025",
+   "excerpt": "On December 2, 2026, the Bureau of Economic Analysis released their 2025 real GDP breakdown at the county level. Here are some highlights from the data set",
+   "date": "2026-12-07T08:00:00-06:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
+   "title": "Ideas that were surprisingly early, or late",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html?utm_source=rss&utm_medium=rss&utm_campaign=ideas-that-were-surprisingly-early-or-late",
+   "excerpt": "Here are a few ideas or practices that came surprisingly early: Smelting copper in furnaces at 1100 degrees Celsius, in 3500 BC Babylonians can forecast eclipses decades in advance, 700 BC Cataract surgery in Inda, 600…",
+   "date": "2026-12-07T06:11:37+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Graduate class introduces little-known Dutch artworks to the world",
+   "link": "https://news.mit.edu/2026/graduate-class-introduces-little-known-dutch-artworks-to-the-world-1207",
+   "excerpt": "The students have drawn from 17th-century paintings and drawings donated to the Institute, to curate a public show at the MIT Museum.",
+   "date": "2026-12-07T05:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
+   "link": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
+   "excerpt": "Their new technique could help scientists explore gravity’s effects at the quantum scale.",
+   "date": "2026-12-07T05:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "AI leaders say they want transparency — here’s one metric they could start with",
+   "link": "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with",
+   "excerpt": "Understanding what drives AI progress requires data on the computing power going into new models. AI companies already track these numbers — they should have to publish them.",
+   "date": "2026-12-07T00:00:00+00:00",
+   "source": "Our World in Data",
+   "topic": "Data"
   },
   {
    "title": "The show so far",
@@ -112,36 +264,12 @@
    "topic": "Economy"
   },
   {
-   "title": "The powerful figures and detail behind Man City deception - over 958 pages",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
-   "date": "2026-12-06T18:46:09+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Sunday assorted links",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-593",
    "excerpt": "1. You still can visit Cap-Haitien (Bloomberg). 2. Joan Didion favorite books? 3. Matt Huang on where cryptography is at right now. 4. The Nazi Party membership dataset. 5. Best Latin American albums of the year? And…",
    "date": "2026-12-06T17:19:41+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Business secretary warns against laws to slow AI development",
-   "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
-   "date": "2026-12-06T14:43:37+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
-   "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
-   "date": "2026-12-06T12:58:27+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "LaMonte Young, RIP",
@@ -160,22 +288,6 @@
    "topic": "Economy"
   },
   {
-   "title": "Two British men freed after 18 years in Dubai prison",
-   "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
-   "date": "2026-12-06T11:04:08+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "'Mixed emotions' as bed poverty charity makes 20,000th delivery",
-   "link": "https://www.bbc.co.uk/news/articles/cqy0e56j442jo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Zarach founder Bex Wilson says she's gutted there's still such a need for support.",
-   "date": "2026-12-06T07:30:21+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "To what extent can AI replace economists?",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html?utm_source=rss&utm_medium=rss&utm_campaign=to-what-extent-can-ai-replace-economists",
    "excerpt": "Clare Lombardelli, the Bank of England deputy governor for monetary policy, acknowledged at a conference last month that AI would “totally transform the profession” — hinting the BoE might employ fewer economists,…",
@@ -190,22 +302,6 @@
    "date": "2026-12-06T05:24:49+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-   "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-   "date": "2026-12-06T01:04:36+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Do you need a back-up bank account? Why millions of people already have one",
-   "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
-   "date": "2026-12-06T00:57:49+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Carmen Guerra-Garcia: Exploring the physics of electrified gases",
@@ -232,35 +328,11 @@
    "topic": "Economy"
   },
   {
-   "title": "Microinsurance sales from Kalshi?",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/microinsurance-sales-from-kalshi.html?utm_source=rss&utm_medium=rss&utm_campaign=microinsurance-sales-from-kalshi",
-   "excerpt": "Kalshi wants small business owners to think of its event contracts as a kind of insurance. Nicolas Hull, the prediction market’s director of business development, calls the offering “almost a form of microinsurance”. He…",
-   "date": "2026-12-05T05:25:27+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "Federal Reserve Board announces approval of application by First Bancorp",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
    "excerpt": "Federal Reserve Board announces approval of application by First Bancorp",
    "date": "2026-12-04T21:30:00+00:00",
    "source": "Federal Reserve",
-   "topic": "Economy"
-  },
-  {
-   "title": "Friday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-602.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-602",
-   "excerpt": "1. Six-page version of the Riemann proof. 2. Fining Netflix for an AI reconstruction of Michelangelo’s David’s penis. 3. Things Done Well — Substack on British institutional successes. 4. Home Depot. 5. Health economist…",
-   "date": "2026-12-04T18:14:48+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "High-skilled immigration and wages",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/high-skilled-immigration-and-wages.html?utm_source=rss&utm_medium=rss&utm_campaign=high-skilled-immigration-and-wages",
-   "excerpt": "From Adam Ozimek and Jiaxin He: George Borjas is out with a new paper in which he claims, once again, to find a negative effect from high-skilled immigration. This time he alleges that temporary skilled workers like…",
-   "date": "2026-12-04T16:57:24+00:00",
-   "source": "Marginal Revolution",
    "topic": "Economy"
   },
   {
@@ -286,14 +358,6 @@
    "date": "2026-12-04T15:16:26+00:00",
    "source": "Quanta Magazine",
    "topic": "Math & Science"
-  },
-  {
-   "title": "What if the past internet became decryptable?",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/what-if-the-past-internet-became-decryptable.html?utm_source=rss&utm_medium=rss&utm_campaign=what-if-the-past-internet-became-decryptable",
-   "excerpt": "I understand this and the NSA announcement to mean “migrate off of P256/RSA-2048 ASAP” But even if we do so perfectly and immediately, essentially everything transmitted over the internet over the last 25 years is about…",
-   "date": "2026-12-04T08:14:26+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "How to Localize a React App for German-Speaking Users with i18next",
@@ -350,14 +414,6 @@
    "date": "2026-12-03T08:00:00-06:00",
    "source": "FRED Blog",
    "topic": "Economy"
-  },
-  {
-   "title": "Exploring the “quality of life” factor in drug development",
-   "link": "https://news.mit.edu/2026/thea-appelbaum-licht-quality-life-drug-development-1203",
-   "excerpt": "HASTS doctoral student Thea Applebaum Licht researches the institutional, financial, and societal forces shaping the pharmaceutical industry.",
-   "date": "2026-12-03T00:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
   },
   {
    "title": "The Math Behind Using LoRA to Fine-Tune LLMs",
@@ -432,14 +488,6 @@
    "topic": "Tech"
   },
   {
-   "title": "How to Standardize Healthcare Data Using OMOP CDM and PySpark",
-   "link": "https://www.freecodecamp.org/news/how-to-standardize-healthcare-data-using-omop-cdm-and-pyspark/",
-   "excerpt": "Healthcare data comes from various systems like electronic health records (EHRs), laboratory systems, pharmacies, medical imaging systems, and billing applications. And each system may use different d",
-   "date": "2026-12-01T16:43:13+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
    "title": "A new form of memory helps robots learn complex skills",
    "link": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
    "excerpt": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
@@ -452,30 +500,6 @@
    "link": "https://news.mit.edu/2026/balancing-performance-while-transforming-integrated-power-business-1201",
    "excerpt": "At MIT, Equinor U.S. SVP Molly Morris outlined how the company leverages operational expertise to become a broader energy company and continue to evolve within the energy market.",
    "date": "2026-12-01T16:10:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "Learn Cybersecurity for Back End Developers",
-   "link": "https://www.freecodecamp.org/news/learn-cybersecurity-for-back-end-developers/",
-   "excerpt": "STRIDE is a checklist for spotting what could go wrong in an application at design time, and the OWASP Top 10 is a shared list of the web vulnerabilities that developers most often release into live a",
-   "date": "2026-12-01T15:48:08+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
-   "title": "Lincoln Laboratory’s Pamela Evans appointed chair of Air Force Scientific Advisory Board",
-   "link": "https://news.mit.edu/2026/pamela-evans-appointed-air-force-scientific-advisory-board-chair-1201",
-   "excerpt": "She will lead an independent panel advising senior US Air Force and US Space Force leadership.",
-   "date": "2026-12-01T15:45:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "New study improves error correction in quantum systems",
-   "link": "https://news.mit.edu/2026/new-study-improves-error-correction-in-quantum-systems-1201",
-   "excerpt": "Researchers introduce SOGRAND, a faster, more accurate way to fix errors in long, complex quantum computations.",
-   "date": "2026-12-01T00:00:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
   },
@@ -542,14 +566,6 @@
    "date": "2026-11-24T19:00:00+00:00",
    "source": "Federal Reserve",
    "topic": "Economy"
-  },
-  {
-   "title": "The Incredible, Elegant DNA Repair System Makes Gene Editing Work",
-   "link": "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123/",
-   "excerpt": "Genetic information is sturdy, but its physical structure is sensitive. Natural tools for repairing a cell’s thousands of daily injuries are fundamental to gene-editing technologies. The post The Incredible, Elegant DNA…",
-   "date": "2026-11-23T15:27:11+00:00",
-   "source": "Quanta Magazine",
-   "topic": "Math & Science"
   },
   {
    "title": "State and metro employment: Third quarter 2026",
@@ -704,14 +720,6 @@
    "topic": "Data"
   },
   {
-   "title": "Early signs of AI-driven productivity growth in the information sector?",
-   "link": "https://fred.stlouisfed.org/blog/2026/10/early-signs-of-ai-driven-productivity-growth-in-information-sector",
-   "excerpt": "Since the advent of GenAI, productivity in the information sector has grown much faster than usual and much faster than the overall economy.",
-   "date": "2026-10-22T08:00:00-05:00",
-   "source": "FRED Blog",
-   "topic": "Economy"
-  },
-  {
    "title": "When do people experience mental health conditions for the first time?",
    "link": "https://ourworldindata.org/when-do-people-experience-mental-health-conditions-for-the-first-time",
    "excerpt": "Knowing when people are most at risk allows us to offer support when it might make the biggest difference.",
@@ -732,14 +740,6 @@
    "link": "https://ourworldindata.org/what-impact-will-climate-change-have-on-malaria",
    "excerpt": "More than 600,000 people die from malaria every year. Will climate change make this worse?",
    "date": "2026-10-05T00:00:00+00:00",
-   "source": "Our World in Data",
-   "topic": "Data"
-  },
-  {
-   "title": "How high is current immigration to the United States in historical perspective?",
-   "link": "https://ourworldindata.org/how-high-is-current-immigration-to-the-united-states-in-historical-perspective",
-   "excerpt": "We use long-run census data to understand the scale of recent US migration trends, and how these compare to previous centuries.",
-   "date": "2026-09-21T00:00:00+00:00",
    "source": "Our World in Data",
    "topic": "Data"
   },
