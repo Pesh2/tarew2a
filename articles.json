@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:50:31.112767+00:00",
+ "updated": "2026-12-07T05:49:31.404594+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -63,6 +63,46 @@
   }
  ],
  "articles": [
+  {
+   "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+   "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+   "date": "2026-12-07T04:25:00+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "India wants to be a chip powerhouse. What's standing in its way?",
+   "link": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+   "date": "2026-12-07T00:28:13+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+   "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
+   "date": "2026-12-07T00:05:38+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+   "date": "2026-12-07T00:05:33+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Dodging rounds and ditching impulse buys – three ways to save in December",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+   "date": "2026-12-07T00:05:33+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
   {
    "title": "The show so far",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html?utm_source=rss&utm_medium=rss&utm_campaign=the-show-so-far-2",
@@ -168,22 +208,6 @@
    "topic": "Business"
   },
   {
-   "title": "Do you need a back-up bank account? Why millions of people already have one",
-   "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
-   "date": "2026-12-06T00:57:49+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "People going without heating due to 'diabolical' price of oil",
-   "link": "https://www.bbc.co.uk/news/articles/c64gnre0rjrjo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The latest data from the consumer council suggests 500 litres of home heating oil this week costs £485.36.",
-   "date": "2026-12-06T00:04:01+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Carmen Guerra-Garcia: Exploring the physics of electrified gases",
    "link": "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206",
    "excerpt": "The associate professor’s research could advance lightning protection for planes, fuel combustion on land, and atmospheric conversion on Mars.",
@@ -200,36 +224,12 @@
    "topic": "Economy"
   },
   {
-   "title": "Community cafe tackles food poverty and isolation",
-   "link": "https://www.bbc.co.uk/news/articles/c9ly4dnlyd5mo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "New community kitchen will help those struggling with the cost of living and loneliness.",
-   "date": "2026-12-05T12:20:06+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-   "date": "2026-12-05T10:59:40+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Charter city for St. Nevis?",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html?utm_source=rss&utm_medium=rss&utm_campaign=charter-city-for-st-nevis",
    "excerpt": "A libertarian Caribbean enclave proposed by a bitcoin investor will receive sweeping powers, including its own court system and exemption from tax and environmental laws, according to a new government bill. The island…",
    "date": "2026-12-05T08:06:57+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Thousands of toys on offer from £1 at charity sale",
-   "link": "https://www.bbc.co.uk/news/articles/cr8685y8q11qo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Jacob's Well Appeal says it wants to help families who are struggling financially over Christmas.",
-   "date": "2026-12-05T07:16:33+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Microinsurance sales from Kalshi?",
