@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T06:57:40.942260+00:00",
+ "updated": "2026-12-08T21:05:28.214939+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,12 +64,156 @@
  ],
  "articles": [
   {
-   "title": "Retail giant Woolworths websites down after new suspected cyberattack",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "It comes days after the Australian firm said a database with the information of 14m customers was breached.",
-   "date": "2026-12-08T06:52:29+00:00",
+   "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
+   "link": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+   "excerpt": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
+   "date": "2026-12-09T14:20:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+   "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+   "date": "2026-12-08T18:58:15+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "World on borrowed time with AI safety, Microsoft warns",
+   "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+   "date": "2026-12-08T17:47:05+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "How to Build a Job Search Engine with PostgreSQL and pgvector",
+   "link": "https://www.freecodecamp.org/news/build-job-search-engine-postgresql-pgvector/",
+   "excerpt": "Job boards allow you to search through their listings for a role that you like and want to apply for. They often do this with a plain old keyword search or the relatively new vector (semantic) search.",
+   "date": "2026-12-08T17:45:06+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "Tuesday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-598",
+   "excerpt": "1. AI-driven growth and the change in the primary deficit? 2. A Matt Clancy scenario for semi-explosive growth. 3. Fertility and status correlations, across the American decades. 4. Latin America embraces data centers…",
+   "date": "2026-12-08T17:04:29+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
+   "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
+   "date": "2026-12-08T15:47:05+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Not the worst news",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/not-the-worst-news-2.html?utm_source=rss&utm_medium=rss&utm_campaign=not-the-worst-news-2",
+   "excerpt": "Productivity trends are especially important to view over the longer-term, nonetheless: U.S. nonfarm business labor productivity grew at a 4.9% annualized rate in the third quarter of 2026, revised sharply up from the…",
+   "date": "2026-12-08T15:04:27+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "GMU assistant professor of economics advertisement",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/gmu-assistant-professor-of-economics-advertisement.html?utm_source=rss&utm_medium=rss&utm_campaign=gmu-assistant-professor-of-economics-advertisement",
+   "excerpt": "Two tenure-track slots, here is the ad. The post GMU assistant professor of economics advertisement appeared first on Marginal REVOLUTION .",
+   "date": "2026-12-08T13:57:47+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "'Don't go without', says council in festive food offer",
+   "link": "https://www.bbc.co.uk/news/articles/cmx27142y534o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Hot meals and free hampers are among the support on offer in Wolverhampton.",
+   "date": "2026-12-08T13:56:50+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "MIT student leaders: Q&A with Johnnie Jones VI, a conversation-starter at Camp Infinite",
+   "link": "https://news.mit.edu/2026/mit-student-leaders-qa-johnnie-jones-camp-infinite-1208",
+   "excerpt": "The senior mathematics major helps first-year MIT students discover what they want from the Institute — and themselves — during a three-day pre-orientation program.",
+   "date": "2026-12-08T13:45:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+   "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+   "date": "2026-12-08T13:37:16+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+   "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+   "date": "2026-12-08T13:37:16+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Trump given NBA championship ring",
+   "link": "https://www.bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko?at_medium=RSS&at_campaign=rss",
+   "excerpt": "BBC Sport's Sam Harris explains how US President Donald Trump was given an NBA championship ring.",
+   "date": "2026-12-08T12:59:47+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Tories pledge to scrap stamp duty on shares for most companies",
+   "link": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
+   "date": "2026-12-08T12:40:14+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
+   "date": "2026-12-08T11:35:44+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "India to release bulk whisky held in trade tariff row",
+   "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
+   "date": "2026-12-08T11:13:22+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+   "date": "2026-12-08T10:17:17+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
+   "link": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
+   "date": "2026-12-08T08:53:27+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Questions that are rarely asked",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-rarely-asked-23.html?utm_source=rss&utm_medium=rss&utm_campaign=questions-that-are-rarely-asked-23",
+   "excerpt": "every human being on earth is going to die in 24 hours unless you press a button that sentences a random person to an eternity (INFINITY YEARS) in a locked room. do you press the button? Here are the poll results.…",
+   "date": "2026-12-08T07:54:13+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
   },
   {
    "title": "Classical music listening in 2026",
@@ -80,60 +224,12 @@
    "topic": "Economy"
   },
   {
-   "title": "Moment French billionaire is slapped in the face as he arrives at court",
-   "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
-   "date": "2026-12-08T02:05:35+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "More than 10,000 homes built on flood-risk land this year",
-   "link": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
-   "date": "2026-12-08T01:30:12+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
-   "date": "2026-12-08T01:09:29+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
-   "link": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
-   "date": "2026-12-08T00:00:20+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "How to Build a Container Runtime in Go",
    "link": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
    "excerpt": "When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di",
    "date": "2026-12-07T22:53:45+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
-  },
-  {
-   "title": "Social media to be banned for under-16s from May",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
-   "date": "2026-12-07T22:30:03+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-   "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
-   "date": "2026-12-07T21:16:30+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Following the question",
@@ -168,14 +264,6 @@
    "topic": "Tech"
   },
   {
-   "title": "Report calls for government spending transparency",
-   "link": "https://www.bbc.co.uk/news/articles/cmewv781exqgo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Report says it is more important than ever the government can demonstrate how public money is spent.",
-   "date": "2026-12-07T15:36:27+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
    "link": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
    "excerpt": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick. The post What Can We Learn From the Absurdity of…",
@@ -192,44 +280,12 @@
    "topic": "Tech"
   },
   {
-   "title": "I save £10k a year in childcare by crossing the border",
-   "link": "https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&at_campaign=rss",
-   "excerpt": "One parent from Northern Ireland says she saves £10,000 a year by sending her child to a nursery in the Republic.",
-   "date": "2026-12-07T14:52:24+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "What Changed in DMARC in 2026? How to Update Your Records for RFC 9989",
    "link": "https://www.freecodecamp.org/news/dmarc-rfc-9989-changes/",
    "excerpt": "If you own a domain that sends email, whether it's for a company, an app that sends password resets and receipts, or a personal website, DMARC is one way to keep email that pretends to come from your",
    "date": "2026-12-07T14:51:47+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
-  },
-  {
-   "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-   "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "A combination of the two companies would have marked one of the largest mergers in history.",
-   "date": "2026-12-07T14:50:45+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "What does Bezos investment mean for Liverpool?",
-   "link": "https://www.bbc.co.uk/sport/football/videos/ck4gnxrxz34qo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "BBC Sport's Sam Harris breaks down Jeff Bezos' new investment into Liverpool.",
-   "date": "2026-12-07T14:06:15+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "What this remote location reveals about your energy bills",
-   "link": "https://www.bbc.co.uk/news/videos/cqm25k82zgpdo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Millions of families face steep rises in energy bills this January when the cap that controls what most households pay for energy is predicted to go up by more than 15 per cent. Zoe Conway investigates why Britain's…",
-   "date": "2026-12-07T13:11:04+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "The Economics of Trinity: Who Really Benefits from a Giant Gas Discovery?",
@@ -320,44 +376,12 @@
    "topic": "Economy"
   },
   {
-   "title": "Tsimerman on the What Riemann Heralds",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/tsimerman-on-the-what-riemann-means.html?utm_source=rss&utm_medium=rss&utm_campaign=tsimerman-on-the-what-riemann-means",
-   "excerpt": "Fields Medalist Jacob Tsimerman: Riemann was the herald not just of new math but of the singularity, an unrecognizable world of new science that will look like magic to us. https://t.co/yGOGMsnXiK — Alex Tabarrok…",
-   "date": "2026-12-06T12:11:48+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "To what extent can AI replace economists?",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/to-what-extent-can-ai-replace-economists.html?utm_source=rss&utm_medium=rss&utm_campaign=to-what-extent-can-ai-replace-economists",
-   "excerpt": "Clare Lombardelli, the Bank of England deputy governor for monetary policy, acknowledged at a conference last month that AI would “totally transform the profession” — hinting the BoE might employ fewer economists,…",
-   "date": "2026-12-06T07:21:36+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Incentives matter, installment #1637",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-installment-1637-3.html?utm_source=rss&utm_medium=rss&utm_campaign=incentives-matter-installment-1637-3",
-   "excerpt": "This paper examines the association between judges’ financial holdings and the outcome of legal cases. Using novel data on financial disclosures of judges and the civil case information of public firms across district…",
-   "date": "2026-12-06T05:24:49+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "Carmen Guerra-Garcia: Exploring the physics of electrified gases",
    "link": "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206",
    "excerpt": "The associate professor’s research could advance lightning protection for planes, fuel combustion on land, and atmospheric conversion on Mars.",
    "date": "2026-12-06T00:00:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
-  },
-  {
-   "title": "Saturday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-589",
-   "excerpt": "1. Has the redevelopment of downtown Buffalo stalled? 2. Dwarkesh’s regulatory proposal: “Anthropic and OpenAI should commit to publicly deploy any new model before using it for RSI.” 3. One-person companies in China.…",
-   "date": "2026-12-05T16:43:51+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -456,36 +480,12 @@
    "topic": "Tech"
   },
   {
-   "title": "How to Use SQLAlchemy ORM to Work with Databases in Python",
-   "link": "https://www.freecodecamp.org/news/how-to-use-sqlalchemy-orm-to-work-with-databases-in-python/",
-   "excerpt": "Python applications often store their data in relational databases. When you write the SQL yourself, you also have to turn rows into objects, link related records, and protect queries against SQL inje",
-   "date": "2026-12-02T16:40:20+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
    "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
    "link": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
    "excerpt": "A widely studied benchmark of fairness and envy cannot always be achieved, mathematicians now know. The post With a Counterexample, Mathematicians Show That It’s an Unfair World first appeared on Quanta Magazine",
    "date": "2026-12-02T14:55:39+00:00",
    "source": "Quanta Magazine",
    "topic": "Math & Science"
-  },
-  {
-   "title": "Protective casing for microbes may enable therapies for bacterial vaginosis, improving women’s health globally",
-   "link": "https://news.mit.edu/2026/protective-casing-microbes-may-enable-bacterial-vaginosis-therapies-1202",
-   "excerpt": "A new formulation improves the viability of therapeutic bacteria that could restore balance to the vaginal microbiome, reducing the risk of STIs and preterm birth.",
-   "date": "2026-12-02T14:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "Bond-breaking reactions have a surprising preference for loops",
-   "link": "https://news.mit.edu/2026/bond-breaking-reactions-have-surprising-preference-for-loops-1202",
-   "excerpt": "For the first time, chemists have shown that some enzymes preferentially target bonds based on the three-dimensional connectivity of the molecule where they’re located.",
-   "date": "2026-12-02T11:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
   },
   {
    "title": "We’re hiring a Finance and Operations Manager",
