@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:13:01.949669+00:00",
+ "updated": "2026-12-08T06:57:40.942260+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,12 +64,84 @@
  ],
  "articles": [
   {
-   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-   "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
-   "date": "2026-12-07T17:49:22+00:00",
+   "title": "Retail giant Woolworths websites down after new suspected cyberattack",
+   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "It comes days after the Australian firm said a database with the information of 14m customers was breached.",
+   "date": "2026-12-08T06:52:29+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "Classical music listening in 2026",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/classical-music-listening-in-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=classical-music-listening-in-2026",
+   "excerpt": "This has been one of my very best years for listening to classical music, most of all thanks to advanced AI models. I have learned so much more per week than ever before (sorry Bitcoin holders!). As for listening on…",
+   "date": "2026-12-08T05:37:21+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Moment French billionaire is slapped in the face as he arrives at court",
+   "link": "https://www.bbc.co.uk/news/videos/cx24e80149deo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "French billionaire Vincent Bolloré was hit in the face by a bystander, as he entered a court in Paris to stand trial on corruption and breach of trust charges.",
+   "date": "2026-12-08T02:05:35+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "More than 10,000 homes built on flood-risk land this year",
+   "link": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
+   "date": "2026-12-08T01:30:12+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
+   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
+   "date": "2026-12-08T01:09:29+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
+   "link": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
+   "date": "2026-12-08T00:00:20+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "How to Build a Container Runtime in Go",
+   "link": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
+   "excerpt": "When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di",
+   "date": "2026-12-07T22:53:45+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "Social media to be banned for under-16s from May",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly59eq830po?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The government estimates around 200 services could meet its criteria for the ban, including YouTube, Facebook, Instagram, Snapchat and TikTok.",
+   "date": "2026-12-07T22:30:03+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+   "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+   "date": "2026-12-07T21:16:30+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Following the question",
+   "link": "https://news.mit.edu/2026/following-the-question-ellen-roche-1207",
+   "excerpt": "Professor Ellen Roche fosters an environment where her students can learn, grow, and explore. She was recently honored as Committed to Caring for her student-centered approach.",
+   "date": "2026-12-07T16:55:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
   },
   {
    "title": "Monday assorted links",
@@ -78,6 +150,22 @@
    "date": "2026-12-07T16:54:21+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
+  },
+  {
+   "title": "Timely, far-reaching theta waves help organize cognition, study shows",
+   "link": "https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207",
+   "excerpt": "Measuring brain cell activity and brain waves during a task, neuroscientists found “theta” frequency waves dynamically sculpted processes associated with cognition.",
+   "date": "2026-12-07T16:45:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Quantum computing startup AnharmoniQ wins 2026 PITCH.nano competition",
+   "link": "https://news.mit.edu/2026/anharmoniq-wins-pitchnano-competition-1207",
+   "excerpt": "Three START.nano startups awarded nanoBucks — funds that can be used at MIT.nano’s facilities — supported by Stata Capital Partners, a venture fund founded by Ray Stata ’57, SM ’58.",
+   "date": "2026-12-07T16:25:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
   },
   {
    "title": "Report calls for government spending transparency",
@@ -160,54 +248,6 @@
    "topic": "Economy"
   },
   {
-   "title": "New 23-hour-a-day Wall Street trading kicks off",
-   "link": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
-   "date": "2026-12-07T11:56:44+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "OpenAI boss says US government wants closer ties with AI firms over security risks",
-   "link": "https://www.bbc.co.uk/news/articles/c60mdjxzvrero?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The comments follow a statement by OpenAI and Anthropic that their AI models found flaws in security systems.",
-   "date": "2026-12-07T10:47:52+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Distilleries say tax rises forcing them to change how they work",
-   "link": "https://www.bbc.co.uk/news/articles/ckn801pp80g4o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Two Warwickshire distillers speak as the duty paid on a bottle of gin will rise again in February.",
-   "date": "2026-12-07T09:30:42+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Are you already spending too much? Here's how to stop",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
-   "date": "2026-12-07T09:11:39+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Are you already spending too much? Here's how to stop",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
-   "date": "2026-12-07T09:11:39+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Warning ticket prices will rise if more budget airlines collapse",
-   "link": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Airlines are struggling with a deep and sustained rise in fuel costs triggered by the Middle East conflict.",
-   "date": "2026-12-07T09:09:20+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "What does it mean to be a scientist in a world with AI?",
    "link": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
    "excerpt": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
@@ -234,7 +274,7 @@
   {
    "title": "Graduate class introduces little-known Dutch artworks to the world",
    "link": "https://news.mit.edu/2026/graduate-class-introduces-little-known-dutch-artworks-to-the-world-1207",
-   "excerpt": "The students have drawn from 17th-century paintings and drawings donated to the Institute, to curate a public show at the MIT Museum.",
+   "excerpt": "The students have drawn from 17th-century paintings and drawings donated to the Institute to curate a public show at the MIT Museum.",
    "date": "2026-12-07T05:00:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
@@ -316,14 +356,6 @@
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-589",
    "excerpt": "1. Has the redevelopment of downtown Buffalo stalled? 2. Dwarkesh’s regulatory proposal: “Anthropic and OpenAI should commit to publicly deploy any new model before using it for RSI.” 3. One-person companies in China.…",
    "date": "2026-12-05T16:43:51+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Charter city for St. Nevis?",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/charter-city-for-st-nevis.html?utm_source=rss&utm_medium=rss&utm_campaign=charter-city-for-st-nevis",
-   "excerpt": "A libertarian Caribbean enclave proposed by a bitcoin investor will receive sweeping powers, including its own court system and exemption from tax and environmental laws, according to a new government bill. The island…",
-   "date": "2026-12-05T08:06:57+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
   },
@@ -470,38 +502,6 @@
    "date": "2026-12-01T21:00:00+00:00",
    "source": "Federal Reserve",
    "topic": "Economy"
-  },
-  {
-   "title": "How Social Engineering Attacks work and How to Defend Against Them",
-   "link": "https://www.freecodecamp.org/news/social-engineering-attacks-developers/",
-   "excerpt": "Developers spend a lot of time making sure their code is secure. They check dependencies, fix vulnerabilities, review pull requests, and try to catch anything that could put their applications at risk",
-   "date": "2026-12-01T17:01:07+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
-   "title": "Children, AI, and chatbots",
-   "link": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
-   "excerpt": "During this year’s Arthur Miller Lecture on Science and Ethics, experts discussed AI and its impacts on children, children’s devices, and their behaviors.",
-   "date": "2026-12-01T17:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "A new form of memory helps robots learn complex skills",
-   "link": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
-   "excerpt": "The method uses large vision-language models to teach smaller models how to remember key details about a robot’s surroundings, making the machines more reactive and resourceful.",
-   "date": "2026-12-01T16:35:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "Balancing performance while transforming as an integrated power business",
-   "link": "https://news.mit.edu/2026/balancing-performance-while-transforming-integrated-power-business-1201",
-   "excerpt": "At MIT, Equinor U.S. SVP Molly Morris outlined how the company leverages operational expertise to become a broader energy company and continue to evolve within the energy market.",
-   "date": "2026-12-01T16:10:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
   },
   {
    "title": "Does Behavior Emerge From Beyond the Physical World?",
