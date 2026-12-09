@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:05:28.214939+00:00",
+ "updated": "2026-12-09T09:09:05.634517+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -72,6 +72,142 @@
    "topic": "Tech"
   },
   {
+   "title": "How consistent is the body of U.S. law anyway?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/how-consistent-is-the-body-of-u-s-law-anyway.html?utm_source=rss&utm_medium=rss&utm_campaign=how-consistent-is-the-body-of-u-s-law-anyway",
+   "excerpt": "We formalised US federal law in Lean. 302,443 sections of the Constitution, the US Code and the Code of Federal Regulations. 1.2 million cross-references and 2.2 million rules were used to identify logical errors, each…",
+   "date": "2026-12-09T08:38:06+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Living wage campaign sets higher rate for 2027",
+   "link": "https://www.bbc.co.uk/news/articles/ck79248w3077o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The Jersey Living Wage Campaign has decided what minimum income is needed to meet basic needs.",
+   "date": "2026-12-09T07:55:27+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+   "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+   "date": "2026-12-09T07:34:38+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "'Oil costs are so high I boil a kettle to wash up'",
+   "link": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "With oil prices high, resident and businesses are having to find new ways to save money.",
+   "date": "2026-12-09T06:38:04+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Anthropic blocks Claude AI from being used to crack security systems",
+   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+   "date": "2026-12-09T06:36:58+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Fears over climate change impact on sugar prices",
+   "link": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Slough sugar factory warns climate change could drive up prices.",
+   "date": "2026-12-09T06:25:53+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Toy swap event cuts Christmas costs and waste",
+   "link": "https://www.bbc.co.uk/news/articles/cwvg2z40dzllo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Organisers described the event as \"heaving\" and a \"win-win\" for families.",
+   "date": "2026-12-09T06:23:37+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "'Sikh temple helped my mum at Christmas'",
+   "link": "https://www.bbc.co.uk/news/articles/cwdr105045xno?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Families in one of the most deprived areas of Warwickshire are benefiting from local goodwill.",
+   "date": "2026-12-09T06:08:25+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Adversarial Hiring",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html?utm_source=rss&utm_medium=rss&utm_campaign=adversarial-hiring",
+   "excerpt": "This is so far the best job market paper I have seen this season, by Arjun Ramani and Whitney Zhang (Whitney being on the job market from MIT): We study the labor market consequences of technologies that affect signals…",
+   "date": "2026-12-09T06:07:16+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Ferrari boss says controversial EV was launched in wrong colour",
+   "link": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
+   "date": "2026-12-09T04:23:48+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Are you one of the millions who will get a £10 Christmas bonus?",
+   "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
+   "date": "2026-12-09T00:00:11+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "A resurgence for the soap that grows on trees",
+   "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+   "excerpt": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
+   "date": "2026-12-09T00:00:08+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Designing deep-learning models that require less memory and power when deployed",
+   "link": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
+   "excerpt": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
+   "date": "2026-12-09T00:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "How to Manage Context for Long-Running AI Agents",
+   "link": "https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/",
+   "excerpt": "If your agent has ever forgotten one of your earlier requirements, then you'll know how much of a pain it is to have to repeat yourself. You could just paste the instruction back into the chat to remi",
+   "date": "2026-12-08T19:09:42+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "Material and Cupertino Decoupling in Flutter: How to Migrate Without Breaking Your Dependencies",
+   "link": "https://www.freecodecamp.org/news/material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies/",
+   "excerpt": "Every Flutter app I have written starts the same way. The first import in almost every file is import 'package:flutter/material.dart';, and I've never thought twice about it. Then the Flutter team ann",
+   "date": "2026-12-08T19:08:25+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance",
+   "link": "https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/",
+   "excerpt": "As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can",
+   "date": "2026-12-08T19:04:15+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity",
+   "link": "https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/",
+   "excerpt": "If you find it hard to imagine that you can build and deploy a full-stack app in 10 minutes with a working back-end, then this tutorial is for you. Here, we'll work through a practical example and bui",
+   "date": "2026-12-08T19:01:44+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
    "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
    "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
    "excerpt": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
@@ -96,6 +232,14 @@
    "topic": "Tech"
   },
   {
+   "title": "Bridging mining innovation and operations",
+   "link": "https://news.mit.edu/2026/bridging-mining-innovation-and-operations-1208",
+   "excerpt": "At the MIT Minerals Stewardship Consortium annual meeting, diverse stakeholders advance systems-level innovation in mining and materials recovery.",
+   "date": "2026-12-08T17:10:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
    "title": "Tuesday assorted links",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-598",
    "excerpt": "1. AI-driven growth and the change in the primary deficit? 2. A Matt Clancy scenario for semi-explosive growth. 3. Fertility and status correlations, across the American decades. 4. Latin America embraces data centers…",
@@ -104,12 +248,12 @@
    "topic": "Economy"
   },
   {
-   "title": "Call to speed up botched insulation repairs over fears it could take 10 years",
-   "link": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
-   "date": "2026-12-08T15:47:05+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
+   "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
+   "link": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
+   "excerpt": "The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation.",
+   "date": "2026-12-08T16:50:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
   },
   {
    "title": "Not the worst news",
@@ -128,84 +272,12 @@
    "topic": "Economy"
   },
   {
-   "title": "'Don't go without', says council in festive food offer",
-   "link": "https://www.bbc.co.uk/news/articles/cmx27142y534o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Hot meals and free hampers are among the support on offer in Wolverhampton.",
-   "date": "2026-12-08T13:56:50+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "MIT student leaders: Q&A with Johnnie Jones VI, a conversation-starter at Camp Infinite",
    "link": "https://news.mit.edu/2026/mit-student-leaders-qa-johnnie-jones-camp-infinite-1208",
    "excerpt": "The senior mathematics major helps first-year MIT students discover what they want from the Institute — and themselves — during a three-day pre-orientation program.",
    "date": "2026-12-08T13:45:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
-  },
-  {
-   "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-   "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
-   "date": "2026-12-08T13:37:16+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-   "link": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
-   "date": "2026-12-08T13:37:16+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Trump given NBA championship ring",
-   "link": "https://www.bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko?at_medium=RSS&at_campaign=rss",
-   "excerpt": "BBC Sport's Sam Harris explains how US President Donald Trump was given an NBA championship ring.",
-   "date": "2026-12-08T12:59:47+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Tories pledge to scrap stamp duty on shares for most companies",
-   "link": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
-   "date": "2026-12-08T12:40:14+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-   "date": "2026-12-08T11:35:44+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "India to release bulk whisky held in trade tariff row",
-   "link": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
-   "date": "2026-12-08T11:13:22+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-   "link": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-   "date": "2026-12-08T10:17:17+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
-   "link": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
-   "date": "2026-12-08T08:53:27+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Questions that are rarely asked",
@@ -360,22 +432,6 @@
    "topic": "Economy"
   },
   {
-   "title": "Sunday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-593.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-593",
-   "excerpt": "1. You still can visit Cap-Haitien (Bloomberg). 2. Joan Didion favorite books? 3. Matt Huang on where cryptography is at right now. 4. The Nazi Party membership dataset. 5. Best Latin American albums of the year? And…",
-   "date": "2026-12-06T17:19:41+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "LaMonte Young, RIP",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/lamonte-young-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=lamonte-young-rip",
-   "excerpt": "One of the truly great and original composers of his time, here is coverage from Pitchfork. The post LaMonte Young, RIP appeared first on Marginal REVOLUTION .",
-   "date": "2026-12-06T12:34:05+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "Carmen Guerra-Garcia: Exploring the physics of electrified gases",
    "link": "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206",
    "excerpt": "The associate professor’s research could advance lightning protection for planes, fuel combustion on land, and atmospheric conversion on Mars.",
@@ -416,68 +472,12 @@
    "topic": "Math & Science"
   },
   {
-   "title": "How to Localize a React App for German-Speaking Users with i18next",
-   "link": "https://www.freecodecamp.org/news/localize-react-app-german-i18next/",
-   "excerpt": "If you're building a React app, you may want to make sure it works naturally for users who speak a different language. And this can bring a few unexpected challenges. Take German, for example. A simpl",
-   "date": "2026-12-04T00:49:50+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
-   "title": "How working toward climate goals might affect housing affordability",
-   "link": "https://news.mit.edu/2026/how-working-toward-climate-goals-might-affect-housing-affordability-1203",
-   "excerpt": "A new study suggests that while building energy codes help reduce carbon emissions, the financial burden falls disproportionately on low-income communities.",
-   "date": "2026-12-03T17:10:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "Could AI be used to predict pregnancy complications?",
-   "link": "https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203",
-   "excerpt": "Using data routinely gathered during doctor’s visits, MIT researchers looked at whether AI can help predict pregnancy complications and adverse birth outcomes.",
-   "date": "2026-12-03T17:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "How to Deploy Genkit Apps on Cloudflare Workers",
-   "link": "https://www.freecodecamp.org/news/deploy-genkit-apps-on-cloudflare-workers/",
-   "excerpt": "Genkit is an open-source framework built by Google you can use to build AI-powered applications. The framework gives you structured output and tool calling, RAG, streaming, and generative UI. It also",
-   "date": "2026-12-03T16:59:35+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
-   "title": "Seeing the future with enterprise AI",
-   "link": "https://news.mit.edu/2026/seeing-future-with-enterprise-ai-kalyan-veeramachaneni-1203",
-   "excerpt": "For more than a decade, MIT computer scientist Kalyan Veeramachaneni has explored how AI can help enterprises predict what will happen — all while solving broader problems.",
-   "date": "2026-12-03T16:35:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "AI Agents for Beginners – From Architecture to a Working Sales & Lead Enrichment Agent",
-   "link": "https://www.freecodecamp.org/news/ai-agents-for-beginners-from-architecture-to-a-working-sales-lead-enrichment-agent/",
-   "excerpt": "An AI agent is an LLM that is given a goal, a set of tools, and the autonomy to decide which tools to use in a loop until the goal is complete. The agent built in this course researches each new sales",
-   "date": "2026-12-03T15:50:52+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
    "title": "Is the world economy moving in sync?",
    "link": "https://fred.stlouisfed.org/blog/2026/12/is-the-world-economy-moving-in-sync",
    "excerpt": "Since 2000, economic growth rates around the world have increasingly risen and fallen together.",
    "date": "2026-12-03T08:00:00-06:00",
    "source": "FRED Blog",
    "topic": "Economy"
-  },
-  {
-   "title": "The Math Behind Using LoRA to Fine-Tune LLMs",
-   "link": "https://www.freecodecamp.org/news/the-math-behind-using-lora-to-fine-tune-llms/",
-   "excerpt": "If you've been following the world of Large Language Models (LLMs), one term you have likely come across is fine-tuning. But what actually happens under the hood? What does it do to the LLM? In this a",
-   "date": "2026-12-02T18:08:06+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
   },
   {
    "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
