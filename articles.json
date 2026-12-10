@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:09:05.634517+00:00",
+ "updated": "2026-12-10T02:11:51.648430+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,10 +64,202 @@
  ],
  "articles": [
   {
+   "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+   "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Huang's conduct has led to several investigations into Nvidia's operations.",
+   "date": "2026-12-10T01:58:02+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+   "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
+   "date": "2026-12-10T00:00:10+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Can $34,000 buy you a decent job in China? This family thought so",
+   "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+   "date": "2026-12-09T23:05:22+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+   "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+   "date": "2026-12-09T21:05:59+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+   "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+   "date": "2026-12-09T21:02:37+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+   "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+   "date": "2026-12-09T20:30:14+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "What should I ask Karl Ove Knausgaard?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-karl-ove-knausgaard-2.html?utm_source=rss&utm_medium=rss&utm_campaign=what-should-i-ask-karl-ove-knausgaard-2",
+   "excerpt": "Yes I will be doing another Conversation with him. I very much like his most recent novel Arendal, and consider his Morning Star series to be both excellent and underrated, especially volumes 3-5 (includes Arendal at…",
+   "date": "2026-12-09T19:35:25+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Other personal information including names and dates of birth was compromised in the incident.",
+   "date": "2026-12-09T19:19:54+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+   "link": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
+   "date": "2026-12-09T19:12:42+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+   "date": "2026-12-09T19:05:08+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Federal Reserve issues FOMC statement",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "excerpt": "Federal Reserve issues FOMC statement",
+   "date": "2026-12-09T19:00:00+00:00",
+   "source": "Federal Reserve",
+   "topic": "Economy"
+  },
+  {
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "excerpt": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "date": "2026-12-09T19:00:00+00:00",
+   "source": "Federal Reserve",
+   "topic": "Economy"
+  },
+  {
+   "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+   "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
+   "date": "2026-12-09T17:45:48+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Build AI Agents from Scratch with JavaScript",
+   "link": "https://www.freecodecamp.org/news/build-ai-agents-from-scratch-with-javascript/",
+   "excerpt": "An AI agent is a model that can request actions, plus your code, which runs those actions in a loop until the task is done. In this course, that loop is written by hand with the OpenAI API and no fram",
+   "date": "2026-12-09T17:42:07+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
+   "link": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
+   "excerpt": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
+   "date": "2026-12-09T17:15:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+   "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+   "excerpt": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory,…",
+   "date": "2026-12-09T17:05:25+00:00",
+   "source": "Quanta Magazine",
+   "topic": "Math & Science"
+  },
+  {
+   "title": "Wednesday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-583",
+   "excerpt": "1. On different corporate tax regimes. Jokey. 2. MIE: “Zhang Fei and Guan Yu, a capybara and a pony, both named after historical Chinese warlords, were recently available to rent for $75 and $120 per hour in Shenzhen.”…",
+   "date": "2026-12-09T16:55:56+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "MIT Science Bowl High School Invitational sees highest number of teams yet",
+   "link": "https://news.mit.edu/2026/mit-science-bowl-high-school-invitational-sees-highest-number-teams-yet-1209",
+   "excerpt": "High school teams build skills at the MIT-student-led invitational and prepare for the national science competition.",
+   "date": "2026-12-09T16:45:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "A love letter to learning",
+   "link": "https://news.mit.edu/2026/love-letter-learning-scarlet-gitelson-1209",
+   "excerpt": "First-year MIT student Scarlet Gitelson says the Institute’s free and open course materials played a big role in bringing her to campus.",
+   "date": "2026-12-09T16:35:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Third of adults struggle financially, survey says",
+   "link": "https://www.bbc.co.uk/news/articles/c6x291k9198go?at_medium=RSS&at_campaign=rss",
+   "excerpt": "A survey says 31% of adults reported financial difficulties, a similar proportion to 2025 (30%).",
+   "date": "2026-12-09T15:52:06+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Living wage campaign sets higher rate for 2027",
+   "link": "https://www.bbc.co.uk/news/articles/ck79248w3077o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The Jersey Living Wage Campaign has decided what minimum income is needed to meet basic needs.",
+   "date": "2026-12-09T15:40:05+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
    "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
    "link": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
    "excerpt": "Engineers used satellite observations to show a significant spike in nitrogen oxide emissions from a major data center in the U.S.",
    "date": "2026-12-09T14:20:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "The Inferiority of Non-Inferiority Drug Approval",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-inferiority-of-non-inferiority-drug-approval.html?utm_source=rss&utm_medium=rss&utm_campaign=the-inferiority-of-non-inferiority-drug-approval",
+   "excerpt": "Brian Potter investigates why drug companies are developing so few new antibiotics. His answer boils down to four things: we’ve picked the low-hanging fruit; existing antibiotics still mostly work, keeping the field…",
+   "date": "2026-12-09T12:15:42+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "A new protocol “purifies” qubits to preserve their fragile states",
+   "link": "https://news.mit.edu/2026/new-protocol-purifies-qubits-to-preserve-their-fragile-states-1209",
+   "excerpt": "The approach, called QPA, reduces quantum errors and could advance the development of practical quantum computers.",
+   "date": "2026-12-09T12:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "How a soil microbe defends itself in a toxin-filled environment",
+   "link": "https://news.mit.edu/2026/how-soil-microbe-defends-itself-toxin-filled-environment-1209",
+   "excerpt": "MIT researchers discovered a molecular pump that soil bacteria use to expel harmful compounds, offering a clue into how root microbiomes take shape.",
+   "date": "2026-12-09T11:00:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
   },
@@ -80,60 +272,12 @@
    "topic": "Economy"
   },
   {
-   "title": "Living wage campaign sets higher rate for 2027",
-   "link": "https://www.bbc.co.uk/news/articles/ck79248w3077o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The Jersey Living Wage Campaign has decided what minimum income is needed to meet basic needs.",
-   "date": "2026-12-09T07:55:27+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
-   "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
-   "date": "2026-12-09T07:34:38+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "'Oil costs are so high I boil a kettle to wash up'",
-   "link": "https://www.bbc.co.uk/news/articles/cm0qj5d90qwzo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "With oil prices high, resident and businesses are having to find new ways to save money.",
-   "date": "2026-12-09T06:38:04+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Anthropic blocks Claude AI from being used to crack security systems",
-   "link": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
-   "date": "2026-12-09T06:36:58+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Fears over climate change impact on sugar prices",
-   "link": "https://www.bbc.co.uk/news/articles/cj4gndlx5e7wo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Slough sugar factory warns climate change could drive up prices.",
-   "date": "2026-12-09T06:25:53+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Toy swap event cuts Christmas costs and waste",
-   "link": "https://www.bbc.co.uk/news/articles/cwvg2z40dzllo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Organisers described the event as \"heaving\" and a \"win-win\" for families.",
-   "date": "2026-12-09T06:23:37+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "'Sikh temple helped my mum at Christmas'",
-   "link": "https://www.bbc.co.uk/news/articles/cwdr105045xno?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Families in one of the most deprived areas of Warwickshire are benefiting from local goodwill.",
-   "date": "2026-12-09T06:08:25+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
+   "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
+   "link": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
+   "excerpt": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
+   "date": "2026-12-09T06:30:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
   },
   {
    "title": "Adversarial Hiring",
@@ -144,28 +288,12 @@
    "topic": "Economy"
   },
   {
-   "title": "Ferrari boss says controversial EV was launched in wrong colour",
-   "link": "https://www.bbc.co.uk/news/articles/c6qj5pe2znj9o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The luxury car brand faced a fierce fan backlash when the Luce was unveiled in May.",
-   "date": "2026-12-09T04:23:48+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Are you one of the millions who will get a £10 Christmas bonus?",
-   "link": "https://www.bbc.co.uk/news/articles/cv8e08le9z0eo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas.",
-   "date": "2026-12-09T00:00:11+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "A resurgence for the soap that grows on trees",
-   "link": "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-   "excerpt": "After centuries of use as a cleaning product, start-ups want to use soapnuts on a commercial scale.",
-   "date": "2026-12-09T00:00:08+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
+   "title": "A better way to identify unknown molecules",
+   "link": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
+   "excerpt": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
+   "date": "2026-12-09T05:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
   },
   {
    "title": "Designing deep-learning models that require less memory and power when deployed",
@@ -206,22 +334,6 @@
    "date": "2026-12-08T19:01:44+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
-  },
-  {
-   "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
-   "link": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
-   "date": "2026-12-08T18:58:15+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "World on borrowed time with AI safety, Microsoft warns",
-   "link": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
-   "date": "2026-12-08T17:47:05+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "How to Build a Job Search Engine with PostgreSQL and pgvector",
@@ -304,36 +416,12 @@
    "topic": "Tech"
   },
   {
-   "title": "Following the question",
-   "link": "https://news.mit.edu/2026/following-the-question-ellen-roche-1207",
-   "excerpt": "Professor Ellen Roche fosters an environment where her students can learn, grow, and explore. She was recently honored as Committed to Caring for her student-centered approach.",
-   "date": "2026-12-07T16:55:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "Monday assorted links",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-589",
    "excerpt": "1. Embarrassment. Uh oh. And from a lawyer. And more yet. And an AI investigation. And some biting comments from Ben Ansell. 2. How did octopus brains get so big? (NYT) 3. Our World in Data is hiring a writer. 4. NYT…",
    "date": "2026-12-07T16:54:21+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Timely, far-reaching theta waves help organize cognition, study shows",
-   "link": "https://news.mit.edu/2026/timely-far-reaching-theta-waves-help-organize-cognition-1207",
-   "excerpt": "Measuring brain cell activity and brain waves during a task, neuroscientists found “theta” frequency waves dynamically sculpted processes associated with cognition.",
-   "date": "2026-12-07T16:45:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "Quantum computing startup AnharmoniQ wins 2026 PITCH.nano competition",
-   "link": "https://news.mit.edu/2026/anharmoniq-wins-pitchnano-competition-1207",
-   "excerpt": "Three START.nano startups awarded nanoBucks — funds that can be used at MIT.nano’s facilities — supported by Stata Capital Partners, a venture fund founded by Ray Stata ’57, SM ’58.",
-   "date": "2026-12-07T16:25:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
   },
   {
    "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
@@ -368,22 +456,6 @@
    "topic": "Economy"
   },
   {
-   "title": "Structural Macroeconomics with AI Agents",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/structural-macroeconomics-with-ai-agents.html?utm_source=rss&utm_medium=rss&utm_campaign=structural-macroeconomics-with-ai-agents",
-   "excerpt": "We propose a method for estimating and simulating dynamic structural models in which the rational-expectations decision rule is replaced by the forward pass of a pre-trained large language model. We consider a…",
-   "date": "2026-12-07T12:01:05+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "What does it mean to be a scientist in a world with AI?",
-   "link": "https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207",
-   "excerpt": "Nobel laureate Demis Hassabis discussed the technology’s potential to transform scientific discovery in a conversation with MIT President Sally Kornbluth.",
-   "date": "2026-12-07T09:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "Real GDP by county: 2025",
    "link": "https://fred.stlouisfed.org/blog/2026/12/real-gdp-by-county-2025",
    "excerpt": "On December 2, 2026, the Bureau of Economic Analysis released their 2025 real GDP breakdown at the county level. Here are some highlights from the data set",
@@ -392,52 +464,12 @@
    "topic": "Economy"
   },
   {
-   "title": "Ideas that were surprisingly early, or late",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/ideas-that-were-surprisingly-early-or-late.html?utm_source=rss&utm_medium=rss&utm_campaign=ideas-that-were-surprisingly-early-or-late",
-   "excerpt": "Here are a few ideas or practices that came surprisingly early: Smelting copper in furnaces at 1100 degrees Celsius, in 3500 BC Babylonians can forecast eclipses decades in advance, 700 BC Cataract surgery in Inda, 600…",
-   "date": "2026-12-07T06:11:37+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Graduate class introduces little-known Dutch artworks to the world",
-   "link": "https://news.mit.edu/2026/graduate-class-introduces-little-known-dutch-artworks-to-the-world-1207",
-   "excerpt": "The students have drawn from 17th-century paintings and drawings donated to the Institute to curate a public show at the MIT Museum.",
-   "date": "2026-12-07T05:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "Physicists “squeeze” the largest object yet, approaching a quantum state",
-   "link": "https://news.mit.edu/2026/physicists-squeeze-largest-object-yet-quantum-state-1207",
-   "excerpt": "Their new technique could help scientists explore gravity’s effects at the quantum scale.",
-   "date": "2026-12-07T05:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "AI leaders say they want transparency — here’s one metric they could start with",
    "link": "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with",
    "excerpt": "Understanding what drives AI progress requires data on the computing power going into new models. AI companies already track these numbers — they should have to publish them.",
    "date": "2026-12-07T00:00:00+00:00",
    "source": "Our World in Data",
    "topic": "Data"
-  },
-  {
-   "title": "The show so far",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-show-so-far-2.html?utm_source=rss&utm_medium=rss&utm_campaign=the-show-so-far-2",
-   "excerpt": "New reporting from Reuters: – Google, OpenAI, and Anthropic have frozen all cryptography research at the request of the NSA. Anthropic stopped in October. Google stopped in November. – The NSA is considering new…",
-   "date": "2026-12-06T22:31:10+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Carmen Guerra-Garcia: Exploring the physics of electrified gases",
-   "link": "https://news.mit.edu/2026/carmen-guerra-garcia-exploring-physics-electrified-gases-1206",
-   "excerpt": "The associate professor’s research could advance lightning protection for planes, fuel combustion on land, and atmospheric conversion on Mars.",
-   "date": "2026-12-06T00:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
   },
   {
    "title": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -452,14 +484,6 @@
    "link": "https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/",
    "excerpt": "In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica and another with two, on a total of 3 GPUs. You'll use t",
    "date": "2026-12-04T16:25:40+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
-   "title": "Build iOS & Android Apps with Claude Code, Expo, and Parallel AI Agents",
-   "link": "https://www.freecodecamp.org/news/build-ios-android-apps-with-claude-code-expo-and-parallel-ai-agents/",
-   "excerpt": "Expo Simulators run iOS and Android simulators on Expo's cloud infrastructure, so you can open them in a browser on Windows or macOS and give AI coding agents access to them. Expo's QA Swarm workflow",
-   "date": "2026-12-04T15:49:01+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
   },
@@ -536,14 +560,6 @@
    "topic": "Data"
   },
   {
-   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "excerpt": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "date": "2026-11-25T20:00:00+00:00",
-   "source": "Federal Reserve",
-   "topic": "Economy"
-  },
-  {
    "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
    "excerpt": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
@@ -552,12 +568,12 @@
    "topic": "Economy"
   },
   {
-   "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
-   "link": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
-   "excerpt": "Scientists are inventing new ways to search for the missing mass of the universe. The post Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter first appeared on Quanta Magazine",
-   "date": "2026-11-25T14:00:49+00:00",
-   "source": "Quanta Magazine",
-   "topic": "Math & Science"
+   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+   "excerpt": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "date": "2026-11-25T20:00:00+00:00",
+   "source": "Federal Reserve",
+   "topic": "Economy"
   },
   {
    "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
@@ -636,22 +652,6 @@
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
    "excerpt": "Agencies extend comment period for proposed third-party risk management guidance",
    "date": "2026-11-13T21:15:00+00:00",
-   "source": "Federal Reserve",
-   "topic": "Economy"
-  },
-  {
-   "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/other20261112a.htm",
-   "excerpt": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions, and changes to streamline and adjust their check services",
-   "date": "2026-11-12T18:30:00+00:00",
-   "source": "Federal Reserve",
-   "topic": "Economy"
-  },
-  {
-   "title": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm",
-   "excerpt": "Federal Reserve announces revised tentative schedule of Federal Open Market Committee meetings in 2027",
-   "date": "2026-11-12T17:45:00+00:00",
    "source": "Federal Reserve",
    "topic": "Economy"
   },
