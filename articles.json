@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:11:51.648430+00:00",
+ "updated": "2026-12-10T17:37:06.805455+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,42 +64,98 @@
  ],
  "articles": [
   {
-   "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-   "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Huang's conduct has led to several investigations into Nvidia's operations.",
-   "date": "2026-12-10T01:58:02+00:00",
+   "title": "Thursday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-581.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-581",
+   "excerpt": "1. Choose three articles only? 2. How well can English speakers understand West Frisian? If you wish to help out their research. 3. Yupsy-Dupsy, from Stephanie Wakefield. They are all sitting there, mesmerized. The…",
+   "date": "2026-12-10T17:00:52+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+   "excerpt": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+   "date": "2026-12-10T16:45:00+00:00",
+   "source": "Federal Reserve",
+   "topic": "Economy"
+  },
+  {
+   "title": "Woman claims £12m lottery prize after ticket thrown in bin",
+   "link": "https://www.bbc.co.uk/news/videos/cwlymezxx041o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim.",
+   "date": "2026-12-10T15:32:07+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
-   "link": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Sales of the state's wines have been falling, but dynamic smaller producers are still growing.",
-   "date": "2026-12-10T00:00:10+00:00",
+   "title": "Gatwick Airport announces £7bn investment",
+   "link": "https://www.bbc.co.uk/news/articles/ckp80rv1rr14o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The airport's chief executive says this is the largest investment in Gatwick's history.",
+   "date": "2026-12-10T14:54:14+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "Can $34,000 buy you a decent job in China? This family thought so",
-   "link": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
-   "date": "2026-12-09T23:05:22+00:00",
+   "title": "US inflation steady at 3.7% - here's what is happening with prices",
+   "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "US inflation eased slightly in November due to lower petrol prices.",
+   "date": "2026-12-10T14:37:50+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
-   "link": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
-   "date": "2026-12-09T21:05:59+00:00",
+   "title": "US inflation steady at 3.7% - here's what is happening with prices",
+   "link": "https://www.bbc.co.uk/news/articles/cwy8lx3pg4k2o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "US inflation eased slightly in November due to lower petrol prices.",
+   "date": "2026-12-10T14:37:50+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-   "link": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
-   "date": "2026-12-09T21:02:37+00:00",
+   "title": "Iceland supermarket bought jet before boss was made UK cost-of-living champion",
+   "link": "https://www.bbc.co.uk/news/articles/cwly4e14vxxzo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Iceland bought a private executive jet shortly before its boss was made the government's cost-of-living tsar.",
+   "date": "2026-12-10T14:17:21+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Hargreaves Lansdown customers struggle to access checking service after cyber-attack",
+   "link": "https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Customers tell the BBC they are struggling to access a credit and identity monitoring service the firm has directed them towards.",
+   "date": "2026-12-10T13:26:22+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Politicians approve budget 'to steady ship'",
+   "link": "https://www.bbc.co.uk/news/articles/crx271lppyeqo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The States Assembly votes for the budget but several politicians say it does not go far enough.",
+   "date": "2026-12-10T13:11:28+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Royal Mail six-day delivery duty may need to change, regulator says",
+   "link": "https://www.bbc.co.uk/news/articles/cw8r72k8kp0xo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Royal Mail must currently deliver letters to UK addresses six days a week under its Universal Service Obligation.",
+   "date": "2026-12-10T12:48:14+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Berger on Kidneys",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/berger-on-kidneys.html?utm_source=rss&utm_medium=rss&utm_campaign=berger-on-kidneys",
+   "excerpt": "The great Alex Berger on the End Kidney Deaths Act. The act would provide a tax credit for living donors. Amazingly, since the government spends so much on dialysis, the act could save money for taxpayers while saving…",
+   "date": "2026-12-10T12:15:29+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "A £17 foundation bought online left a burning rash. Here's how to spot fake make-up",
+   "link": "https://www.bbc.co.uk/news/articles/cqrmgvd2dg8mo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Giorgia Aloi details the skin reaction her mother got from a counterfeit foundation and experts share tips on how to spot the fakes.",
+   "date": "2026-12-10T12:03:26+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -107,9 +163,65 @@
    "title": "UK government drops JCB from event after claims it sold diggers to Russia",
    "link": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
    "excerpt": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
-   "date": "2026-12-09T20:30:14+00:00",
+   "date": "2026-12-10T10:26:20+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+   "link": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Huang's conduct has led to several investigations into Nvidia's operations.",
+   "date": "2026-12-10T10:10:25+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Department of Uh Oh",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/department-of-uh-oh-5.html?utm_source=rss&utm_medium=rss&utm_campaign=department-of-uh-oh-5",
+   "excerpt": "We compare experimental elasticity estimates from 82 “test” stores to observational estimates from 34 “control” stores of a Midwestern grocery retailer. The experiment generated 392,648 prices and lasted 35 weeks.…",
+   "date": "2026-12-10T09:34:46+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Convenience lost?",
+   "link": "https://fred.stlouisfed.org/blog/2026/12/convenience-lost",
+   "excerpt": "Despite the Fed's large-scale purchases of Treasury securities, the convenience yield of US government debt appears to have declined.",
+   "date": "2026-12-10T09:08:00-06:00",
+   "source": "FRED Blog",
+   "topic": "Economy"
+  },
+  {
+   "title": "Ofcom not 'shying away from fight' with tech firms on under-16s social media ban",
+   "link": "https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The regulator is laying out draft guidance for sites to stop under-16s accessing sites from 26 May.",
+   "date": "2026-12-10T08:18:07+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "My excellent Conversation with Kevin Roose",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-kevin-roose.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-kevin-roose",
+   "excerpt": "Here is the audio, video, and transcript. Here is the episode summary: Tyler and Kevin discuss who really built OpenAI, personal grudges driving the major labs, what people inside them actually find fun day to day,…",
+   "date": "2026-12-10T05:55:02+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
+   "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
+   "excerpt": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
+   "date": "2026-12-10T00:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "No GPS? No problem.",
+   "link": "https://news.mit.edu/2026/no-gps-no-problem-1210",
+   "excerpt": "The new “Meridian” navigation system helps robots lock in on their location by matching aerial images with what they see from the ground.",
+   "date": "2026-12-10T00:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
   },
   {
    "title": "What should I ask Karl Ove Knausgaard?",
@@ -118,30 +230,6 @@
    "date": "2026-12-09T19:35:25+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
-   "link": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Other personal information including names and dates of birth was compromised in the incident.",
-   "date": "2026-12-09T19:19:54+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
-   "link": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
-   "date": "2026-12-09T19:12:42+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Businesses told to patch systems over vulnerability in Microsoft software",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
-   "date": "2026-12-09T19:05:08+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Federal Reserve issues FOMC statement",
@@ -158,14 +246,6 @@
    "date": "2026-12-09T19:00:00+00:00",
    "source": "Federal Reserve",
    "topic": "Economy"
-  },
-  {
-   "title": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
-   "link": "https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Megaspeed's boss said a man claiming to act on the company's behalf was 'never authorised' to do so.",
-   "date": "2026-12-09T17:45:48+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Build AI Agents from Scratch with JavaScript",
@@ -214,22 +294,6 @@
    "date": "2026-12-09T16:35:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
-  },
-  {
-   "title": "Third of adults struggle financially, survey says",
-   "link": "https://www.bbc.co.uk/news/articles/c6x291k9198go?at_medium=RSS&at_campaign=rss",
-   "excerpt": "A survey says 31% of adults reported financial difficulties, a similar proportion to 2025 (30%).",
-   "date": "2026-12-09T15:52:06+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Living wage campaign sets higher rate for 2027",
-   "link": "https://www.bbc.co.uk/news/articles/ck79248w3077o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The Jersey Living Wage Campaign has decided what minimum income is needed to meet basic needs.",
-   "date": "2026-12-09T15:40:05+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
@@ -360,14 +424,6 @@
    "topic": "Economy"
   },
   {
-   "title": "MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics",
-   "link": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
-   "excerpt": "The MIT Center for Theoretical Physics - A Leinweber Institute invited fellows from all nine Leinweber institutes and forums around the nation.",
-   "date": "2026-12-08T16:50:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "Not the worst news",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/not-the-worst-news-2.html?utm_source=rss&utm_medium=rss&utm_campaign=not-the-worst-news-2",
    "excerpt": "Productivity trends are especially important to view over the longer-term, nonetheless: U.S. nonfarm business labor productivity grew at a 4.9% annualized rate in the third quarter of 2026, revised sharply up from the…",
@@ -384,44 +440,12 @@
    "topic": "Economy"
   },
   {
-   "title": "MIT student leaders: Q&A with Johnnie Jones VI, a conversation-starter at Camp Infinite",
-   "link": "https://news.mit.edu/2026/mit-student-leaders-qa-johnnie-jones-camp-infinite-1208",
-   "excerpt": "The senior mathematics major helps first-year MIT students discover what they want from the Institute — and themselves — during a three-day pre-orientation program.",
-   "date": "2026-12-08T13:45:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "Questions that are rarely asked",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-rarely-asked-23.html?utm_source=rss&utm_medium=rss&utm_campaign=questions-that-are-rarely-asked-23",
-   "excerpt": "every human being on earth is going to die in 24 hours unless you press a button that sentences a random person to an eternity (INFINITY YEARS) in a locked room. do you press the button? Here are the poll results.…",
-   "date": "2026-12-08T07:54:13+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Classical music listening in 2026",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/classical-music-listening-in-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=classical-music-listening-in-2026",
-   "excerpt": "This has been one of my very best years for listening to classical music, most of all thanks to advanced AI models. I have learned so much more per week than ever before (sorry Bitcoin holders!). As for listening on…",
-   "date": "2026-12-08T05:37:21+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "How to Build a Container Runtime in Go",
    "link": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
    "excerpt": "When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di",
    "date": "2026-12-07T22:53:45+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
-  },
-  {
-   "title": "Monday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-589.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-589",
-   "excerpt": "1. Embarrassment. Uh oh. And from a lawyer. And more yet. And an AI investigation. And some biting comments from Ben Ansell. 2. How did octopus brains get so big? (NYT) 3. Our World in Data is hiring a writer. 4. NYT…",
-   "date": "2026-12-07T16:54:21+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
@@ -446,14 +470,6 @@
    "date": "2026-12-07T14:51:47+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
-  },
-  {
-   "title": "The Economics of Trinity: Who Really Benefits from a Giant Gas Discovery?",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-trinity-who-really-benefits-from-a-giant-gas-discovery",
-   "excerpt": "The new Netflix thriller, Trinity, opens with three world powers converging on a region near the Antarctic in order to take control of a giant, newly-discovered, gas field. As an economist, my reaction was meh–just let…",
-   "date": "2026-12-07T12:17:17+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "Real GDP by county: 2025",
@@ -648,14 +664,6 @@
    "topic": "Data"
   },
   {
-   "title": "Agencies extend comment period for proposed third-party risk management guidance",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261113a.htm",
-   "excerpt": "Agencies extend comment period for proposed third-party risk management guidance",
-   "date": "2026-11-13T21:15:00+00:00",
-   "source": "Federal Reserve",
-   "topic": "Economy"
-  },
-  {
    "title": "Price inflation measured by the Cleveland Fed's median PCE index",
    "link": "https://fred.stlouisfed.org/blog/2026/11/price-inflation-measured-by-the-cleveland-feds-median-PCE-index",
    "excerpt": "Median PCE inflation data from the Cleveland Fed help track the underlying trend in consumer prices.",
@@ -700,14 +708,6 @@
    "link": "https://fred.stlouisfed.org/blog/2026/10/updates-to-MSA-maps-in-FRED",
    "excerpt": "FRED updates its metropolitan statistical area (MSA) maps to reflect the U.S. Census Bureau's core-based statistical area delineations.",
    "date": "2026-10-29T08:00:00-05:00",
-   "source": "FRED Blog",
-   "topic": "Economy"
-  },
-  {
-   "title": "Net domestic product",
-   "link": "https://fred.stlouisfed.org/blog/2026/10/net-domestic-product",
-   "excerpt": "Gross domestic product measures all production. Net domestic product removes production that replaces depreciated goods.",
-   "date": "2026-10-26T08:00:00-05:00",
    "source": "FRED Blog",
    "topic": "Economy"
   },
