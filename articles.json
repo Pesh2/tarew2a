@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:05:01.979805+00:00",
+ "updated": "2026-12-12T17:39:44.373398+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,12 +64,68 @@
  ],
  "articles": [
   {
-   "title": "Ryanair reports data breach, affecting half a million passengers",
+   "title": "Saturday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-590",
+   "excerpt": "1. Economics of urbanization in Kenya. 2. Matt Clancy on elasticity of substitution. And growth with incomplete automation. 3. Nicholas Boyle, third volume of Goethe biography coming soon! 4. Trends in disability…",
+   "date": "2026-12-12T16:10:00+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
-   "date": "2026-12-12T00:28:04+00:00",
+   "excerpt": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+   "date": "2026-12-12T11:14:55+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "Free kids' Christmas events at 'challenging time'",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2wd0rxzjlo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Lincolnshire County Council is hoping to expand a scheme for children who get free school meals.",
+   "date": "2026-12-12T09:17:46+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Food bank fears closure could lead to shoplifting",
+   "link": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Rising demand and falling donations put increasing pressure on food banks across East Yorkshire.",
+   "date": "2026-12-12T09:07:35+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "The internal OpenAI model has studied economics",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html?utm_source=rss&utm_medium=rss&utm_campaign=the-internal-openai-model-has-studied-economics",
+   "excerpt": "New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its…",
+   "date": "2026-12-12T08:11:14+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Recycling centre looking to make Christmas more affordable",
+   "link": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Two containers have been filled with donated toys, and families can also bring their own to swap.",
+   "date": "2026-12-12T07:05:58+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Mechanics warn social media DIY car repairs can be dangerous",
+   "link": "https://www.bbc.co.uk/news/articles/cjg46ed35p1do?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Garage owners report increase in DIY repairs as drivers turn to social media for advice.",
+   "date": "2026-12-12T07:05:38+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Are multi-agent systems excessively bureaucratic?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html?utm_source=rss&utm_medium=rss&utm_campaign=are-multi-agent-systems-excessively-bureaucratic",
+   "excerpt": "New research: In our internal multi-agent systems at @AnthropicAI, we’re seeing a range of collective failures that look similar to well-studied governance problems in “multi-human” systems. Our agents are building…",
+   "date": "2026-12-12T06:05:23+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
   },
   {
    "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
@@ -192,38 +248,6 @@
    "topic": "Business"
   },
   {
-   "title": "UK economy stalls in October but overall growth robust",
-   "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The economy failed to grow in October, which was weaker than analysts had expected.",
-   "date": "2026-12-11T10:07:51+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "What GWR renationalisation means for passengers",
-   "link": "https://www.bbc.co.uk/news/articles/cm62pr935z04o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "GWR is returning to public ownership, but will fares, delays and overcrowding improve?",
-   "date": "2026-12-11T06:20:05+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Mice destroy £10k of donated toys before Christmas",
-   "link": "https://www.bbc.co.uk/news/articles/cvkg50y01w5ko?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The Toy Project rehomes unwanted toys, selling some through its shops and donating others.",
-   "date": "2026-12-11T06:19:42+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Christmas gifts donated for 1,400 children",
-   "link": "https://www.bbc.co.uk/news/articles/cq99elnd2e7lo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "More than 800 referrals have been made to a charity providing Christmas gifts for children in Bristol.",
-   "date": "2026-12-11T06:15:25+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Types of AI-driven disempowerment, good and bad",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html?utm_source=rss&utm_medium=rss&utm_campaign=types-of-ai-driven-disempowerment-good-and-bad",
    "excerpt": "When I ponder the notion of disempowerment in this context, various ideas pop into my mind: 1. The AI takes over enough infrastructure that it then threatens us, and demands complete political control of everything. We…",
@@ -312,14 +336,6 @@
    "topic": "Tech"
   },
   {
-   "title": "What should I ask Karl Ove Knausgaard?",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-karl-ove-knausgaard-2.html?utm_source=rss&utm_medium=rss&utm_campaign=what-should-i-ask-karl-ove-knausgaard-2",
-   "excerpt": "Yes I will be doing another Conversation with him. I very much like his most recent novel Arendal, and consider his Morning Star series to be both excellent and underrated, especially volumes 3-5 (includes Arendal at…",
-   "date": "2026-12-09T19:35:25+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "Federal Reserve issues FOMC statement",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "excerpt": "Federal Reserve issues FOMC statement",
@@ -360,14 +376,6 @@
    "topic": "Math & Science"
   },
   {
-   "title": "Wednesday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-583",
-   "excerpt": "1. On different corporate tax regimes. Jokey. 2. MIE: “Zhang Fei and Guan Yu, a capybara and a pony, both named after historical Chinese warlords, were recently available to rent for $75 and $120 per hour in Shenzhen.”…",
-   "date": "2026-12-09T16:55:56+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "MIT Science Bowl High School Invitational sees highest number of teams yet",
    "link": "https://news.mit.edu/2026/mit-science-bowl-high-school-invitational-sees-highest-number-teams-yet-1209",
    "excerpt": "High school teams build skills at the MIT-student-led invitational and prepare for the national science competition.",
@@ -390,14 +398,6 @@
    "date": "2026-12-09T14:20:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
-  },
-  {
-   "title": "The Inferiority of Non-Inferiority Drug Approval",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-inferiority-of-non-inferiority-drug-approval.html?utm_source=rss&utm_medium=rss&utm_campaign=the-inferiority-of-non-inferiority-drug-approval",
-   "excerpt": "Brian Potter investigates why drug companies are developing so few new antibiotics. His answer boils down to four things: we’ve picked the low-hanging fruit; existing antibiotics still mostly work, keeping the field…",
-   "date": "2026-12-09T12:15:42+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "A new protocol “purifies” qubits to preserve their fragile states",
