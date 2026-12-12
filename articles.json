@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T08:49:13.493189+00:00",
+ "updated": "2026-12-12T02:05:01.979805+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -58,16 +58,88 @@
   },
   {
    "source": "FRED Blog",
-   "ok": true,
-   "count": 12
+   "ok": false,
+   "error": "The read operation timed out"
   }
  ],
  "articles": [
   {
-   "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-   "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-   "date": "2026-12-11T08:45:53+00:00",
+   "title": "Ryanair reports data breach, affecting half a million passengers",
+   "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "UK sales platform Gumtree also reported a \"cyber-security incident\" affecting private customer information.",
+   "date": "2026-12-12T00:28:04+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
+   "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
+   "date": "2026-12-11T21:49:15+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "AI review of local laws (from my email)",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-review-of-local-laws-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-review-of-local-laws-from-my-email",
+   "excerpt": "Saw your post on Lexifina formalizing federal law. I did something similar with local law over Thanksgiving break that I thought might be of interest to you. Basically, I had AI review the local codes of about 12% of US…",
+   "date": "2026-12-11T18:24:05+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Weight Space Programming Explained",
+   "link": "https://www.freecodecamp.org/news/weight-space-programming-explained/",
+   "excerpt": "On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: \"Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights\". This title is hard",
+   "date": "2026-12-11T17:06:20+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "Olivier de Weck named head of the Department of Aeronautics and Astronautics",
+   "link": "https://news.mit.edu/2026/olivier-de-weck-named-head-department-aeronautics-astronautics-1211",
+   "excerpt": "The systems engineering and space logistics expert has served as interim head of AeroAstro since June.",
+   "date": "2026-12-11T16:50:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Friday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-603.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-603",
+   "excerpt": "1. Race and gender swapping in the movies. 2. Kevin Kelly China notes. 3. New Yorker on La Monte Young. 4. LDS Apostle says don’t let AI pick your spouse. 5. Can we automate everything? 6. Proxima Centauri b might have…",
+   "date": "2026-12-11T16:35:27+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "The AI Avalanche Continues to Sweep Over Math",
+   "link": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+   "excerpt": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta…",
+   "date": "2026-12-11T16:15:03+00:00",
+   "source": "Quanta Magazine",
+   "topic": "Math & Science"
+  },
+  {
+   "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261211a.htm",
+   "excerpt": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
+   "date": "2026-12-11T16:00:00+00:00",
+   "source": "Federal Reserve",
+   "topic": "Economy"
+  },
+  {
+   "title": "From Earth, a new view of the universe",
+   "link": "https://news.mit.edu/2026/from-earth-new-view-of-universe-1211",
+   "excerpt": "With National Science Foundation support, MIT researchers are adapting fusion experiments to investigate stellar reactions and improve understanding of how stars form elements.",
+   "date": "2026-12-11T13:55:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+   "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+   "date": "2026-12-11T13:53:36+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -75,7 +147,47 @@
    "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
    "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
    "excerpt": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-   "date": "2026-12-11T08:45:53+00:00",
+   "date": "2026-12-11T13:47:05+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+   "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+   "date": "2026-12-11T13:47:05+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "NHS contract with Palantir to cost three times original estimate",
+   "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
+   "date": "2026-12-11T13:44:53+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "We are championing 'overlooked' independent businesses",
+   "link": "https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "An initiative aiming to promote independent businesses in an area that one worker believes can be \"overlooked\" has been launched by four Oxford colleges.",
+   "date": "2026-12-11T12:29:12+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "What Do We Learn From the Thiel Fellows?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/what-do-we-learn-from-the-thiel-fellows.html?utm_source=rss&utm_medium=rss&utm_campaign=what-do-we-learn-from-the-thiel-fellows",
+   "excerpt": "In 2013, Larry Summers called the Thiel Fellowship “the single most misdirected bit of philanthropy in this decade.” Thiel’s offense? He offered talented young people $100,000 and two years to work on an idea instead of…",
+   "date": "2026-12-11T12:18:39+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+   "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
+   "date": "2026-12-11T11:15:53+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -83,7 +195,7 @@
    "title": "UK economy stalls in October but overall growth robust",
    "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
    "excerpt": "The economy failed to grow in October, which was weaker than analysts had expected.",
-   "date": "2026-12-11T08:12:50+00:00",
+   "date": "2026-12-11T10:07:51+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -120,52 +232,12 @@
    "topic": "Economy"
   },
   {
-   "title": "Who is Time Person of The Year Dario Amodei?",
-   "link": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "It comes as advances made by AI are triggering increased concerns about the technology.",
-   "date": "2026-12-11T04:44:15+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-   "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-   "date": "2026-12-11T02:42:20+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Why packaging is becoming collectable",
-   "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
-   "date": "2026-12-11T00:02:31+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Should you always go to work socials?",
-   "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
-   "date": "2026-12-11T00:01:36+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "The day the music died…Don McLean, RIP",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-day-the-music-died-don-mclean-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=the-day-the-music-died-don-mclean-rip",
    "excerpt": "Here is a NYT obituary. The post The day the music died…Don McLean, RIP appeared first on Marginal REVOLUTION .",
    "date": "2026-12-10T22:19:43+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Construction jobs shielded as visa rules tightened further",
-   "link": "https://www.bbc.co.uk/news/articles/cw143yg8x843o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "It will become harder to hire workers in 32 roles but jobs linked to construction are spared major changes.",
-   "date": "2026-12-10T19:49:11+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "MIT advances leadership at the intersection of energy innovation and public policy",
@@ -200,14 +272,6 @@
    "topic": "Economy"
   },
   {
-   "title": "Woman claims £12m lottery prize after ticket thrown in bin",
-   "link": "https://www.bbc.co.uk/news/videos/cwlymezxx041o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim.",
-   "date": "2026-12-10T15:32:07+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Berger on Kidneys",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/berger-on-kidneys.html?utm_source=rss&utm_medium=rss&utm_campaign=berger-on-kidneys",
    "excerpt": "The great Alex Berger on the End Kidney Deaths Act. The act would provide a tax credit for living donors. Amazingly, since the government spends so much on dialysis, the act could save money for taxpayers while saving…",
@@ -221,14 +285,6 @@
    "excerpt": "We compare experimental elasticity estimates from 82 “test” stores to observational estimates from 34 “control” stores of a Midwestern grocery retailer. The experiment generated 392,648 prices and lasted 35 weeks.…",
    "date": "2026-12-10T09:34:46+00:00",
    "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Convenience lost?",
-   "link": "https://fred.stlouisfed.org/blog/2026/12/convenience-lost",
-   "excerpt": "Despite the Fed's large-scale purchases of Treasury securities, the convenience yield of US government debt appears to have declined.",
-   "date": "2026-12-10T09:08:00-06:00",
-   "source": "FRED Blog",
    "topic": "Economy"
   },
   {
@@ -360,38 +416,6 @@
    "topic": "Tech"
   },
   {
-   "title": "How consistent is the body of U.S. law anyway?",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/how-consistent-is-the-body-of-u-s-law-anyway.html?utm_source=rss&utm_medium=rss&utm_campaign=how-consistent-is-the-body-of-u-s-law-anyway",
-   "excerpt": "We formalised US federal law in Lean. 302,443 sections of the Constitution, the US Code and the Code of Federal Regulations. 1.2 million cross-references and 2.2 million rules were used to identify logical errors, each…",
-   "date": "2026-12-09T08:38:06+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "MIT to site a Google quantum computer at its new Quantum Systems Laboratory",
-   "link": "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209",
-   "excerpt": "The quantum computing system will enable researchers to work with on-premises hardware to explore the full transformative potential of quantum science and engineering.",
-   "date": "2026-12-09T06:30:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "Adversarial Hiring",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/adversarial-hiring.html?utm_source=rss&utm_medium=rss&utm_campaign=adversarial-hiring",
-   "excerpt": "This is so far the best job market paper I have seen this season, by Arjun Ramani and Whitney Zhang (Whitney being on the job market from MIT): We study the labor market consequences of technologies that affect signals…",
-   "date": "2026-12-09T06:07:16+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "A better way to identify unknown molecules",
-   "link": "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209",
-   "excerpt": "The “ICEBERG” deep-learning model could accelerate drug discovery, improve disease diagnoses, or enhance pollution monitoring.",
-   "date": "2026-12-09T05:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "How to Manage Context for Long-Running AI Agents",
    "link": "https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/",
    "excerpt": "If your agent has ever forgotten one of your earlier requirements, then you'll know how much of a pain it is to have to repeat yourself. You could just paste the instruction back into the chat to remi",
@@ -432,14 +456,6 @@
    "topic": "Tech"
   },
   {
-   "title": "Tuesday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-598.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-598",
-   "excerpt": "1. AI-driven growth and the change in the primary deficit? 2. A Matt Clancy scenario for semi-explosive growth. 3. Fertility and status correlations, across the American decades. 4. Latin America embraces data centers…",
-   "date": "2026-12-08T17:04:29+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "How to Build a Container Runtime in Go",
    "link": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
    "excerpt": "When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di",
@@ -472,14 +488,6 @@
    "topic": "Tech"
   },
   {
-   "title": "Real GDP by county: 2025",
-   "link": "https://fred.stlouisfed.org/blog/2026/12/real-gdp-by-county-2025",
-   "excerpt": "On December 2, 2026, the Bureau of Economic Analysis released their 2025 real GDP breakdown at the county level. Here are some highlights from the data set",
-   "date": "2026-12-07T08:00:00-06:00",
-   "source": "FRED Blog",
-   "topic": "Economy"
-  },
-  {
    "title": "AI leaders say they want transparency — here’s one metric they could start with",
    "link": "https://ourworldindata.org/ai-leaders-say-they-want-transparency-heres-one-metric-they-could-start-with",
    "excerpt": "Understanding what drives AI progress requires data on the computing power going into new models. AI companies already track these numbers — they should have to publish them.",
@@ -496,28 +504,12 @@
    "topic": "Economy"
   },
   {
-   "title": "How to Build an LLM Traffic-Aware AI Inference Platform on Kubernetes with Prefix-Cache Aware Routing and Openrouter Fallback",
-   "link": "https://www.freecodecamp.org/news/how-to-build-an-llm-traffic-aware-ai-inference-platform-on-kubernetes-with-prefix-cache-aware-routing-and-openrouter-fallback/",
-   "excerpt": "In this article, you'll learn how to make a multi-model inference serving platform on Kubernetes. You'll serve two models, one with one replica and another with two, on a total of 3 GPUs. You'll use t",
-   "date": "2026-12-04T16:25:40+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
    "title": "‘They Should Be Dead’: How Snow Insects Survive Freezing Temps",
    "link": "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204/",
    "excerpt": "Snow flies stay alive and active in temperatures that kills most other life. To do it, they recruit antifreeze strategies from across the animal kingdom. The post ‘They Should Be Dead’: How Snow Insects Survive Freezing…",
    "date": "2026-12-04T15:16:26+00:00",
    "source": "Quanta Magazine",
    "topic": "Math & Science"
-  },
-  {
-   "title": "Is the world economy moving in sync?",
-   "link": "https://fred.stlouisfed.org/blog/2026/12/is-the-world-economy-moving-in-sync",
-   "excerpt": "Since 2000, economic growth rates around the world have increasingly risen and fallen together.",
-   "date": "2026-12-03T08:00:00-06:00",
-   "source": "FRED Blog",
-   "topic": "Economy"
   },
   {
    "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
@@ -544,22 +536,6 @@
    "topic": "Economy"
   },
   {
-   "title": "Does Behavior Emerge From Beyond the Physical World?",
-   "link": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-   "excerpt": "The ‘Platonic space hypothesis,’ a provocative theory from a provocative biologist, aims to explain emergent behavior in novel life forms and agentic systems. The post Does Behavior Emerge From Beyond the Physical…",
-   "date": "2026-11-30T15:14:15+00:00",
-   "source": "Quanta Magazine",
-   "topic": "Math & Science"
-  },
-  {
-   "title": "CPI excluding energy commodities",
-   "link": "https://fred.stlouisfed.org/blog/2026/11/cpi-excluding-energy-commodities",
-   "excerpt": "The St. Louis Fed now publishes a version of CPI without energy commodities, to reduce the volatility in this price index.",
-   "date": "2026-11-30T08:00:00-06:00",
-   "source": "FRED Blog",
-   "topic": "Economy"
-  },
-  {
    "title": "Egg production kills more animals than beef, pork, and lamb combined",
    "link": "https://ourworldindata.org/egg-production-kills-more-animals-than-beef-pork-and-lamb-combined",
    "excerpt": "Technology now offers us the opportunity to prevent billions of these deaths.",
@@ -576,17 +552,17 @@
    "topic": "Data"
   },
   {
-   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-   "excerpt": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+   "excerpt": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
    "date": "2026-11-25T20:00:00+00:00",
    "source": "Federal Reserve",
    "topic": "Economy"
   },
   {
-   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "excerpt": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+   "excerpt": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
    "date": "2026-11-25T20:00:00+00:00",
    "source": "Federal Reserve",
    "topic": "Economy"
@@ -597,14 +573,6 @@
    "excerpt": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
    "date": "2026-11-24T19:00:00+00:00",
    "source": "Federal Reserve",
-   "topic": "Economy"
-  },
-  {
-   "title": "State and metro employment: Third quarter 2026",
-   "link": "https://fred.stlouisfed.org/blog/2026/11/state-and-metro-employment-third-quarter-2026",
-   "excerpt": "",
-   "date": "2026-11-23T08:54:00-06:00",
-   "source": "FRED Blog",
    "topic": "Economy"
   },
   {
@@ -632,30 +600,6 @@
    "topic": "Economy"
   },
   {
-   "title": "PCE price index excluding energy goods",
-   "link": "https://fred.stlouisfed.org/blog/2026/11/pce-price-index-excluding-energy-goods",
-   "excerpt": "The St Louis Fed now publishes a PCE price index without energy goods, to reduce the volatility in this price index.",
-   "date": "2026-11-19T08:00:00-06:00",
-   "source": "FRED Blog",
-   "topic": "Economy"
-  },
-  {
-   "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
-   "excerpt": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
-   "date": "2026-11-18T19:00:00+00:00",
-   "source": "Federal Reserve",
-   "topic": "Economy"
-  },
-  {
-   "title": "Geographic differences in unemployment definitions",
-   "link": "https://fred.stlouisfed.org/blog/2026/11/geographic-differences-in-unemployment-definitions",
-   "excerpt": "There are six definitions of unemployment, with some constants and some variations, including regional differences.",
-   "date": "2026-11-16T08:00:00-06:00",
-   "source": "FRED Blog",
-   "topic": "Economy"
-  },
-  {
    "title": "No matter how you ask, more Americans are negative than positive about AI",
    "link": "https://ourworldindata.org/no-matter-how-you-ask-more-americans-are-negative-than-positive-about-ai",
    "excerpt": "Five high-quality surveys ask about AI in different ways. Their wording matters, but the overall picture is consistent.",
@@ -664,52 +608,12 @@
    "topic": "Data"
   },
   {
-   "title": "Price inflation measured by the Cleveland Fed's median PCE index",
-   "link": "https://fred.stlouisfed.org/blog/2026/11/price-inflation-measured-by-the-cleveland-feds-median-PCE-index",
-   "excerpt": "Median PCE inflation data from the Cleveland Fed help track the underlying trend in consumer prices.",
-   "date": "2026-11-12T08:00:00-06:00",
-   "source": "FRED Blog",
-   "topic": "Economy"
-  },
-  {
-   "title": "How the AIES helps BEA measure industry output",
-   "link": "https://fred.stlouisfed.org/blog/2026/11/how-the-aies-helps-bea-measure-industry-output",
-   "excerpt": "The U.S. Census Bureau's Annual Integrated Economic Survey (AIES) is one of the building blocks of the Bureau of Economic Analysis (BEA) industry accounts.",
-   "date": "2026-11-09T08:00:00-06:00",
-   "source": "FRED Blog",
-   "topic": "Economy"
-  },
-  {
-   "title": "Using the Annual Integrated Survey to recalibrate the monthly data",
-   "link": "https://fred.stlouisfed.org/blog/2026/11/using-the-annual-integrated-survey-to-recalibrate-the-monthly-data",
-   "excerpt": "The Census Bureau's Annual Integrated Economic Survey (AIES) is a benchmark to adjust speedier surveys that are released at higher frequencies",
-   "date": "2026-11-05T08:00:00-06:00",
-   "source": "FRED Blog",
-   "topic": "Economy"
-  },
-  {
-   "title": "How do global merchandise exports change over time?",
-   "link": "https://fred.stlouisfed.org/blog/2026/11/how-do-global-merchandise-exports-change-over-time",
-   "excerpt": "Global merchandise exports ebb and flow and undergo large changes in relatively short spans.",
-   "date": "2026-11-02T08:00:00-06:00",
-   "source": "FRED Blog",
-   "topic": "Economy"
-  },
-  {
    "title": "Around half of people will experience a mental health issue in their lifetime",
    "link": "https://ourworldindata.org/around-half-of-people-will-experience-a-mental-health-issue-in-their-lifetime",
    "excerpt": "What is someone’s risk of developing depression, anxiety, or other mental health issues at some point in their life?",
    "date": "2026-11-02T00:00:00+00:00",
    "source": "Our World in Data",
    "topic": "Data"
-  },
-  {
-   "title": "Updates to MSA maps in FRED",
-   "link": "https://fred.stlouisfed.org/blog/2026/10/updates-to-MSA-maps-in-FRED",
-   "excerpt": "FRED updates its metropolitan statistical area (MSA) maps to reflect the U.S. Census Bureau's core-based statistical area delineations.",
-   "date": "2026-10-29T08:00:00-05:00",
-   "source": "FRED Blog",
-   "topic": "Economy"
   },
   {
    "title": "How much development aid is spent on climate change?",
