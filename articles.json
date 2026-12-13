@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:39:44.373398+00:00",
+ "updated": "2026-12-13T07:16:44.111277+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,6 +64,38 @@
  ],
  "articles": [
   {
+   "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
+   "link": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
+   "date": "2026-12-13T07:12:23+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Too few applying for £350 heating subsidy, says MP",
+   "link": "https://www.bbc.co.uk/news/articles/cm2kl2xwp589o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Steffan Aquarone says Norfolk County Council needs to ensure more households receive the funding.",
+   "date": "2026-12-13T06:17:47+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "What I’ve been reading",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/what-ive-been-reading-300.html?utm_source=rss&utm_medium=rss&utm_campaign=what-ive-been-reading-300",
+   "excerpt": "1. Sarah Perry, Death of a Ordinary Man. Reading the tale of a father-in-law dying of cancer is not everyone’s cup of tea, but this book is excellent, and will be addended to the “best of” list from this year. She is…",
+   "date": "2026-12-13T06:08:53+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Glumlot is really pretty good",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/glumlot-is-really-pretty-good.html?utm_source=rss&utm_medium=rss&utm_campaign=glumlot-is-really-pretty-good",
+   "excerpt": "And Dean Ball points us to this Bach-style fugue, courtesy of Astra 6.3, not yet there but pretty impressive nonetheless. So AI-generated culture is (finally) making some real progress. The post Glumlot is really pretty…",
+   "date": "2026-12-12T22:36:43+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
    "title": "Saturday assorted links",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-590.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-590",
    "excerpt": "1. Economics of urbanization in Kenya. 2. Matt Clancy on elasticity of substitution. And growth with incomplete automation. 3. Nicholas Boyle, third volume of Goethe biography coming soon! 4. Trends in disability…",
@@ -104,18 +136,18 @@
    "topic": "Economy"
   },
   {
-   "title": "Recycling centre looking to make Christmas more affordable",
-   "link": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Two containers have been filled with donated toys, and families can also bring their own to swap.",
-   "date": "2026-12-12T07:05:58+00:00",
+   "title": "Lego owner set to take over UK theme park giant",
+   "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
+   "date": "2026-12-12T07:25:38+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "Mechanics warn social media DIY car repairs can be dangerous",
-   "link": "https://www.bbc.co.uk/news/articles/cjg46ed35p1do?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Garage owners report increase in DIY repairs as drivers turn to social media for advice.",
-   "date": "2026-12-12T07:05:38+00:00",
+   "title": "Recycling centre looking to make Christmas more affordable",
+   "link": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Two containers have been filled with donated toys, and families can also bring their own to swap.",
+   "date": "2026-12-12T07:05:58+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -208,14 +240,6 @@
    "topic": "Business"
   },
   {
-   "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-   "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-   "date": "2026-12-11T13:47:05+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "NHS contract with Palantir to cost three times original estimate",
    "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
    "excerpt": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
@@ -238,14 +262,6 @@
    "date": "2026-12-11T12:18:39+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
-   "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-   "date": "2026-12-11T11:15:53+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Types of AI-driven disempowerment, good and bad",
@@ -300,22 +316,6 @@
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/berger-on-kidneys.html?utm_source=rss&utm_medium=rss&utm_campaign=berger-on-kidneys",
    "excerpt": "The great Alex Berger on the End Kidney Deaths Act. The act would provide a tax credit for living donors. Amazingly, since the government spends so much on dialysis, the act could save money for taxpayers while saving…",
    "date": "2026-12-10T12:15:29+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Department of Uh Oh",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/department-of-uh-oh-5.html?utm_source=rss&utm_medium=rss&utm_campaign=department-of-uh-oh-5",
-   "excerpt": "We compare experimental elasticity estimates from 82 “test” stores to observational estimates from 34 “control” stores of a Midwestern grocery retailer. The experiment generated 392,648 prices and lasted 35 weeks.…",
-   "date": "2026-12-10T09:34:46+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "My excellent Conversation with Kevin Roose",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-kevin-roose.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-kevin-roose",
-   "excerpt": "Here is the audio, video, and transcript. Here is the episode summary: Tyler and Kevin discuss who really built OpenAI, personal grudges driving the major labs, what people inside them actually find fun day to day,…",
-   "date": "2026-12-10T05:55:02+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
   },
