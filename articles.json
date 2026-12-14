@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:16:44.111277+00:00",
+ "updated": "2026-12-14T00:26:56.064887+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,6 +64,62 @@
  ],
  "articles": [
   {
+   "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+   "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+   "date": "2026-12-14T00:01:45+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+   "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+   "date": "2026-12-14T00:01:45+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Should India's bank customers be worried about their money?",
+   "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+   "date": "2026-12-13T23:34:11+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Dealing with robots and existential risk (from the comments)",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html?utm_source=rss&utm_medium=rss&utm_campaign=dealing-with-robots-and-existential-risk-from-the-comments",
+   "excerpt": "I was thinking about this recently with robotics. I think that as more robots appear, we will have to start thinking about how do we stay secure in a world full of them. And not just from the perspective of the robots…",
+   "date": "2026-12-13T19:51:51+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Sunday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-594",
+   "excerpt": "1. Casey Handmer takes a look at Alzheimer’s research, ouch. A brief summary. 2. Dean Ball praises Astra 6.3 doing Bach. 3. Why is LeBron James not a better free throw shooter? (NYT) 4. Lee Majors, RIP. As a kid I quite…",
+   "date": "2026-12-13T16:56:34+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Questions that are increasingly asked",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html?utm_source=rss&utm_medium=rss&utm_campaign=questions-that-are-increasingly-asked",
+   "excerpt": "If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage? By Joshua Saxe, read the whole piece. Excerpt: Per hour of work, even counting headline incidents, agents…",
+   "date": "2026-12-13T13:09:34+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "I'm choosing Christmas for my son over fixing my tooth pain - I can't afford both",
+   "link": "https://www.bbc.co.uk/news/articles/c95y1e7zzxdeo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Lucy Matthews works and gets universal credit, but says she cannot afford to have her tooth fixed.",
+   "date": "2026-12-13T07:13:08+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
    "title": "'Everything seems to be three times dearer' - how to keep Christmas affordable",
    "link": "https://www.bbc.co.uk/news/articles/ckjwj413jdv5o?at_medium=RSS&at_campaign=rss",
    "excerpt": "Charities say families with limited budgets are being creative and finding cheaper alternatives.",
@@ -86,6 +142,38 @@
    "date": "2026-12-13T06:08:53+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
+  },
+  {
+   "title": "Palace warning over Andrew bankers' North Korea links",
+   "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
+   "date": "2026-12-13T06:01:25+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "How to keep your parcels safe from thieves ahead of Christmas",
+   "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
+   "date": "2026-12-13T01:30:35+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+   "link": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+   "date": "2026-12-13T00:27:57+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+   "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
+   "date": "2026-12-13T00:03:30+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
   },
   {
    "title": "Glumlot is really pretty good",
@@ -120,14 +208,6 @@
    "topic": "Business"
   },
   {
-   "title": "Food bank fears closure could lead to shoplifting",
-   "link": "https://www.bbc.co.uk/news/articles/c6regp77nw8ro?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Rising demand and falling donations put increasing pressure on food banks across East Yorkshire.",
-   "date": "2026-12-12T09:07:35+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "The internal OpenAI model has studied economics",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-internal-openai-model-has-studied-economics.html?utm_source=rss&utm_medium=rss&utm_campaign=the-internal-openai-model-has-studied-economics",
    "excerpt": "New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its…",
@@ -136,36 +216,12 @@
    "topic": "Economy"
   },
   {
-   "title": "Lego owner set to take over UK theme park giant",
-   "link": "https://www.bbc.co.uk/news/articles/cmn50nrwykewo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Lego parent company Kirkbi is set to acquire the 52.5% of Merlin shares it does not already own.",
-   "date": "2026-12-12T07:25:38+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Recycling centre looking to make Christmas more affordable",
-   "link": "https://www.bbc.co.uk/news/articles/c65y1zlv5l9eo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Two containers have been filled with donated toys, and families can also bring their own to swap.",
-   "date": "2026-12-12T07:05:58+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Are multi-agent systems excessively bureaucratic?",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/are-multi-agent-systems-excessively-bureaucratic.html?utm_source=rss&utm_medium=rss&utm_campaign=are-multi-agent-systems-excessively-bureaucratic",
    "excerpt": "New research: In our internal multi-agent systems at @AnthropicAI, we’re seeing a range of collective failures that look similar to well-studied governance problems in “multi-human” systems. Our agents are building…",
    "date": "2026-12-12T06:05:23+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Jensen Huang was unsure if he had security clearance. How is that possible?",
-   "link": "https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The Nvidia boss's testimony to US lawmakers has raised more questions over his approach to national security issues.",
-   "date": "2026-12-11T21:49:15+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "AI review of local laws (from my email)",
@@ -224,38 +280,6 @@
    "topic": "Tech"
   },
   {
-   "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-   "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
-   "date": "2026-12-11T13:53:36+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-   "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-   "date": "2026-12-11T13:47:05+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "NHS contract with Palantir to cost three times original estimate",
-   "link": "https://www.bbc.co.uk/news/articles/c8vg2eyxppw9o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The original estimate was £163m over five years until 2029, but the NHS now expects to spend £570m.",
-   "date": "2026-12-11T13:44:53+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "We are championing 'overlooked' independent businesses",
-   "link": "https://www.bbc.co.uk/news/videos/ck24ey0rz4l0o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "An initiative aiming to promote independent businesses in an area that one worker believes can be \"overlooked\" has been launched by four Oxford colleges.",
-   "date": "2026-12-11T12:29:12+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "What Do We Learn From the Thiel Fellows?",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/what-do-we-learn-from-the-thiel-fellows.html?utm_source=rss&utm_medium=rss&utm_campaign=what-do-we-learn-from-the-thiel-fellows",
    "excerpt": "In 2013, Larry Summers called the Thiel Fellowship “the single most misdirected bit of philanthropy in this decade.” Thiel’s offense? He offered talented young people $100,000 and two years to work on an idea instead of…",
@@ -272,28 +296,12 @@
    "topic": "Economy"
   },
   {
-   "title": "The day the music died…Don McLean, RIP",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-day-the-music-died-don-mclean-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=the-day-the-music-died-don-mclean-rip",
-   "excerpt": "Here is a NYT obituary. The post The day the music died…Don McLean, RIP appeared first on Marginal REVOLUTION .",
-   "date": "2026-12-10T22:19:43+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "MIT advances leadership at the intersection of energy innovation and public policy",
    "link": "https://news.mit.edu/2026/mit-advances-leadership-intersection-energy-innovation-public-policy-1210",
    "excerpt": "The MIT Technology and Policy Program visited GE Vernova in Washington, to advance collaborative research energy policy.",
    "date": "2026-12-10T17:10:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
-  },
-  {
-   "title": "Thursday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-581.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-581",
-   "excerpt": "1. Choose three articles only? 2. How well can English speakers understand West Frisian? If you wish to help out their research. 3. Yupsy-Dupsy, from Stephanie Wakefield. They are all sitting there, mesmerized. The…",
-   "date": "2026-12-10T17:00:52+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "Sophia Henneberg and Shu-Heng Shao receive Department of Energy Early Career Awards",
@@ -309,14 +317,6 @@
    "excerpt": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
    "date": "2026-12-10T16:45:00+00:00",
    "source": "Federal Reserve",
-   "topic": "Economy"
-  },
-  {
-   "title": "Berger on Kidneys",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/berger-on-kidneys.html?utm_source=rss&utm_medium=rss&utm_campaign=berger-on-kidneys",
-   "excerpt": "The great Alex Berger on the End Kidney Deaths Act. The act would provide a tax credit for living donors. Amazingly, since the government spends so much on dialysis, the act could save money for taxpayers while saving…",
-   "date": "2026-12-10T12:15:29+00:00",
-   "source": "Marginal Revolution",
    "topic": "Economy"
   },
   {
