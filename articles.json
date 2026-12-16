@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:13:54.372341+00:00",
+ "updated": "2026-12-16T08:19:20.065611+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,26 +64,122 @@
  ],
  "articles": [
   {
-   "title": "Billionaire Warren Buffett leaves millions for longtime employees",
-   "link": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-   "date": "2026-12-15T15:06:25+00:00",
+   "title": "*Google on the Brink*",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html?utm_source=rss&utm_medium=rss&utm_campaign=google-on-the-brink",
+   "excerpt": "The authors are David A. Vise and Mark Malseed, and the subtitle is Turmoil and Triumph on the Road to Superintelligence. This is a very good book. Like the Kevin Roose volume, it is a serious history, not just…",
+   "date": "2026-12-16T08:13:55+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "UK inflation rate remains at 3.6%",
+   "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The conflict in the Middle East has pushed up oil prices this year, contributing to higher prices.",
+   "date": "2026-12-16T08:13:47+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "Car finance compensation scheme axed - how does it affect you?",
-   "link": "https://www.bbc.co.uk/news/articles/c2l9vvj097lo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Millions could be entitled to compensation as a result of commission arrangements between lenders and dealers.",
-   "date": "2026-12-15T14:30:22+00:00",
+   "title": "UK inflation rate remains at 3.6%",
+   "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The conflict in the Middle East has pushed up oil prices this year, contributing to higher prices.",
+   "date": "2026-12-16T08:13:47+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "Tesla's self-driving system approved for whole of EU",
-   "link": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns.",
-   "date": "2026-12-15T14:06:38+00:00",
+   "title": "Government to propose £150 fee on all households to fund BBC",
+   "link": "https://www.bbc.co.uk/news/articles/cqgklvze1lp2o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The prime minister says \"everybody will be asked to contribute\" under the new model, which will see the licence fee cut from £180.",
+   "date": "2026-12-16T07:59:26+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Tesco plans grocery deliveries by drone",
+   "link": "https://www.bbc.co.uk/news/articles/cw143dyg47m4o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "If the trial gets the go-ahead it could be an important step towards the wider use of drones for deliveries.",
+   "date": "2026-12-16T07:44:32+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "'December is our harvest' - the traders making hay at the busiest time of year",
+   "link": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?",
+   "date": "2026-12-16T07:41:22+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+   "date": "2026-12-16T05:55:59+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Where do the very talented women end up?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html?utm_source=rss&utm_medium=rss&utm_campaign=where-do-the-very-talented-women-end-up",
+   "excerpt": "The data-driven results of this paper are consistent with my intuitions: Canonical models of gender misallocation predict women will be positively selected in occupations where barriers are high but negatively selected…",
+   "date": "2026-12-16T05:43:30+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Kourtney Kardashian Barker's Lemme supplement brand sold in reported $1bn deal",
+   "link": "https://www.bbc.co.uk/news/articles/c3ewve4eqdrdo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Lemme, co-founded by the reality star four years ago, produces wellness and dietary supplements for women.",
+   "date": "2026-12-16T03:00:46+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "From coding to choreography, Chase Vanias turns imagination into purpose",
+   "link": "https://news.mit.edu/2026/chase-vanias-turns-imagination-into-purpose-1216",
+   "excerpt": "“It’s the creative aspect of solving a problem that guides me,” says the senior, who has packed his time at MIT with research, fashion, dance, and developing tech for social impact.",
+   "date": "2026-12-16T00:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Credit union closes as members' savings returned",
+   "link": "https://www.bbc.co.uk/news/articles/c6d913j8y0vdo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Nearly 400 members will have money returned after Medway Credit Union stopped trading.",
+   "date": "2026-12-15T20:12:06+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Why Chicago was beautiful? (from my email)",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=why-chicago-was-beautiful-from-my-email",
+   "excerpt": "In 1894, the builders of the Chicago Stock Exchange spent as much on ornamental iron as they did on plumbing, gas, and sewers combined. From Adler & Sullivan’s original construction cost breakdown: Construction category…",
+   "date": "2026-12-15T19:59:46+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained",
+   "link": "https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/",
+   "excerpt": "Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending",
+   "date": "2026-12-15T19:16:43+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "Tuesday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-599.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-599",
+   "excerpt": "1. AI agent gets an online college degree (NYT). 2. Indonesia uh oh. 3. “The charter cities moment is here.” 4. “Mental health crises reduce employment by 13 percent and earnings by 22 percent over the following four…",
+   "date": "2026-12-15T17:30:03+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
+   "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
+   "date": "2026-12-15T16:46:39+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -91,39 +187,23 @@
    "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
    "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
    "excerpt": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
-   "date": "2026-12-15T13:58:14+00:00",
+   "date": "2026-12-15T16:46:39+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "Millions of drivers face possible payment delays after car finance compensation scheme axed",
-   "link": "https://www.bbc.co.uk/news/articles/crq5vn2nw4jyo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "An estimated 19 million complaints are affected with the average payout to drivers expected to be around £829 per mis-sold agreement.",
-   "date": "2026-12-15T13:58:14+00:00",
+   "title": "Families rethink festive spend as budgets tighten",
+   "link": "https://www.bbc.co.uk/news/articles/cqkgr59pvznjo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Some businesses in Devon and Cornwall say they are seeing signs of customers tightening their belts.",
+   "date": "2026-12-15T15:59:28+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
   {
-   "title": "Water firms to cut bills by £209m over poor performance, Ofwat says",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4j3v7eydeo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Millions of people across England and Wales will receive lower bills following a report by industry regulator Ofwat.",
-   "date": "2026-12-15T13:46:54+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "UK electric vehicle sales target to be cut by government",
-   "link": "https://www.bbc.co.uk/news/articles/ckn90ww23xg9o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "New petrol or diesel cars are due to be phased out by 2030 and by 2035 all new cars must be zero emission.",
-   "date": "2026-12-15T13:31:51+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
-   "link": "https://www.bbc.co.uk/news/articles/c6wy94d84533o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Names, phone numbers, email and home addresses are thought to have been infiltrated by criminals targeting its Food to Order website.",
-   "date": "2026-12-15T13:07:23+00:00",
+   "title": "Mis-sold car finance scheme scrapped - what happens now?",
+   "link": "https://www.bbc.co.uk/news/videos/c94gn1206y08o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Drivers who were mis-sold car finance could face more delays and upheaval in getting compensation after the UK's financial watchdog abandoned a scheme designed to ease the process.",
+   "date": "2026-12-15T15:22:51+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -136,12 +216,36 @@
    "topic": "Economy"
   },
   {
-   "title": "Pay growth fails to outstrip price rises for first time in more than three years",
-   "link": "https://www.bbc.co.uk/news/articles/c65y150d1n3go?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Growth in regular earnings slowed to 3.4% in the three months to October and was unchanged once the impact of inflation is taken into account.",
-   "date": "2026-12-15T08:44:20+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
+   "title": "Using computational materials science to engineer higher-burnup fuels",
+   "link": "https://news.mit.edu/2026/mack-cleveland-using-computational-materials-science-engineer-higher-burnup-fuels-1215",
+   "excerpt": "Propelled by a love of math and materials science, PhD student Mack Cleveland models granular chemical reactions in uranium dioxide, work that might lead to less fissile nuclear waste and improved plant performance.",
+   "date": "2026-12-15T11:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "No application required",
+   "link": "https://news.mit.edu/2026/no-application-required-edgerton-center-1215",
+   "excerpt": "How open-door outreach at the Edgerton Center helps young people reimagine their futures.",
+   "date": "2026-12-15T11:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "MIT Consulting Group has undergrads solving real business problems for leading companies",
+   "link": "https://news.mit.edu/2026/mit-consulting-group-club-has-undergrads-solving-real-business-problems-leading-companies-1215",
+   "excerpt": "Students gain valuable hands-on experience and practical knowledge.",
+   "date": "2026-12-15T11:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "The era of action for the energy transition",
+   "link": "https://news.mit.edu/2026/era-action-energy-transition-roger-martella-1215",
+   "excerpt": "At MITEI’s Fall Colloquium, GE Vernova’s Roger Martella shared his optimism about the future of energy innovation and investments, and highlighted MIT’s role in that transition.",
+   "date": "2026-12-15T11:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
   },
   {
    "title": "Los Angeles in the late 1980s",
@@ -160,36 +264,12 @@
    "topic": "Economy"
   },
   {
-   "title": "US signs trade deals with Vietnam and India at G20",
-   "link": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
-   "date": "2026-12-15T04:05:57+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "First major redesign of euro banknotes revealed",
-   "link": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Birds and rivers feature on the first overhaul of the pan-European currency that could be in circulation in the early 2030s.",
-   "date": "2026-12-15T02:21:05+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Is there a serious cost-benefit study of recent sports gambling?",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/is-there-a-serious-cost-benefit-study-of-recent-sports-gambling.html?utm_source=rss&utm_medium=rss&utm_campaign=is-there-a-serious-cost-benefit-study-of-recent-sports-gambling",
    "excerpt": "Basically not. Here is GPT, you can try the same prompt on Claude. Worth doing, no? There should be much higher returns in the economics profession for doing this work, as it is obviously an issue of importance today.…",
    "date": "2026-12-15T01:37:56+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "I can do Christmas dinner for under £20 with yellow sticker deals - it's a huge saving",
-   "link": "https://www.bbc.co.uk/news/articles/cm174zrx7dweo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "As shoppers try to drive down the cost of a Christmas dinner, some are turning to discounted yellow sticker items.",
-   "date": "2026-12-15T00:55:35+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena",
@@ -280,38 +360,6 @@
    "topic": "Data"
   },
   {
-   "title": "Dealing with robots and existential risk (from the comments)",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/dealing-with-robots-and-existential-risk-from-the-comments.html?utm_source=rss&utm_medium=rss&utm_campaign=dealing-with-robots-and-existential-risk-from-the-comments",
-   "excerpt": "I was thinking about this recently with robotics. I think that as more robots appear, we will have to start thinking about how do we stay secure in a world full of them. And not just from the perspective of the robots…",
-   "date": "2026-12-13T19:51:51+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Sunday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-594.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-594",
-   "excerpt": "1. Casey Handmer takes a look at Alzheimer’s research, ouch. A brief summary. 2. Dean Ball praises Astra 6.3 doing Bach. 3. Why is LeBron James not a better free throw shooter? (NYT) 4. Lee Majors, RIP. As a kid I quite…",
-   "date": "2026-12-13T16:56:34+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Questions that are increasingly asked",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/questions-that-are-increasingly-asked.html?utm_source=rss&utm_medium=rss&utm_campaign=questions-that-are-increasingly-asked",
-   "excerpt": "If misalignment is AI safety’s main problem, why are millions of superintelligent agents doing so little damage? By Joshua Saxe, read the whole piece. Excerpt: Per hour of work, even counting headline incidents, agents…",
-   "date": "2026-12-13T13:09:34+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "What I’ve been reading",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/what-ive-been-reading-300.html?utm_source=rss&utm_medium=rss&utm_campaign=what-ive-been-reading-300",
-   "excerpt": "1. Sarah Perry, Death of a Ordinary Man. Reading the tale of a father-in-law dying of cancer is not everyone’s cup of tea, but this book is excellent, and will be addended to the “best of” list from this year. She is…",
-   "date": "2026-12-13T06:08:53+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "Weight Space Programming Explained",
    "link": "https://www.freecodecamp.org/news/weight-space-programming-explained/",
    "excerpt": "On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: \"Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights\". This title is hard",
@@ -376,22 +424,6 @@
    "topic": "Economy"
   },
   {
-   "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
-   "link": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-   "excerpt": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
-   "date": "2026-12-10T00:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "No GPS? No problem.",
-   "link": "https://news.mit.edu/2026/no-gps-no-problem-1210",
-   "excerpt": "The new “Meridian” navigation system helps robots lock in on their location by matching aerial images with what they see from the ground.",
-   "date": "2026-12-10T00:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "Federal Reserve issues FOMC statement",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
    "excerpt": "Federal Reserve issues FOMC statement",
@@ -416,36 +448,12 @@
    "topic": "Tech"
   },
   {
-   "title": "Tackling society’s biggest challenges with interdisciplinary expertise",
-   "link": "https://news.mit.edu/2026/tackling-biggest-challenges-with-interdisciplinary-expertise-1209",
-   "excerpt": "At an event marking 10 years of the Social and Engineering Systems PhD program, attendees reflected on the program’s beginnings, explored research, and looked to the future.",
-   "date": "2026-12-09T17:15:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
    "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
    "excerpt": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory,…",
    "date": "2026-12-09T17:05:25+00:00",
    "source": "Quanta Magazine",
    "topic": "Math & Science"
-  },
-  {
-   "title": "MIT Science Bowl High School Invitational sees highest number of teams yet",
-   "link": "https://news.mit.edu/2026/mit-science-bowl-high-school-invitational-sees-highest-number-teams-yet-1209",
-   "excerpt": "High school teams build skills at the MIT-student-led invitational and prepare for the national science competition.",
-   "date": "2026-12-09T16:45:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "A love letter to learning",
-   "link": "https://news.mit.edu/2026/love-letter-learning-scarlet-gitelson-1209",
-   "excerpt": "First-year MIT student Scarlet Gitelson says the Institute’s free and open course materials played a big role in bringing her to campus.",
-   "date": "2026-12-09T16:35:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
   },
   {
    "title": "How to Manage Context for Long-Running AI Agents",
@@ -484,14 +492,6 @@
    "link": "https://www.freecodecamp.org/news/build-job-search-engine-postgresql-pgvector/",
    "excerpt": "Job boards allow you to search through their listings for a role that you like and want to apply for. They often do this with a plain old keyword search or the relatively new vector (semantic) search.",
    "date": "2026-12-08T17:45:06+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
-   "title": "How to Build a Container Runtime in Go",
-   "link": "https://www.freecodecamp.org/news/how-to-build-a-container-runtime-in-go/",
-   "excerpt": "When you run docker run alpine sh, it feels like you just booted into a tiny virtual machine. You get a new hostname, a new filesystem, the shell is PID 1, and the rest of your system seems to have di",
-   "date": "2026-12-07T22:53:45+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
   },
