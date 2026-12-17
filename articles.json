@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:41:25.885816+00:00",
+ "updated": "2026-12-17T09:10:34.555652+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,6 +64,86 @@
  ],
  "articles": [
   {
+   "title": "Poundland saved in last-minute rescue deal",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The discount retailer is rescued from administration, which had put more than 10,000 jobs at risk.",
+   "date": "2026-12-17T08:26:10+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "That was then, this is now (Cuba fact of the day)",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/that-was-then-this-is-now-cuba-fact-of-the-day.html?utm_source=rss&utm_medium=rss&utm_campaign=that-was-then-this-is-now-cuba-fact-of-the-day",
+   "excerpt": "…the Trump administration has made the Cuban government and its people highly dependent on the United States for everything from food to fuel. It has done so by turning the 64-year-old U.S. trade embargo against Cuba on…",
+   "date": "2026-12-17T07:53:16+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "What we know about Andy Burnham's 10-year plan",
+   "link": "https://www.bbc.co.uk/news/videos/c6rrggzlx9v9o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Further announcements are expected today as Andy Burnham unveils his \"10-year plan\".",
+   "date": "2026-12-17T07:10:05+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "'Life saver' soft play centres close as costs rise",
+   "link": "https://www.bbc.co.uk/news/articles/cmn0d6pd279po?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The two centres in Taunton and Cheddar are facing \"really high\" bills, say their owners.",
+   "date": "2026-12-17T06:31:34+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+   "excerpt": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+   "date": "2026-12-17T06:22:05+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Rising food prices deepen pressure on families",
+   "link": "https://www.bbc.co.uk/news/articles/c6205rlzw8dyo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Inflation remains at 3.6% but people in Coventry say they still need food banks to feed themselves.",
+   "date": "2026-12-17T06:15:52+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "'The moment I realised I couldn't feed my family'",
+   "link": "https://www.bbc.co.uk/news/articles/c69vzv4g1y7go?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Anti-poverty campaigners say food insecurity rates remain higher than pre-Covid 19 pandemic levels.",
+   "date": "2026-12-17T06:09:28+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "My excellent Conversation with Walter Isaacson",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/my-excellent-conversation-with-walter-isaacson.html?utm_source=rss&utm_medium=rss&utm_campaign=my-excellent-conversation-with-walter-isaacson",
+   "excerpt": "Here is the audio, video, and transcript. Here is part of the episode description: Tyler and Walter discuss who he’d trust to write his biography, if his new company Boswell & Co’s use of AI to gather research for…",
+   "date": "2026-12-17T05:26:28+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+   "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+   "date": "2026-12-17T03:28:01+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+   "date": "2026-12-17T02:23:09+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
    "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
    "excerpt": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
@@ -96,36 +176,20 @@
    "topic": "Business"
   },
   {
-   "title": "Interest rate vote on knife-edge ahead of decision",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
-   "date": "2026-12-17T00:07:29+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
+   "title": "From waste to walls: Growing buildings out of seaweed",
+   "link": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217",
+   "excerpt": "MIT Media Lab researchers use robotic electrospinning to turn algae-derived nanofibers into ultralight building membranes.",
+   "date": "2026-12-17T00:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
   },
   {
-   "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
-   "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
-   "date": "2026-12-16T22:31:12+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "New BBC licence fee plan for every household set out by culture secretary",
-   "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-   "excerpt": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
-   "date": "2026-12-16T21:27:42+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-   "link": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
-   "date": "2026-12-16T21:15:58+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
+   "title": "Introducing Contributor Cohorts",
+   "link": "https://www.freecodecamp.org/news/introducing-contributor-cohorts/",
+   "excerpt": "Contributor Cohorts are freeCodeCamp's new program for people who want to start contributing to our codebase, and eventually grow into long-term collaborators. Over 12 weeks, you'll get comfortable wi",
+   "date": "2026-12-16T21:57:46+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
   },
   {
    "title": "AI in science: early insights",
@@ -134,14 +198,6 @@
    "date": "2026-12-16T19:58:32+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Two arrested in fraud investigation at Evri",
-   "link": "https://www.bbc.co.uk/news/articles/ck782pyp35jeo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The arrests follow claims Evri defrauded couriers by manipulating how parcels were categorised.",
-   "date": "2026-12-16T16:53:13+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Wednesday assorted links",
@@ -166,30 +222,6 @@
    "date": "2026-12-16T14:55:43+00:00",
    "source": "Quanta Magazine",
    "topic": "Math & Science"
-  },
-  {
-   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
-   "date": "2026-12-16T14:30:12+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Travelodge criticised for ending bookings for rough sleepers",
-   "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
-   "date": "2026-12-16T14:12:01+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "'It's the year of the squishy' – the traders hoping for a boost before Christmas",
-   "link": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Rising household bills have put more pressure on the cost of living, so are shoppers in Northern Ireland spending less?",
-   "date": "2026-12-16T12:59:23+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "*Google on the Brink*",
@@ -320,28 +352,12 @@
    "topic": "Tech"
   },
   {
-   "title": "Incentives matter",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/incentives-matter-4.html?utm_source=rss&utm_medium=rss&utm_campaign=incentives-matter-4",
-   "excerpt": "People think of cattle rustling as a relic of the Wild West. With the U.S. herd down to 86.2 million head, the fewest since 1951, and beef prices at a record, it’s flourishing. Ground beef hit $6.92 a pound in August,…",
-   "date": "2026-12-14T19:25:57+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "How to Build an AI Agent with Encryption and Cryptographic Authorization",
    "link": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/",
    "excerpt": "AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But giving an AI agent access to sensitive data introduces",
    "date": "2026-12-14T18:33:02+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
-  },
-  {
-   "title": "Monday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-590.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-590",
-   "excerpt": "1. “I used to eat receipt paper as a kid.” 2. “What if an AI or robotic system could autonomously manage the entire process of assisted dying—from assessing informed consent to administering the lethal procedure—without…",
-   "date": "2026-12-14T16:27:49+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "Professor Emeritus C. Forbes Dewey Jr., remembered for fundamental discoveries in cardiovascular biology, dies at 91",
@@ -424,14 +440,6 @@
    "topic": "Tech"
   },
   {
-   "title": "Sophia Henneberg and Shu-Heng Shao receive Department of Energy Early Career Awards",
-   "link": "https://news.mit.edu/2026/sophia-henneberg-shu-heng-shao-receive-doe-early-career-awards-1210",
-   "excerpt": "MIT faculty members in Physics and Nuclear Science and Engineering are among 67 scientists and engineers recognized as exceptional researchers for 2026.",
-   "date": "2026-12-10T16:55:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
    "excerpt": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
@@ -492,14 +500,6 @@
    "link": "https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/",
    "excerpt": "As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can",
    "date": "2026-12-08T19:04:15+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
-   "title": "How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity",
-   "link": "https://www.freecodecamp.org/news/how-to-build-an-agentic-home-network-security-system/",
-   "excerpt": "If you find it hard to imagine that you can build and deploy a full-stack app in 10 minutes with a working back-end, then this tutorial is for you. Here, we'll work through a practical example and bui",
-   "date": "2026-12-08T19:01:44+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
   },
