@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:17:07.510140+00:00",
+ "updated": "2026-12-18T21:30:44.541382+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,6 +64,22 @@
  ],
  "articles": [
   {
+   "title": "Gas bills to rise by £237 a year from January",
+   "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
+   "date": "2026-12-18T21:26:25+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html?utm_source=rss&utm_medium=rss&utm_campaign=the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity",
+   "excerpt": "From Daniel Schwarcz and Josephine Wolff: As Artificial Intelligence (AI) systems become increasingly embedded in decision-making, design, and development across public and private sectors, proposals to manage their…",
+   "date": "2026-12-18T19:29:59+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
    "title": "Friday assorted links",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-604",
    "excerpt": "1. The great Doug Irwin joins Hoover. 2. How chess captured the NHL? (NYT) 3. More on why a declining labor share of income is not a problem and is often a blessing. 4. APIs for intelligence. 5. Why 211 professors (and…",
@@ -96,6 +112,14 @@
    "topic": "Math & Science"
   },
   {
+   "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
+   "link": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218",
+   "excerpt": "Technology developed at Lincoln Laboratory, which relies on Earth’s magnetic fields and recently transferred to industry, could provide accurate navigation in GPS-denied conditions.",
+   "date": "2026-12-18T13:55:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
    "title": "Free activities for families over Christmas",
    "link": "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o?at_medium=RSS&at_campaign=rss",
    "excerpt": "Almost 100 activities are on offer across Hull for free or at low cost for families.",
@@ -110,6 +134,14 @@
    "date": "2026-12-18T13:17:13+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "MIT AeroAstro alumni propel engineering leadership students into project management",
+   "link": "https://news.mit.edu/2026/aeroastro-alumni-propel-gels-engineering-project-management-1208",
+   "excerpt": "Each January during Independent Activities Period, Course 16 alumni return to a remote New Hampshire retreat to support a course that shaped their careers.",
+   "date": "2026-12-18T13:15:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
   },
   {
    "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
@@ -220,14 +252,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
    "excerpt": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
    "date": "2026-12-18T00:42:47+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Amazon versus Walmart – the race for faster delivery",
-   "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-   "date": "2026-12-18T00:02:50+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -384,14 +408,6 @@
    "topic": "Economy"
   },
   {
-   "title": "Where do the very talented women end up?",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/where-do-the-very-talented-women-end-up.html?utm_source=rss&utm_medium=rss&utm_campaign=where-do-the-very-talented-women-end-up",
-   "excerpt": "The data-driven results of this paper are consistent with my intuitions: Canonical models of gender misallocation predict women will be positively selected in occupations where barriers are high but negatively selected…",
-   "date": "2026-12-16T05:43:30+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "From coding to choreography, Chase Vanias turns imagination into purpose",
    "link": "https://news.mit.edu/2026/chase-vanias-turns-imagination-into-purpose-1216",
    "excerpt": "“It’s the creative aspect of solving a problem that guides me,” says the senior, who has packed his time at MIT with research, fashion, dance, and developing tech for social impact.",
@@ -411,22 +427,6 @@
    "title": "Using computational materials science to engineer higher-burnup fuels",
    "link": "https://news.mit.edu/2026/mack-cleveland-using-computational-materials-science-engineer-higher-burnup-fuels-1215",
    "excerpt": "Propelled by a love of math and materials science, PhD student Mack Cleveland models granular chemical reactions in uranium dioxide, work that might lead to less fissile nuclear waste and improved plant performance.",
-   "date": "2026-12-15T11:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "No application required",
-   "link": "https://news.mit.edu/2026/no-application-required-edgerton-center-1215",
-   "excerpt": "How open-door outreach at the Edgerton Center helps young people reimagine their futures.",
-   "date": "2026-12-15T11:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "MIT Consulting Group has undergrads solving real business problems for leading companies",
-   "link": "https://news.mit.edu/2026/mit-consulting-group-club-has-undergrads-solving-real-business-problems-leading-companies-1215",
-   "excerpt": "Students gain valuable hands-on experience and practical knowledge.",
    "date": "2026-12-15T11:00:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
