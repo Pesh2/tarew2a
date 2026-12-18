@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:40:43.358745+00:00",
+ "updated": "2026-12-18T11:53:50.144038+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,10 +64,82 @@
  ],
  "articles": [
   {
+   "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+   "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+   "date": "2026-12-18T10:28:56+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+   "date": "2026-12-18T08:12:12+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "How does AI change talent spotting?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/how-does-ai-change-talent-spotting.html?utm_source=rss&utm_medium=rss&utm_campaign=how-does-ai-change-talent-spotting",
+   "excerpt": "Frequently, I am asked how the advent of very powerful AI systems changes talent spotting as a craft. I see two major issues. First, the very rapid trajectory of AI requires that we retrain ourselves very frequently, to…",
+   "date": "2026-12-18T07:50:16+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+   "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+   "date": "2026-12-18T07:48:21+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "'Judge me on the cost of living' says PM",
+   "link": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The prime minister pointed to policies like capping bus fares and removing standing charges from gas bills to help reduce the cost of living.",
+   "date": "2026-12-18T06:00:23+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Who becomes a founder?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html?utm_source=rss&utm_medium=rss&utm_campaign=who-becomes-a-founder",
+   "excerpt": "There is a new paper by Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, and Owen Zidar, Princeton University and NBER Eric Zwick: We study the determinants of and returns to entrepreneurship using anonymized…",
+   "date": "2026-12-18T05:33:37+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
    "title": "Crypto thefts soar past $9bn to new high, researchers say",
    "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
    "excerpt": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
    "date": "2026-12-18T02:13:28+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "How to Handle Errors and Retries in n8n Workflows",
+   "link": "https://www.freecodecamp.org/news/n8n-error-handling-and-retries/",
+   "excerpt": "A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might expire, or a s",
+   "date": "2026-12-18T01:30:53+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
+   "date": "2026-12-18T00:42:47+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
+   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "date": "2026-12-18T00:32:48+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -86,6 +158,14 @@
    "date": "2026-12-18T00:01:55+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "Top of the Charts: our most popular work in 2026",
+   "link": "https://ourworldindata.org/top-of-the-charts-2026",
+   "excerpt": "A look back at our most popular charts, articles, data insights, and more this year.",
+   "date": "2026-12-18T00:00:00+00:00",
+   "source": "Our World in Data",
+   "topic": "Data"
   },
   {
    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
@@ -120,14 +200,6 @@
    "topic": "Business"
   },
   {
-   "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-   "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
-   "date": "2026-12-17T17:26:57+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Thursday assorted links",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-582",
    "excerpt": "1. Tobias Osborne ten crazy predictions for 2027. 2. Do we have enough data to get superintelligence? 3. Data on this year’s job market for PhD economists. 4. Hazn interviews Eli Goldfine. 5. Jordan Peterson update. 6.…",
@@ -150,14 +222,6 @@
    "date": "2026-12-17T16:40:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
-  },
-  {
-   "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-   "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
-   "date": "2026-12-17T16:30:26+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "To adapt an AI model to a small device, keep its training notes concise",
@@ -184,44 +248,12 @@
    "topic": "Economy"
   },
   {
-   "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
-   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
-   "date": "2026-12-17T15:34:08+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "A day in the life of MBA student Deanna Gutierrez",
    "link": "https://news.mit.edu/2026/day-life-mba-student-deanna-gutierrez-1217",
    "excerpt": "Her time as an 8th-grade history teacher inspired her to pursue an MBA so she can work to expand access to education and health care.",
    "date": "2026-12-17T15:25:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
-  },
-  {
-   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-   "date": "2026-12-17T14:04:59+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-   "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-   "date": "2026-12-17T14:03:48+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-   "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-   "date": "2026-12-17T13:43:08+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Astra on US Institutions Most In Need of Reform",
@@ -344,14 +376,6 @@
    "topic": "Economy"
   },
   {
-   "title": "My 2027 AI Prediction: Old Drugs, New Breakthrough Treatments",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/my-2027-ai-prediction-old-drugs-new-breakthrough-treatments.html?utm_source=rss&utm_medium=rss&utm_campaign=my-2027-ai-prediction-old-drugs-new-breakthrough-treatments",
-   "excerpt": "My prediction for 2027: AI will discover an important new treatment, probably for cancer. The treatment won’t be a new drug but a new use for an old drug or combination of drugs. When thinking about AI and new…",
-   "date": "2026-12-15T12:13:27+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "Using computational materials science to engineer higher-burnup fuels",
    "link": "https://news.mit.edu/2026/mack-cleveland-using-computational-materials-science-engineer-higher-burnup-fuels-1215",
    "excerpt": "Propelled by a love of math and materials science, PhD student Mack Cleveland models granular chemical reactions in uranium dioxide, work that might lead to less fissile nuclear waste and improved plant performance.",
@@ -382,14 +406,6 @@
    "date": "2026-12-15T11:00:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
-  },
-  {
-   "title": "Los Angeles in the late 1980s",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/los-angeles-in-the-late-1980s.html?utm_source=rss&utm_medium=rss&utm_campaign=los-angeles-in-the-late-1980s",
-   "excerpt": "This was one of the most extraordinary times for any American city. Hollywood was on an incredible run from the 1970s through 1999. Economically speaking, television had not collapsed. It was the peak of the Showtime…",
-   "date": "2026-12-15T07:36:31+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena",
@@ -520,14 +536,6 @@
    "topic": "Tech"
   },
   {
-   "title": "How to Debug Scroll-Driven Animations with Chrome DevTools AI assistance",
-   "link": "https://www.freecodecamp.org/news/how-to-debug-scroll-driven-animations-with-chrome-devtools-ai-assistance/",
-   "excerpt": "As a web developer, you've likely been asked if you can make certain elements animate as users scroll your website. In the past, you would normally use a JavaScript library to do this. But now you can",
-   "date": "2026-12-08T19:04:15+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
    "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
    "link": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
    "excerpt": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick. The post What Can We Learn From the Absurdity of…",
@@ -636,14 +644,6 @@
    "link": "https://ourworldindata.org/when-do-people-experience-mental-health-conditions-for-the-first-time",
    "excerpt": "Knowing when people are most at risk allows us to offer support when it might make the biggest difference.",
    "date": "2026-10-19T00:00:00+00:00",
-   "source": "Our World in Data",
-   "topic": "Data"
-  },
-  {
-   "title": "A 73% average decline in wildlife populations: an overview of the 2026 Living Planet Index report",
-   "link": "https://ourworldindata.org/2026-lpi-update",
-   "excerpt": "A guide to understanding the Living Planet Index and what it does and doesn’t mean.",
-   "date": "2026-10-08T00:00:00+00:00",
    "source": "Our World in Data",
    "topic": "Data"
   },
