@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:43:43.061492+00:00",
+ "updated": "2026-12-18T03:40:43.358745+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,10 +64,42 @@
  ],
  "articles": [
   {
+   "title": "Crypto thefts soar past $9bn to new high, researchers say",
+   "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+   "date": "2026-12-18T02:13:28+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Amazon versus Walmart – the race for faster delivery",
+   "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+   "date": "2026-12-18T00:02:50+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Why some cyclists run red lights - and what could stop them",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+   "date": "2026-12-18T00:01:55+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
    "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
    "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Lutnick said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-   "date": "2026-12-17T21:20:29+00:00",
+   "excerpt": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+   "date": "2026-12-17T23:22:33+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+   "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+   "date": "2026-12-17T20:47:12+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -88,12 +120,36 @@
    "topic": "Business"
   },
   {
+   "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+   "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+   "date": "2026-12-17T17:26:57+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
    "title": "Thursday assorted links",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-582",
    "excerpt": "1. Tobias Osborne ten crazy predictions for 2027. 2. Do we have enough data to get superintelligence? 3. Data on this year’s job market for PhD economists. 4. Hazn interviews Eli Goldfine. 5. Jordan Peterson update. 6.…",
    "date": "2026-12-17T17:12:12+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
+  },
+  {
+   "title": "Gene therapy developed by MIT neuroscientists shows promise for rare neurodevelopment disorder",
+   "link": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217",
+   "excerpt": "Findings pave way to clinical testing of a potential treatment for Phelan-McDermid syndrome, a rare condition that can cause intellectual disability and significant behavioral challenges.",
+   "date": "2026-12-17T16:55:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Gang Chen delivers 2026 Dresselhaus Lecture on thermal materials research",
+   "link": "https://news.mit.edu/2026/gang-chen-delivers-dresselhaus-lecture-thermal-materials-1217",
+   "excerpt": "The MIT professor of mechanical engineering credited many of his successes to collaborating with Institute Professor Mildred Dresselhaus, saying, “She was a giant.”",
+   "date": "2026-12-17T16:40:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
   },
   {
    "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
@@ -168,52 +224,12 @@
    "topic": "Business"
   },
   {
-   "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-   "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-   "date": "2026-12-17T13:43:08+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Staff and customers relieved budget retailer Poundland saved",
-   "link": "https://www.bbc.co.uk/news/videos/cq2d99j3e5lxo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The discount retailer has been bought in a last-minute deal that will save 10,500 jobs after it collapsed into administration last month, putting thousands of staff at risk.",
-   "date": "2026-12-17T13:35:42+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Astra on US Institutions Most In Need of Reform",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/astra-on-us-institutions-most-in-need-of-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=astra-on-us-institutions-most-in-need-of-reform",
    "excerpt": "The excellent Randall Parker asks Astra: Which kinds of institutions or sectors of the economy in the USA do the most to waste resources, do not have mechanisms to correct deteriorations in staffing quality or have…",
    "date": "2026-12-17T12:18:09+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-   "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-   "date": "2026-12-17T12:02:26+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-   "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-   "date": "2026-12-17T12:02:26+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "A company has been hacked and my data has been stolen - what should I do?",
-   "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
-   "date": "2026-12-17T10:07:16+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "That was then, this is now (Cuba fact of the day)",
@@ -416,14 +432,6 @@
    "topic": "Math & Science"
   },
   {
-   "title": "Dan Huttenlocher to step down as dean of the MIT Schwarzman College of Computing",
-   "link": "https://news.mit.edu/2026/dan-huttenlocher-steps-down-dean-mit-schwarzman-college-computing-1214",
-   "excerpt": "As the college’s inaugural dean, Huttenlocher advanced research and educational programs at the forefront of computing and AI, reaching broadly across the Institute.",
-   "date": "2026-12-14T13:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "Tracking data on cyberattacks and security vulnerabilities",
    "link": "https://ourworldindata.org/cyberattacks",
    "excerpt": "Explore data on security vulnerabilities, those used in cyberattacks, malicious code, and reported data breaches.",
@@ -437,14 +445,6 @@
    "excerpt": "On November 2, 2026, 4 researchers at MIT CSAIL published a blog post with a bold title: \"Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights\". This title is hard",
    "date": "2026-12-11T17:06:20+00:00",
    "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
-   "title": "Olivier de Weck named head of the Department of Aeronautics and Astronautics",
-   "link": "https://news.mit.edu/2026/olivier-de-weck-named-head-department-aeronautics-astronautics-1211",
-   "excerpt": "The systems engineering and space logistics expert has served as interim head of AeroAstro since June.",
-   "date": "2026-12-11T16:50:00-05:00",
-   "source": "MIT News",
    "topic": "Tech"
   },
   {
