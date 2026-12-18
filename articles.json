@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:53:50.144038+00:00",
+ "updated": "2026-12-18T17:17:07.510140+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,7 +64,95 @@
  ],
  "articles": [
   {
-   "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+   "title": "Friday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-604",
+   "excerpt": "1. The great Doug Irwin joins Hoover. 2. How chess captured the NHL? (NYT) 3. More on why a declining labor share of income is not a problem and is often a blessing. 4. APIs for intelligence. 5. Why 211 professors (and…",
+   "date": "2026-12-18T16:48:02+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "We have never seen this many cyber-attacks. This is why they're happening",
+   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+   "date": "2026-12-18T16:25:48+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Bee Network fares frozen for whole of 2027",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Mayor Bev Craig says the freeze will make a \"big difference\" for people struggling with the cost of living.",
+   "date": "2026-12-18T15:54:49+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Why Does Nature Rhyme?",
+   "link": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
+   "excerpt": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
+   "date": "2026-12-18T14:37:27+00:00",
+   "source": "Quanta Magazine",
+   "topic": "Math & Science"
+  },
+  {
+   "title": "Free activities for families over Christmas",
+   "link": "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Almost 100 activities are on offer across Hull for free or at low cost for families.",
+   "date": "2026-12-18T13:30:41+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Woman struggles to raise cash to keep elderly warm",
+   "link": "https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Samantha Taylor says more people are struggling this winter despite a fall in the money she raises.",
+   "date": "2026-12-18T13:17:13+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+   "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
+   "excerpt": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+   "date": "2026-12-18T12:20:42+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "The Prediction Market Paradox",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-prediction-market-paradox.html?utm_source=rss&utm_medium=rss&utm_campaign=the-prediction-market-paradox",
+   "excerpt": "The prediction market paradox is that Americans accept prediction markets for sports, where they add the least social value, yet want to ban them for medicine and public policy, where they add the most. The latest…",
+   "date": "2026-12-18T12:16:50+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "The upside of defects — and lessons from 50 years at MIT",
+   "link": "https://news.mit.edu/2026/harry-tuller-upside-of-defects-lessons-from-50-years-at-mit-1218",
+   "excerpt": "Professor Harry Tuller reflects on a career exploring how tiny imperfections shape materials, and how curiosity and experimentation lead to discovery.",
+   "date": "2026-12-18T12:10:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Four MIT students named 2027 Marshall Scholars",
+   "link": "https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218",
+   "excerpt": "Michael Ewing, Deeksha Kumaresh, Annabel Tiong, and Manuel Tsoukatos will begin two years of graduate study in the UK next fall.",
+   "date": "2026-12-18T12:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Concerto Biosciences is tapping into the power of microbial communities",
+   "link": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+   "excerpt": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+   "date": "2026-12-18T11:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
    "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
    "excerpt": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
    "date": "2026-12-18T10:28:56+00:00",
@@ -136,26 +224,10 @@
    "topic": "Business"
   },
   {
-   "title": "We have never seen this many cyber-attacks. This is why they're happening",
-   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-   "date": "2026-12-18T00:32:48+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Amazon versus Walmart – the race for faster delivery",
    "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
    "excerpt": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
    "date": "2026-12-18T00:02:50+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Why some cyclists run red lights - and what could stop them",
-   "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-   "date": "2026-12-18T00:01:55+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -168,36 +240,12 @@
    "topic": "Data"
   },
   {
-   "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-   "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-   "date": "2026-12-17T23:22:33+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
-   "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
-   "date": "2026-12-17T20:47:12+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
    "excerpt": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
    "date": "2026-12-17T20:30:00+00:00",
    "source": "Federal Reserve",
    "topic": "Economy"
-  },
-  {
-   "title": "Christmas joy for Poundland workers after jobs are saved",
-   "link": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Some Poundland staff in Paisley gave their reactions after finding out the retailer has been saved.",
-   "date": "2026-12-17T18:35:47+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Thursday assorted links",
@@ -352,28 +400,12 @@
    "topic": "Tech"
   },
   {
-   "title": "Why Chicago was beautiful? (from my email)",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/why-chicago-was-beautiful-from-my-email.html?utm_source=rss&utm_medium=rss&utm_campaign=why-chicago-was-beautiful-from-my-email",
-   "excerpt": "In 1894, the builders of the Chicago Stock Exchange spent as much on ornamental iron as they did on plumbing, gas, and sewers combined. From Adler & Sullivan’s original construction cost breakdown: Construction category…",
-   "date": "2026-12-15T19:59:46+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained",
    "link": "https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/",
    "excerpt": "Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending",
    "date": "2026-12-15T19:16:43+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
-  },
-  {
-   "title": "Tuesday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-599.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-599",
-   "excerpt": "1. AI agent gets an online college degree (NYT). 2. Indonesia uh oh. 3. “The charter cities moment is here.” 4. “Mental health crises reduce employment by 13 percent and earnings by 22 percent over the following four…",
-   "date": "2026-12-15T17:30:03+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "Using computational materials science to engineer higher-burnup fuels",
@@ -400,14 +432,6 @@
    "topic": "Tech"
   },
   {
-   "title": "The era of action for the energy transition",
-   "link": "https://news.mit.edu/2026/era-action-energy-transition-roger-martella-1215",
-   "excerpt": "At MITEI’s Fall Colloquium, GE Vernova’s Roger Martella shared his optimism about the future of energy innovation and investments, and highlighted MIT’s role in that transition.",
-   "date": "2026-12-15T11:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena",
    "link": "https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/",
    "excerpt": "Most teams don't push every dataset into one expensive database. They drop raw files into cheap storage, describe those files in a catalog, and let analysts query them with SQL whenever they need to.",
@@ -416,27 +440,11 @@
    "topic": "Tech"
   },
   {
-   "title": "Q&A: Coping with the end of life",
-   "link": "https://news.mit.edu/2026/qa-coping-with-end-of-life-alan-lightman-book-1215",
-   "excerpt": "In his new novel of ideas, writer and physicist Alan Lightman considers different perspectives on how to live a good life and face mortality.",
-   "date": "2026-12-15T00:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "How to Build an AI Agent with Encryption and Cryptographic Authorization",
    "link": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/",
    "excerpt": "AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But giving an AI agent access to sensitive data introduces",
    "date": "2026-12-14T18:33:02+00:00",
    "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
-   "title": "Professor Emeritus C. Forbes Dewey Jr., remembered for fundamental discoveries in cardiovascular biology, dies at 91",
-   "link": "https://news.mit.edu/2026/professor-emeritus-c-forbes-dewey-jr-fundamental-discoveries-cardiovascular-biology-1214",
-   "excerpt": "A distinguished faculty member of mechanical engineering and biological engineering, Dewey helped bridge traditional engineering disciplines with the field of biological engineering.",
-   "date": "2026-12-14T15:00:00-05:00",
-   "source": "MIT News",
    "topic": "Tech"
   },
   {
@@ -534,14 +542,6 @@
    "date": "2026-12-08T19:08:25+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
-  },
-  {
-   "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
-   "link": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
-   "excerpt": "Statistical mechanics suggests that we could be disembodied brains at the end of the universe. Avoiding that conclusion can offer a useful theoretical measuring stick. The post What Can We Learn From the Absurdity of…",
-   "date": "2026-12-07T15:30:54+00:00",
-   "source": "Quanta Magazine",
-   "topic": "Math & Science"
   },
   {
    "title": "AI leaders say they want transparency — here’s one metric they could start with",
