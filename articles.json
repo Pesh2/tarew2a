@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:36:47.779306+00:00",
+ "updated": "2026-12-19T11:23:43.777404+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -67,9 +67,57 @@
    "title": "Late Christmas shopping surge 'essential' says retail association",
    "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
    "excerpt": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
-   "date": "2026-12-18T23:01:42+00:00",
+   "date": "2026-12-19T09:01:46+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "The Great Recession and fertility",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-recession-and-fertility",
+   "excerpt": "This paper investigates how the Great Recession contributed to the decline in U.S. birth rates after 2007. Leveraging variation in the recession’s severity across commuting zones, we find that a deeper recession…",
+   "date": "2026-12-19T07:40:01+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Is it still affordable to study in Bristol?",
+   "link": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Students explain how they cope with life one of the UK's least affordable places to rent.",
+   "date": "2026-12-19T07:20:07+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Flat owners complain about 'unfair' service charges",
+   "link": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
+   "date": "2026-12-19T07:12:39+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "What's your total Christmas present spend?",
+   "link": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
+   "date": "2026-12-19T06:39:30+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "What's your total Christmas present spend?",
+   "link": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
+   "date": "2026-12-19T06:39:30+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "One big reason why crime rates are falling",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/one-big-reason-why-crime-rates-are-falling.html?utm_source=rss&utm_medium=rss&utm_campaign=one-big-reason-why-crime-rates-are-falling",
+   "excerpt": "I asked one of the authors of that criminological review, the Stanford psychologist Keith Humphreys, why this is happening. For him, the story is not mostly about policing practices, bail reform, new crime-fighting…",
+   "date": "2026-12-19T05:41:17+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
   },
   {
    "title": "John Burn-Murdoch on improvements in teen mental health",
@@ -78,6 +126,22 @@
    "date": "2026-12-18T22:55:24+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
+  },
+  {
+   "title": "Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js",
+   "link": "https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/",
+   "excerpt": "Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again for new da",
+   "date": "2026-12-18T21:54:09+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core",
+   "link": "https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/",
+   "excerpt": "In this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring. I'll explain",
+   "date": "2026-12-18T21:52:14+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
   },
   {
    "title": "Gas bills to rise by £237 a year from January",
@@ -112,14 +176,6 @@
    "topic": "Business"
   },
   {
-   "title": "Bee Network fares frozen for whole of 2027",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Mayor Bev Craig says the freeze will make a \"big difference\" for people struggling with the cost of living.",
-   "date": "2026-12-18T15:54:49+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Why Does Nature Rhyme?",
    "link": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
    "excerpt": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
@@ -134,22 +190,6 @@
    "date": "2026-12-18T13:55:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
-  },
-  {
-   "title": "Free activities for families over Christmas",
-   "link": "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Almost 100 activities are on offer across Hull for free or at low cost for families.",
-   "date": "2026-12-18T13:30:41+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Woman struggles to raise cash to keep elderly warm",
-   "link": "https://www.bbc.co.uk/news/articles/c6n4kkkwen7eo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Samantha Taylor says more people are struggling this winter despite a fall in the money she raises.",
-   "date": "2026-12-18T13:17:13+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "MIT AeroAstro alumni propel engineering leadership students into project management",
@@ -254,14 +294,6 @@
    "date": "2026-12-18T01:30:53+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
-  },
-  {
-   "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-   "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
-   "date": "2026-12-18T00:42:47+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Top of the Charts: our most popular work in 2026",
@@ -374,22 +406,6 @@
    "date": "2026-12-16T21:57:46+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
-  },
-  {
-   "title": "AI in science: early insights",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-in-science-early-insights",
-   "excerpt": "Scientific progress is a key driver of economic growth and prosperity. There is great excitement- but also concerns- about how science could be transformed by AI, but, so far, limited data. We seek to address this with…",
-   "date": "2026-12-16T19:58:32+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Wednesday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-584",
-   "excerpt": "1. Has Tom Whitwell become less interesting? 2. Greatest classical music written during WWII? I’ll say Ludus Tonalis, or Prokofiev sonata #7. For popular music maybe it is Kern-Hammerstein “All the Things You Are,” from…",
-   "date": "2026-12-16T16:50:42+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "What Happens When RSA Encryption Actually Breaks",
@@ -526,22 +542,6 @@
    "date": "2026-12-09T17:05:25+00:00",
    "source": "Quanta Magazine",
    "topic": "Math & Science"
-  },
-  {
-   "title": "How to Manage Context for Long-Running AI Agents",
-   "link": "https://www.freecodecamp.org/news/how-to-manage-context-for-long-running-ai-agents/",
-   "excerpt": "If your agent has ever forgotten one of your earlier requirements, then you'll know how much of a pain it is to have to repeat yourself. You could just paste the instruction back into the chat to remi",
-   "date": "2026-12-08T19:09:42+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
-   "title": "Material and Cupertino Decoupling in Flutter: How to Migrate Without Breaking Your Dependencies",
-   "link": "https://www.freecodecamp.org/news/material-and-cupertino-decoupling-in-flutter-migrate-without-breaking-dependencies/",
-   "excerpt": "Every Flutter app I have written starts the same way. The first import in almost every file is import 'package:flutter/material.dart';, and I've never thought twice about it. Then the Flutter team ann",
-   "date": "2026-12-08T19:08:25+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
   },
   {
    "title": "AI leaders say they want transparency — here’s one metric they could start with",
