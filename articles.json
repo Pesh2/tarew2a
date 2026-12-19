@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:30:44.541382+00:00",
+ "updated": "2026-12-19T03:36:47.779306+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -63,6 +63,22 @@
   }
  ],
  "articles": [
+  {
+   "title": "Late Christmas shopping surge 'essential' says retail association",
+   "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+   "date": "2026-12-18T23:01:42+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "John Burn-Murdoch on improvements in teen mental health",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/john-burn-murdoch-on-improvements-in-teen-mental-health.html?utm_source=rss&utm_medium=rss&utm_campaign=john-burn-murdoch-on-improvements-in-teen-mental-health",
+   "excerpt": "I have given much weight to the social media thesis in the past. So I reached out to its chief proponent, Jonathan Haidt, author of The Anxious Generation, for his thoughts on the data I have collated. “This is exactly…",
+   "date": "2026-12-18T22:55:24+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
   {
    "title": "Gas bills to rise by £237 a year from January",
    "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
@@ -212,14 +228,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
    "excerpt": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
    "date": "2026-12-18T07:48:21+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "'Judge me on the cost of living' says PM",
-   "link": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The prime minister pointed to policies like capping bus fares and removing standing charges from gas bills to help reduce the cost of living.",
-   "date": "2026-12-18T06:00:23+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -398,14 +406,6 @@
    "date": "2026-12-16T14:55:43+00:00",
    "source": "Quanta Magazine",
    "topic": "Math & Science"
-  },
-  {
-   "title": "*Google on the Brink*",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/google-on-the-brink.html?utm_source=rss&utm_medium=rss&utm_campaign=google-on-the-brink",
-   "excerpt": "The authors are David A. Vise and Mark Malseed, and the subtitle is Turmoil and Triumph on the Road to Superintelligence. This is a very good book. Like the Kevin Roose volume, it is a serious history, not just…",
-   "date": "2026-12-16T08:13:55+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "From coding to choreography, Chase Vanias turns imagination into purpose",
