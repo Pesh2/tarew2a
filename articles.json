@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:41:39.191825+00:00",
+ "updated": "2026-12-20T21:00:18.367895+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -63,6 +63,22 @@
   }
  ],
  "articles": [
+  {
+   "title": "Toward a theory of which countries have good food",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html?utm_source=rss&utm_medium=rss&utm_campaign=toward-a-theory-of-which-countries-have-good-food",
+   "excerpt": "In my view, the most important factors for predicting how great a country’s food is, in rough order: How much the culture views food as an indulgence, and not just a utility The level of optimization, meticulousness and…",
+   "date": "2026-12-20T19:09:13+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Sunday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-595.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-595",
+   "excerpt": "1. Coby Lefkowitz favorite recent buildings (my picks would differ). 2. What does literature add to social science? 3. Amazon drone delivery in the Cleveland area. 4. Improving robot security. 5. Major grants to Chinese…",
+   "date": "2026-12-20T17:21:40+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
   {
    "title": "Iran bans sale of GTA 6 over violence and nudity",
    "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
@@ -302,22 +318,6 @@
    "date": "2026-12-18T08:12:12+00:00",
    "source": "BBC Business",
    "topic": "Business"
-  },
-  {
-   "title": "How does AI change talent spotting?",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/how-does-ai-change-talent-spotting.html?utm_source=rss&utm_medium=rss&utm_campaign=how-does-ai-change-talent-spotting",
-   "excerpt": "Frequently, I am asked how the advent of very powerful AI systems changes talent spotting as a craft. I see two major issues. First, the very rapid trajectory of AI requires that we retrain ourselves very frequently, to…",
-   "date": "2026-12-18T07:50:16+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Who becomes a founder?",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html?utm_source=rss&utm_medium=rss&utm_campaign=who-becomes-a-founder",
-   "excerpt": "There is a new paper by Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, and Owen Zidar, Princeton University and NBER Eric Zwick: We study the determinants of and returns to entrepreneurship using anonymized…",
-   "date": "2026-12-18T05:33:37+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "How to Handle Errors and Retries in n8n Workflows",
