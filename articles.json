@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:41:44.451595+00:00",
+ "updated": "2026-12-20T03:19:38.182568+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -48,8 +48,8 @@
   },
   {
    "source": "Brookings",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "undefined entity: line 57, column 0"
   },
   {
    "source": "Federal Reserve",
