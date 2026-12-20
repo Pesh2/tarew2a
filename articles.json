@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:19:38.182568+00:00",
+ "updated": "2026-12-20T11:30:16.808223+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,6 +64,54 @@
  ],
  "articles": [
   {
+   "title": "Iran bans sale of GTA 6 over violence and nudity",
+   "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+   "date": "2026-12-20T09:37:08+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "The economics of restaurant evaluation",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-restaurant-evaluation",
+   "excerpt": "Michelin recommends more than 2,400 restaurants across North America — but employs only seven inspectors in that region, according to three former Michelin employees who declined to be identified while discussing…",
+   "date": "2026-12-20T08:41:46+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "BBQ was used to heat home, fire service says",
+   "link": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
+   "date": "2026-12-20T07:40:58+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "The food banks relieving Christmas anxiety",
+   "link": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+   "date": "2026-12-20T06:47:12+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "The Effects of Teacher-Facing Generative AI",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-effects-of-teacher-facing-generative-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=the-effects-of-teacher-facing-generative-ai",
+   "excerpt": "This is for K-12, and AI comes through this looking fine, more of a positive than phones often are a negative: Generative artificial intelligence (AI) is rapidly reshaping schools and education markets, but its effects…",
+   "date": "2026-12-20T05:49:53+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "I asked an AI bot to make my phone calls. Here's what happened",
+   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+   "excerpt": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+   "date": "2026-12-20T00:40:33+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
    "title": "Debt information and legal institutions in ancient Greece",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html?utm_source=rss&utm_medium=rss&utm_campaign=debt-information-and-legal-institutions-in-ancient-greece",
    "excerpt": "We examine ancient Greek debt records from the standpoint of information economics. Using a new corpus of debt attestations from literary texts, inscriptions, and papyri, we track which elements of debt relations were…",
@@ -120,14 +168,6 @@
    "topic": "Business"
   },
   {
-   "title": "What's your total Christmas present spend?",
-   "link": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
-   "date": "2026-12-19T06:39:30+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "One big reason why crime rates are falling",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/one-big-reason-why-crime-rates-are-falling.html?utm_source=rss&utm_medium=rss&utm_campaign=one-big-reason-why-crime-rates-are-falling",
    "excerpt": "I asked one of the authors of that criminological review, the Stanford psychologist Keith Humphreys, why this is happening. For him, the story is not mostly about policing practices, bail reform, new crime-fighting…",
@@ -158,14 +198,6 @@
    "date": "2026-12-18T21:52:14+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
-  },
-  {
-   "title": "Gas bills to rise by £237 a year from January",
-   "link": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
-   "date": "2026-12-18T21:26:25+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity",
@@ -280,28 +312,12 @@
    "topic": "Economy"
   },
   {
-   "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-   "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-   "date": "2026-12-18T07:48:21+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Who becomes a founder?",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/who-becomes-a-founder.html?utm_source=rss&utm_medium=rss&utm_campaign=who-becomes-a-founder",
    "excerpt": "There is a new paper by Raj Chetty, Gaia Dossi, Matthew Smith, John Van Reenen, and Owen Zidar, Princeton University and NBER Eric Zwick: We study the determinants of and returns to entrepreneurship using anonymized…",
    "date": "2026-12-18T05:33:37+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Crypto thefts soar past $9bn to new high, researchers say",
-   "link": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-   "date": "2026-12-18T02:13:28+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "How to Handle Errors and Retries in n8n Workflows",
@@ -325,14 +341,6 @@
    "excerpt": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
    "date": "2026-12-17T20:30:00+00:00",
    "source": "Federal Reserve",
-   "topic": "Economy"
-  },
-  {
-   "title": "Thursday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-582.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-582",
-   "excerpt": "1. Tobias Osborne ten crazy predictions for 2027. 2. Do we have enough data to get superintelligence? 3. Data on this year’s job market for PhD economists. 4. Hazn interviews Eli Goldfine. 5. Jordan Peterson update. 6.…",
-   "date": "2026-12-17T17:12:12+00:00",
-   "source": "Marginal Revolution",
    "topic": "Economy"
   },
   {
@@ -382,14 +390,6 @@
    "date": "2026-12-17T15:25:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
-  },
-  {
-   "title": "Astra on US Institutions Most In Need of Reform",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/astra-on-us-institutions-most-in-need-of-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=astra-on-us-institutions-most-in-need-of-reform",
-   "excerpt": "The excellent Randall Parker asks Astra: Which kinds of institutions or sectors of the economy in the USA do the most to waste resources, do not have mechanisms to correct deteriorations in staffing quality or have…",
-   "date": "2026-12-17T12:18:09+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "From waste to walls: Growing buildings out of seaweed",
