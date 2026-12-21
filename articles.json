@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:59:42.328415+00:00",
+ "updated": "2026-12-21T20:42:47.242461+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,6 +64,70 @@
  ],
  "articles": [
   {
+   "title": "Who Benefits from U.S. Permitting Reform?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-u-s-permitting-reform",
+   "excerpt": "The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) aims to accelerate U.S. energy infrastructure through sweeping reforms to federal permitting. The breadth and complexity of these reforms make their net…",
+   "date": "2026-12-21T19:50:48+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Monday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-591.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-591",
+   "excerpt": "1. Which states have more bowling alleys than bookstores? 2. Hit TV shows written by AI? 3. Arnold Kling on feminization. 4. David Gasca on what it means to write for the AI. 5. Gulliver in the House of Hermes. 6.…",
+   "date": "2026-12-21T17:11:59+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+   "link": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+   "excerpt": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis…",
+   "date": "2026-12-21T16:25:56+00:00",
+   "source": "Quanta Magazine",
+   "topic": "Math & Science"
+  },
+  {
+   "title": "China vows measures against US laws to restrict AI chip exports",
+   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
+   "date": "2026-12-21T15:54:41+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "MIT engineers’ new nanoparticles could be used to treat muscular dystrophy",
+   "link": "https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221",
+   "excerpt": "The particles deliver RNA that could restore the function of the mutated protein that causes Duchenne muscular dystrophy.",
+   "date": "2026-12-21T15:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "date": "2026-12-21T14:53:39+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "South East Water shareholders exploring possible sale",
+   "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
+   "date": "2026-12-21T10:50:14+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Germany fact of the day",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/germany-fact-of-the-day-15.html?utm_source=rss&utm_medium=rss&utm_campaign=germany-fact-of-the-day-15",
+   "excerpt": "On Friday, the Bundesrat — Germany’s upper chamber, which represents the country’s 16 federal states and scrutinises legislation — approved the creation of a working group tasked with examining the legal grounds for a…",
+   "date": "2026-12-21T09:57:30+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
    "title": "The Lucas Museum of Narrative Art, Los Angeles",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-lucas-museum-of-narrative-art-los-angeles.html?utm_source=rss&utm_medium=rss&utm_campaign=the-lucas-museum-of-narrative-art-los-angeles",
    "excerpt": "I was quite excited for my visit, but came away with mixed feelings. Most of all, this museum is incredibly popular, especially with young people. People look at the art and other items, mill around, take pictures, talk…",
@@ -86,6 +150,22 @@
    "date": "2026-12-21T05:49:49+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "Study opens a route toward more sustainable ammonia production",
+   "link": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
+   "excerpt": "Nitrogen-molecule-busting lithium electrolytes could help produce ammonia in electricity-driven reactors, without the extreme heat and pressure needed today.",
+   "date": "2026-12-21T05:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Study finds the brain knows when its sensory perceptions may be off",
+   "link": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+   "excerpt": "By comparing human performance to computational models of hearing, researchers showed that the brain can accurately estimate its own uncertainty in perceiving the world.",
+   "date": "2026-12-21T05:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
   },
   {
    "title": "How to Add Picture-in-Picture to a Flutter Video Call on Android and iOS",
@@ -200,14 +280,6 @@
    "topic": "Economy"
   },
   {
-   "title": "Late Christmas shopping surge 'essential' says retail association",
-   "link": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
-   "date": "2026-12-19T09:01:46+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "The Great Recession and fertility",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-recession-and-fertility",
    "excerpt": "This paper investigates how the Great Recession contributed to the decline in U.S. birth rates after 2007. Leveraging variation in the recession’s severity across commuting zones, we find that a deeper recession…",
@@ -216,34 +288,10 @@
    "topic": "Economy"
   },
   {
-   "title": "Is it still affordable to study in Bristol?",
-   "link": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Students explain how they cope with life one of the UK's least affordable places to rent.",
-   "date": "2026-12-19T07:20:07+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "What's your total Christmas present spend?",
-   "link": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
-   "date": "2026-12-19T06:39:30+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "One big reason why crime rates are falling",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/one-big-reason-why-crime-rates-are-falling.html?utm_source=rss&utm_medium=rss&utm_campaign=one-big-reason-why-crime-rates-are-falling",
    "excerpt": "I asked one of the authors of that criminological review, the Stanford psychologist Keith Humphreys, why this is happening. For him, the story is not mostly about policing practices, bail reform, new crime-fighting…",
    "date": "2026-12-19T05:41:17+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "John Burn-Murdoch on improvements in teen mental health",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/john-burn-murdoch-on-improvements-in-teen-mental-health.html?utm_source=rss&utm_medium=rss&utm_campaign=john-burn-murdoch-on-improvements-in-teen-mental-health",
-   "excerpt": "I have given much weight to the social media thesis in the past. So I reached out to its chief proponent, Jonathan Haidt, author of The Anxious Generation, for his thoughts on the data I have collated. “This is exactly…",
-   "date": "2026-12-18T22:55:24+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
   },
@@ -262,22 +310,6 @@
    "date": "2026-12-18T21:52:14+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
-  },
-  {
-   "title": "The Limits of Regulating AI Safety Through Liability and Insurance: Lessons From Cybersecurity",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity.html?utm_source=rss&utm_medium=rss&utm_campaign=the-limits-of-regulating-ai-safety-through-liability-and-insurance-lessons-from-cybersecurity",
-   "excerpt": "From Daniel Schwarcz and Josephine Wolff: As Artificial Intelligence (AI) systems become increasingly embedded in decision-making, design, and development across public and private sectors, proposals to manage their…",
-   "date": "2026-12-18T19:29:59+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Friday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/friday-assorted-links-604.html?utm_source=rss&utm_medium=rss&utm_campaign=friday-assorted-links-604",
-   "excerpt": "1. The great Doug Irwin joins Hoover. 2. How chess captured the NHL? (NYT) 3. More on why a declining labor share of income is not a problem and is often a blessing. 4. APIs for intelligence. 5. Why 211 professors (and…",
-   "date": "2026-12-18T16:48:02+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "Why Does Nature Rhyme?",
@@ -400,14 +432,6 @@
    "topic": "Tech"
   },
   {
-   "title": "From waste to walls: Growing buildings out of seaweed",
-   "link": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217",
-   "excerpt": "MIT Media Lab researchers use robotic electrospinning to turn algae-derived nanofibers into ultralight building membranes.",
-   "date": "2026-12-17T00:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "Introducing Contributor Cohorts",
    "link": "https://www.freecodecamp.org/news/introducing-contributor-cohorts/",
    "excerpt": "Contributor Cohorts are freeCodeCamp's new program for people who want to start contributing to our codebase, and eventually grow into long-term collaborators. Over 12 weeks, you'll get comfortable wi",
@@ -432,27 +456,11 @@
    "topic": "Math & Science"
   },
   {
-   "title": "From coding to choreography, Chase Vanias turns imagination into purpose",
-   "link": "https://news.mit.edu/2026/chase-vanias-turns-imagination-into-purpose-1216",
-   "excerpt": "“It’s the creative aspect of solving a problem that guides me,” says the senior, who has packed his time at MIT with research, fashion, dance, and developing tech for social impact.",
-   "date": "2026-12-16T00:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained",
    "link": "https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/",
    "excerpt": "Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending",
    "date": "2026-12-15T19:16:43+00:00",
    "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
-   "title": "Using computational materials science to engineer higher-burnup fuels",
-   "link": "https://news.mit.edu/2026/mack-cleveland-using-computational-materials-science-engineer-higher-burnup-fuels-1215",
-   "excerpt": "Propelled by a love of math and materials science, PhD student Mack Cleveland models granular chemical reactions in uranium dioxide, work that might lead to less fissile nuclear waste and improved plant performance.",
-   "date": "2026-12-15T11:00:00-05:00",
-   "source": "MIT News",
    "topic": "Tech"
   },
   {
@@ -534,14 +542,6 @@
    "date": "2026-12-09T19:00:00+00:00",
    "source": "Federal Reserve",
    "topic": "Economy"
-  },
-  {
-   "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
-   "link": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
-   "excerpt": "A pair of dramatic breakthroughs have revived a dormant area of mathematical physics. Now the researchers scrambling to keep up are reinventing the way they work as they go. The post AI Comes for Quantum Field Theory,…",
-   "date": "2026-12-09T17:05:25+00:00",
-   "source": "Quanta Magazine",
-   "topic": "Math & Science"
   },
   {
    "title": "AI leaders say they want transparency — here’s one metric they could start with",
