@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:19:31.936554+00:00",
+ "updated": "2026-12-21T09:59:42.328415+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -63,6 +63,62 @@
   }
  ],
  "articles": [
+  {
+   "title": "The Lucas Museum of Narrative Art, Los Angeles",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-lucas-museum-of-narrative-art-los-angeles.html?utm_source=rss&utm_medium=rss&utm_campaign=the-lucas-museum-of-narrative-art-los-angeles",
+   "excerpt": "I was quite excited for my visit, but came away with mixed feelings. Most of all, this museum is incredibly popular, especially with young people. People look at the art and other items, mill around, take pictures, talk…",
+   "date": "2026-12-21T06:00:30+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Controversial park homes fee could be scrapped",
+   "link": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
+   "date": "2026-12-21T05:59:06+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Hundreds given free meals at Christmas event",
+   "link": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "A successful festive appeal has ensured 300 people receive Christmas dinner and donated essentials.",
+   "date": "2026-12-21T05:49:49+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "How to Add Picture-in-Picture to a Flutter Video Call on Android and iOS",
+   "link": "https://www.freecodecamp.org/news/how-to-add-picture-in-picture-to-a-flutter-video-call-on-android-and-ios/",
+   "excerpt": "Picture-in-picture (PiP) lets users keep watching a video call in a small floating window when they switch to another app. It's a modern feature that people have come to expect in any Android or iOS a",
+   "date": "2026-12-21T02:41:09+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+   "date": "2026-12-21T00:43:14+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "We're optimistic about the new Spanish government",
+   "link": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Some think the new administration will be good for the economy, but others say it is too right wing.",
+   "date": "2026-12-21T00:27:51+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "'Dunesday' helps smash US box office record with $465m weekend",
+   "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
+   "date": "2026-12-20T20:05:13+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
   {
    "title": "Toward a theory of which countries have good food",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html?utm_source=rss&utm_medium=rss&utm_campaign=toward-a-theory-of-which-countries-have-good-food",
@@ -168,14 +224,6 @@
    "topic": "Business"
   },
   {
-   "title": "Flat owners complain about 'unfair' service charges",
-   "link": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
-   "date": "2026-12-19T07:12:39+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "What's your total Christmas present spend?",
    "link": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
    "excerpt": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
@@ -232,14 +280,6 @@
    "topic": "Economy"
   },
   {
-   "title": "We have never seen this many cyber-attacks. This is why they're happening",
-   "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
-   "date": "2026-12-18T16:25:48+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Why Does Nature Rhyme?",
    "link": "https://www.quantamagazine.org/why-does-nature-rhyme-20261218/",
    "excerpt": "Equations from disparate parts of physics can closely resemble one another. The reason for this spans coincidence, universal truth, and human nature. The post Why Does Nature Rhyme? first appeared on Quanta Magazine",
@@ -264,22 +304,6 @@
    "topic": "Tech"
   },
   {
-   "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-   "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-   "excerpt": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-   "date": "2026-12-18T12:20:42+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "The Prediction Market Paradox",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-prediction-market-paradox.html?utm_source=rss&utm_medium=rss&utm_campaign=the-prediction-market-paradox",
-   "excerpt": "The prediction market paradox is that Americans accept prediction markets for sports, where they add the least social value, yet want to ban them for medicine and public policy, where they add the most. The latest…",
-   "date": "2026-12-18T12:16:50+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "The upside of defects — and lessons from 50 years at MIT",
    "link": "https://news.mit.edu/2026/harry-tuller-upside-of-defects-lessons-from-50-years-at-mit-1218",
    "excerpt": "Professor Harry Tuller reflects on a career exploring how tiny imperfections shape materials, and how curiosity and experimentation lead to discovery.",
@@ -302,22 +326,6 @@
    "date": "2026-12-18T11:00:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
-  },
-  {
-   "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-   "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
-   "date": "2026-12-18T10:28:56+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-   "link": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
-   "date": "2026-12-18T08:12:12+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "How to Handle Errors and Retries in n8n Workflows",
@@ -526,14 +534,6 @@
    "date": "2026-12-09T19:00:00+00:00",
    "source": "Federal Reserve",
    "topic": "Economy"
-  },
-  {
-   "title": "Build AI Agents from Scratch with JavaScript",
-   "link": "https://www.freecodecamp.org/news/build-ai-agents-from-scratch-with-javascript/",
-   "excerpt": "An AI agent is a model that can request actions, plus your code, which runs those actions in a loop until the task is done. In this course, that loop is written by hand with the OpenAI API and no fram",
-   "date": "2026-12-09T17:42:07+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
   },
   {
    "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
