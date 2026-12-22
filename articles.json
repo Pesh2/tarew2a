@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:46:39.437673+00:00",
+ "updated": "2026-12-22T18:39:29.507642+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,18 +64,58 @@
  ],
  "articles": [
   {
-   "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-   "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
-   "date": "2026-12-22T09:12:49+00:00",
+   "title": "Tuesday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-600.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-600",
+   "excerpt": "1. AI-driven cost-benefit study of sports gambling. Note it does not consider the enjoyment of gambling. 2. The Zvi, trying to save the argument. 3. Are buttons allowing dogs to talk with their humans? (Does Spinoza…",
+   "date": "2026-12-22T16:58:35+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Festive 1p supermarket veg sale causes farmer fury",
+   "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+   "date": "2026-12-22T15:02:11+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "China and EU criticise US move to restrict AI chip exports",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+   "date": "2026-12-22T14:38:28+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Roblox sued for 'empty promises' over child safety",
+   "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+   "date": "2026-12-22T11:56:42+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "The Rise of Non-Employment Among Prime-Aged Men",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-rise-of-non-employment-among-prime-aged-men.html?utm_source=rss&utm_medium=rss&utm_campaign=the-rise-of-non-employment-among-prime-aged-men",
+   "excerpt": "From a recent paper by Brian Curran, Bruce D. Meyer, Derek Wu: The non-employment rate of prime-aged men (ages 25-54) nearly quadrupled from 2.9% in 1965 to 11.1% in 2023. Using more than five decades of survey and…",
+   "date": "2026-12-22T10:52:02+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
   },
   {
    "title": "UK government borrows less than expected in November",
    "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
    "excerpt": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
-   "date": "2026-12-22T08:59:14+00:00",
+   "date": "2026-12-22T10:32:49+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+   "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+   "date": "2026-12-22T10:12:07+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -84,14 +124,6 @@
    "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
    "excerpt": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
    "date": "2026-12-22T07:28:17+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-   "date": "2026-12-22T06:54:51+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -110,6 +142,22 @@
    "date": "2026-12-22T06:11:18+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
+  },
+  {
+   "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
+   "link": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
+   "excerpt": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
+   "date": "2026-12-22T05:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+   "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+   "date": "2026-12-22T03:30:59+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
   },
   {
    "title": "US passes bill to ban prediction market bets on death and war",
@@ -208,14 +256,6 @@
    "topic": "Tech"
   },
   {
-   "title": "South East Water shareholders exploring possible sale",
-   "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
-   "date": "2026-12-21T10:50:14+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Germany fact of the day",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/germany-fact-of-the-day-15.html?utm_source=rss&utm_medium=rss&utm_campaign=germany-fact-of-the-day-15",
    "excerpt": "On Friday, the Bundesrat — Germany’s upper chamber, which represents the country’s 16 federal states and scrutinises legislation — approved the creation of a working group tasked with examining the legal grounds for a…",
@@ -230,22 +270,6 @@
    "date": "2026-12-21T06:00:30+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Controversial park homes fee could be scrapped",
-   "link": "https://www.bbc.co.uk/news/articles/c6lymmylrm8mo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "It follows the government's review of the 10% sales fee arrangement in the park homes sector.",
-   "date": "2026-12-21T05:59:06+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Hundreds given free meals at Christmas event",
-   "link": "https://www.bbc.co.uk/news/articles/cm1dvdpdwxw9o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "A successful festive appeal has ensured 300 people receive Christmas dinner and donated essentials.",
-   "date": "2026-12-21T05:49:49+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Study opens a route toward more sustainable ammonia production",
@@ -308,22 +332,6 @@
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html?utm_source=rss&utm_medium=rss&utm_campaign=debt-information-and-legal-institutions-in-ancient-greece",
    "excerpt": "We examine ancient Greek debt records from the standpoint of information economics. Using a new corpus of debt attestations from literary texts, inscriptions, and papyri, we track which elements of debt relations were…",
    "date": "2026-12-19T19:42:27+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Saturday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-591.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-591",
-   "excerpt": "1. How to AI-proof the tax system. 2. How to take care of rabbits. 3. How to use AI for doing academic economics. 4. “In 2018, party pressure accounts for over two-thirds of the polarization in roll calls.” 5. Review of…",
-   "date": "2026-12-19T16:51:01+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "The Great Recession and fertility",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-great-recession-and-fertility.html?utm_source=rss&utm_medium=rss&utm_campaign=the-great-recession-and-fertility",
-   "excerpt": "This paper investigates how the Great Recession contributed to the decline in U.S. birth rates after 2007. Leveraging variation in the recession’s severity across commuting zones, we find that a deeper recession…",
-   "date": "2026-12-19T07:40:01+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
   },
@@ -420,14 +428,6 @@
    "link": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217",
    "excerpt": "Findings pave way to clinical testing of a potential treatment for Phelan-McDermid syndrome, a rare condition that can cause intellectual disability and significant behavioral challenges.",
    "date": "2026-12-17T16:55:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "Gang Chen delivers 2026 Dresselhaus Lecture on thermal materials research",
-   "link": "https://news.mit.edu/2026/gang-chen-delivers-dresselhaus-lecture-thermal-materials-1217",
-   "excerpt": "The MIT professor of mechanical engineering credited many of his successes to collaborating with Institute Professor Mildred Dresselhaus, saying, “She was a giant.”",
-   "date": "2026-12-17T16:40:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
   },
