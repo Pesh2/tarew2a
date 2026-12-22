@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:42:47.242461+00:00",
+ "updated": "2026-12-22T02:31:30.493754+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,6 +64,54 @@
  ],
  "articles": [
   {
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+   "date": "2026-12-22T01:59:48+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+   "date": "2026-12-22T01:35:15+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+   "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+   "date": "2026-12-22T00:01:13+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "date": "2026-12-21T22:46:57+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+   "excerpt": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement…",
+   "date": "2026-12-21T21:00:00+00:00",
+   "source": "Federal Reserve",
+   "topic": "Economy"
+  },
+  {
+   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+   "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+   "date": "2026-12-21T20:46:23+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
    "title": "Who Benefits from U.S. Permitting Reform?",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-u-s-permitting-reform",
    "excerpt": "The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) aims to accelerate U.S. energy infrastructure through sweeping reforms to federal permitting. The breadth and complexity of these reforms make their net…",
@@ -88,28 +136,12 @@
    "topic": "Math & Science"
   },
   {
-   "title": "China vows measures against US laws to restrict AI chip exports",
-   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-   "date": "2026-12-21T15:54:41+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "MIT engineers’ new nanoparticles could be used to treat muscular dystrophy",
    "link": "https://news.mit.edu/2026/new-nanoparticles-could-be-used-to-treat-muscular-dystrophy-1221",
    "excerpt": "The particles deliver RNA that could restore the function of the mutated protein that causes Duchenne muscular dystrophy.",
    "date": "2026-12-21T15:00:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
-  },
-  {
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-   "date": "2026-12-21T14:53:39+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "South East Water shareholders exploring possible sale",
@@ -232,36 +264,12 @@
    "topic": "Economy"
   },
   {
-   "title": "BBQ was used to heat home, fire service says",
-   "link": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
-   "date": "2026-12-20T07:40:58+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "The food banks relieving Christmas anxiety",
-   "link": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
-   "date": "2026-12-20T06:47:12+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "The Effects of Teacher-Facing Generative AI",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-effects-of-teacher-facing-generative-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=the-effects-of-teacher-facing-generative-ai",
    "excerpt": "This is for K-12, and AI comes through this looking fine, more of a positive than phones often are a negative: Generative artificial intelligence (AI) is rapidly reshaping schools and education markets, but its effects…",
    "date": "2026-12-20T05:49:53+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "I asked an AI bot to make my phone calls. Here's what happened",
-   "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
-   "excerpt": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
-   "date": "2026-12-20T00:40:33+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Debt information and legal institutions in ancient Greece",
@@ -592,14 +600,6 @@
    "topic": "Data"
   },
   {
-   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "excerpt": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "date": "2026-11-25T20:00:00+00:00",
-   "source": "Federal Reserve",
-   "topic": "Economy"
-  },
-  {
    "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
    "excerpt": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
@@ -608,10 +608,10 @@
    "topic": "Economy"
   },
   {
-   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-   "excerpt": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-   "date": "2026-11-24T19:00:00+00:00",
+   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+   "excerpt": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+   "date": "2026-11-25T20:00:00+00:00",
    "source": "Federal Reserve",
    "topic": "Economy"
   },
