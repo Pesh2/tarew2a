@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:29:14.115719+00:00",
+ "updated": "2026-12-23T18:34:34.384815+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,6 +64,78 @@
  ],
  "articles": [
   {
+   "title": "Christmas hamper scheme marks 15th anniversary",
+   "link": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Muslim and Christian women come together to pack and deliver Christmas hampers.",
+   "date": "2026-12-23T17:15:48+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Wednesday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-585.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-585",
+   "excerpt": "1. Does using AI in recruitment favor women? 2. Progress with respect to U.S. clinical trials. 3. Tariffs and the missing trade collapse? 4. From Engelsberg Ideas, a very good books of the year set of lists. Truly…",
+   "date": "2026-12-23T16:48:47+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "The Year Mathematics Changed Forever",
+   "link": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/",
+   "excerpt": "This year’s video recapping the biggest breakthroughs in mathematics had to race to keep up with a torrent of groundbreaking AI-powered proofs. The post The Year Mathematics Changed Forever first appeared on Quanta…",
+   "date": "2026-12-23T15:18:59+00:00",
+   "source": "Quanta Magazine",
+   "topic": "Math & Science"
+  },
+  {
+   "title": "Pet owners given more information on vet costs as reforms kick in",
+   "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
+   "date": "2026-12-23T15:14:00+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
+   "date": "2026-12-23T12:36:17+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Physicists use light to “see” an atom, without actually illuminating it",
+   "link": "https://news.mit.edu/2026/physicists-use-light-to-see-atom-without-illuminating-it-1223",
+   "excerpt": "Offering a nondestructive way to measure an atom’s quantum state, the technique could speed up the read-out step in future quantum computers.",
+   "date": "2026-12-23T12:30:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Study may explain how the adult brain can learn new information quickly",
+   "link": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
+   "excerpt": "MIT scientists found a rapid form of synaptic plasticity in the adult brain’s neocortex.",
+   "date": "2026-12-23T11:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Why new US chip controls will be all but impossible to enforce",
+   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+   "date": "2026-12-23T09:57:01+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
+   "link": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
+   "excerpt": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
+   "date": "2026-12-23T09:40:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
    "title": "Australia fact of the day",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html?utm_source=rss&utm_medium=rss&utm_campaign=australia-fact-of-the-day-4",
    "excerpt": "Paul Bloxham, chief economist at HSBC in Australia, said successive governments had failed to face up to that challenge. He said Australia’s productivity growth had averaged just 0.3 per cent a year over the past…",
@@ -118,6 +190,14 @@
    "date": "2026-12-22T21:37:36+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "How TypeScript 7.1 Makes Coding Agents Smarter",
+   "link": "https://www.freecodecamp.org/news/how-typescript-7-1-makes-coding-agents-smarter/",
+   "excerpt": "AI coding agents are changing how developers build software. We can ask an agent to build a feature, refactor a component, fix a bug, or even build an entire application. The agent reads the codebase,",
+   "date": "2026-12-22T20:40:57+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
   },
   {
    "title": "A Theory of Complexity Aversion",
@@ -192,14 +272,6 @@
    "topic": "Business"
   },
   {
-   "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
-   "link": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
-   "date": "2026-12-22T10:12:07+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "The top 10 MIT discoveries of 2026",
    "link": "https://news.mit.edu/2026/mit-top-research-stories-1222",
    "excerpt": "A black hole star, a robot that swims and flies, and a strategy for healthier sleep were some of most popular stories of the year on MIT News.",
@@ -216,22 +288,6 @@
    "topic": "Tech"
   },
   {
-   "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
-   "link": "https://www.bbc.co.uk/news/articles/c8n500k4694wo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "BBC Radio 4's Scam Secrets listener Em Chikan tells how she put advice she heard on the podcast into action.",
-   "date": "2026-12-22T07:28:17+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Families to miss out on free Christmas holiday clubs",
-   "link": "https://www.bbc.co.uk/news/articles/cr3wg95qg53eo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Children will also have their first Christmas since the Covid-19 pandemic without holiday free school meal vouchers.",
-   "date": "2026-12-22T06:16:27+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "*The Race for Rare Earths*",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html?utm_source=rss&utm_medium=rss&utm_campaign=the-race-for-rare-earths",
    "excerpt": "The author is Keith Bradsher (of the NYT) and the subtitle is Why China is Winning the Contest for the World’s Most Critical Resources. This forthcoming book is clearly the best I have seen on its topic, and it also has…",
@@ -246,14 +302,6 @@
    "date": "2026-12-22T05:00:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
-  },
-  {
-   "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
-   "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
-   "date": "2026-12-22T03:30:59+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "How to Build a Typosquatting Checker for Your Domain in Python",
@@ -344,28 +392,12 @@
    "topic": "Tech"
   },
   {
-   "title": "Study finds the brain knows when its sensory perceptions may be off",
-   "link": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
-   "excerpt": "By comparing human performance to computational models of hearing, researchers showed that the brain can accurately estimate its own uncertainty in perceiving the world.",
-   "date": "2026-12-21T05:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "How to Add Picture-in-Picture to a Flutter Video Call on Android and iOS",
    "link": "https://www.freecodecamp.org/news/how-to-add-picture-in-picture-to-a-flutter-video-call-on-android-and-ios/",
    "excerpt": "Picture-in-picture (PiP) lets users keep watching a video call in a small floating window when they switch to another app. It's a modern feature that people have come to expect in any Android or iOS a",
    "date": "2026-12-21T02:41:09+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
-  },
-  {
-   "title": "Toward a theory of which countries have good food",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html?utm_source=rss&utm_medium=rss&utm_campaign=toward-a-theory-of-which-countries-have-good-food",
-   "excerpt": "In my view, the most important factors for predicting how great a country’s food is, in rough order: How much the culture views food as an indulgence, and not just a utility The level of optimization, meticulousness and…",
-   "date": "2026-12-20T19:09:13+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js",
@@ -390,22 +422,6 @@
    "date": "2026-12-18T14:37:27+00:00",
    "source": "Quanta Magazine",
    "topic": "Math & Science"
-  },
-  {
-   "title": "Quantum magnetic sensor enables navigation in GPS-denied environments",
-   "link": "https://news.mit.edu/2026/quantum-magnetic-sensor-enables-navigation-in-gps-denied-environments-1218",
-   "excerpt": "Technology developed at Lincoln Laboratory, which relies on Earth’s magnetic fields and recently transferred to industry, could provide accurate navigation in GPS-denied conditions.",
-   "date": "2026-12-18T13:55:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "MIT AeroAstro alumni propel engineering leadership students into project management",
-   "link": "https://news.mit.edu/2026/aeroastro-alumni-propel-gels-engineering-project-management-1208",
-   "excerpt": "Each January during Independent Activities Period, Course 16 alumni return to a remote New Hampshire retreat to support a course that shaped their careers.",
-   "date": "2026-12-18T13:15:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
   },
   {
    "title": "How to Handle Errors and Retries in n8n Workflows",
@@ -488,14 +504,6 @@
    "topic": "Tech"
   },
   {
-   "title": "How to Build an AI Agent with Encryption and Cryptographic Authorization",
-   "link": "https://www.freecodecamp.org/news/how-to-build-an-ai-agent-with-encryption-and-cryptographic-authorization/",
-   "excerpt": "AI agents can perform many different tasks. They can read documents, call APIs, query databases, invoke tools, and perform actions for users. But giving an AI agent access to sensitive data introduces",
-   "date": "2026-12-14T18:33:02+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
    "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
    "link": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
    "excerpt": "Mohammed AlQuraishi lived through the AI apocalypse in structural biology. He shares his thoughts on interpretability, the frontier, and what it means to do science in this new world. The post A Protein-Folding Expert…",
@@ -510,14 +518,6 @@
    "date": "2026-12-14T00:00:00+00:00",
    "source": "Our World in Data",
    "topic": "Data"
-  },
-  {
-   "title": "The AI Avalanche Continues to Sweep Over Math",
-   "link": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
-   "excerpt": "Since the start of December, AI models have resolved major open questions in analysis, topology, algebraic geometry, and number theory. The post The AI Avalanche Continues to Sweep Over Math first appeared on Quanta…",
-   "date": "2026-12-11T16:15:03+00:00",
-   "source": "Quanta Magazine",
-   "topic": "Math & Science"
   },
   {
    "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
