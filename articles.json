@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:39:29.507642+00:00",
+ "updated": "2026-12-23T00:57:56.614040+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,12 +64,52 @@
  ],
  "articles": [
   {
+   "title": "Why TV prices are beating inflation",
+   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "When most things are getting more expensive, televisions have become better value. Why is that?",
+   "date": "2026-12-23T00:01:37+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Share Energy set to increase electricity prices by 21%",
+   "link": "https://www.bbc.co.uk/news/articles/cxm224ey379lo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The supplier says it can no longer \"absorb\" an increase to the wholesale cost of electricity.",
+   "date": "2026-12-22T21:37:36+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "A Theory of Complexity Aversion",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html?utm_source=rss&utm_medium=rss&utm_campaign=a-theory-of-complexity-aversion",
+   "excerpt": "New work from Xavier Gabaix, one of my favorite economists: This paper proposes a tractable model of “complexity aversion.” The key ingredient is first-order complexity aversion: when people know they are making a…",
+   "date": "2026-12-22T19:07:54+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
    "title": "Tuesday assorted links",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-600.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-600",
    "excerpt": "1. AI-driven cost-benefit study of sports gambling. Note it does not consider the enjoyment of gambling. 2. The Zvi, trying to save the argument. 3. Are buttons allowing dogs to talk with their humans? (Does Spinoza…",
    "date": "2026-12-22T16:58:35+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
+  },
+  {
+   "title": "MIT community in 2026: A year in review",
+   "link": "https://news.mit.edu/2026/mit-community-year-review-1222",
+   "excerpt": "Top stories highlighted the planned Quantum Systems Laboratory, the grand opening of the Met Warehouse, conversations about the growth and influence of AI, and more.",
+   "date": "2026-12-22T15:30:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "MIT community members elected to the National Academy of Inventors for 2026",
+   "link": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+   "excerpt": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
+   "date": "2026-12-22T15:15:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
   },
   {
    "title": "Festive 1p supermarket veg sale causes farmer fury",
@@ -118,6 +158,22 @@
    "date": "2026-12-22T10:12:07+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "The top 10 MIT discoveries of 2026",
+   "link": "https://news.mit.edu/2026/mit-top-research-stories-1222",
+   "excerpt": "A black hole star, a robot that swims and flies, and a strategy for healthier sleep were some of most popular stories of the year on MIT News.",
+   "date": "2026-12-22T10:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "MIT in the media: 2026 in review",
+   "link": "https://news.mit.edu/2026/mit-media-review-1222",
+   "excerpt": "Faculty, researchers, students, alumni, and staff highlighted the importance of curiosity-driven science in media appearances throughout the year.",
+   "date": "2026-12-22T09:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
   },
   {
    "title": "'I even got into his van': How I spotted the signs of a scam before handing over any cash",
@@ -200,28 +256,12 @@
    "topic": "Tech"
   },
   {
-   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-   "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-   "date": "2026-12-21T22:46:57+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
    "excerpt": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement…",
    "date": "2026-12-21T21:00:00+00:00",
    "source": "Federal Reserve",
    "topic": "Economy"
-  },
-  {
-   "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-   "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-   "date": "2026-12-21T20:46:23+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Who Benefits from U.S. Permitting Reform?",
@@ -328,14 +368,6 @@
    "topic": "Economy"
   },
   {
-   "title": "Debt information and legal institutions in ancient Greece",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/debt-information-and-legal-institutions-in-ancient-greece.html?utm_source=rss&utm_medium=rss&utm_campaign=debt-information-and-legal-institutions-in-ancient-greece",
-   "excerpt": "We examine ancient Greek debt records from the standpoint of information economics. Using a new corpus of debt attestations from literary texts, inscriptions, and papyri, we track which elements of debt relations were…",
-   "date": "2026-12-19T19:42:27+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js",
    "link": "https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/",
    "excerpt": "Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again for new da",
@@ -376,30 +408,6 @@
    "topic": "Tech"
   },
   {
-   "title": "The upside of defects — and lessons from 50 years at MIT",
-   "link": "https://news.mit.edu/2026/harry-tuller-upside-of-defects-lessons-from-50-years-at-mit-1218",
-   "excerpt": "Professor Harry Tuller reflects on a career exploring how tiny imperfections shape materials, and how curiosity and experimentation lead to discovery.",
-   "date": "2026-12-18T12:10:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "Four MIT students named 2027 Marshall Scholars",
-   "link": "https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218",
-   "excerpt": "Michael Ewing, Deeksha Kumaresh, Annabel Tiong, and Manuel Tsoukatos will begin two years of graduate study in the UK next fall.",
-   "date": "2026-12-18T12:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "Concerto Biosciences is tapping into the power of microbial communities",
-   "link": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
-   "excerpt": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
-   "date": "2026-12-18T11:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "How to Handle Errors and Retries in n8n Workflows",
    "link": "https://www.freecodecamp.org/news/n8n-error-handling-and-retries/",
    "excerpt": "A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might expire, or a s",
@@ -422,14 +430,6 @@
    "date": "2026-12-17T20:30:00+00:00",
    "source": "Federal Reserve",
    "topic": "Economy"
-  },
-  {
-   "title": "Gene therapy developed by MIT neuroscientists shows promise for rare neurodevelopment disorder",
-   "link": "https://news.mit.edu/2026/gene-therapy-shows-promise-rare-neurodevelopment-disorder-1217",
-   "excerpt": "Findings pave way to clinical testing of a potential treatment for Phelan-McDermid syndrome, a rare condition that can cause intellectual disability and significant behavioral challenges.",
-   "date": "2026-12-17T16:55:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
   },
   {
    "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
