@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:57:56.614040+00:00",
+ "updated": "2026-12-23T09:29:14.115719+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -63,6 +63,46 @@
   }
  ],
  "articles": [
+  {
+   "title": "Australia fact of the day",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/australia-fact-of-the-day-4.html?utm_source=rss&utm_medium=rss&utm_campaign=australia-fact-of-the-day-4",
+   "excerpt": "Paul Bloxham, chief economist at HSBC in Australia, said successive governments had failed to face up to that challenge. He said Australia’s productivity growth had averaged just 0.3 per cent a year over the past…",
+   "date": "2026-12-23T08:02:58+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Cost of living squeeze hitting foodbank donations",
+   "link": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
+   "date": "2026-12-23T06:09:08+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Matt Clifford on where the food is good and why",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/matt-clifford-on-where-the-food-is-good-and-why.html?utm_source=rss&utm_medium=rss&utm_campaign=matt-clifford-on-where-the-food-is-good-and-why",
+   "excerpt": "Borrowing an approach from the economist Joel Waldfogel, I ran this for 87 cuisines, using ~280,000 restaurant listings in 25 countries and adjusting for migration and distance. Then I added three opinion-based…",
+   "date": "2026-12-23T05:43:19+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+   "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+   "date": "2026-12-23T03:03:02+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Clint Eastwood, RIP",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/clint-eastwood-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=clint-eastwood-rip",
+   "excerpt": "The post Clint Eastwood, RIP appeared first on Marginal REVOLUTION .",
+   "date": "2026-12-23T02:28:59+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
   {
    "title": "Why TV prices are beating inflation",
    "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
@@ -216,28 +256,12 @@
    "topic": "Business"
   },
   {
-   "title": "US passes bill to ban prediction market bets on death and war",
-   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
-   "date": "2026-12-22T02:55:57+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "How to Build a Typosquatting Checker for Your Domain in Python",
    "link": "https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/",
    "excerpt": "In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like jobs-fifa.com. If",
    "date": "2026-12-22T02:19:35+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
-  },
-  {
-   "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-   "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Many relationships start at work, despite there being a host of emotional and professional risks.",
-   "date": "2026-12-22T00:01:13+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Study: Raising flood insurance subsidies for homeowners would save the government money",
@@ -340,30 +364,6 @@
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/toward-a-theory-of-which-countries-have-good-food.html?utm_source=rss&utm_medium=rss&utm_campaign=toward-a-theory-of-which-countries-have-good-food",
    "excerpt": "In my view, the most important factors for predicting how great a country’s food is, in rough order: How much the culture views food as an indulgence, and not just a utility The level of optimization, meticulousness and…",
    "date": "2026-12-20T19:09:13+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Sunday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-595.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-595",
-   "excerpt": "1. Coby Lefkowitz favorite recent buildings (my picks would differ). 2. What does literature add to social science? 3. Amazon drone delivery in the Cleveland area. 4. Improving robot security. 5. Major grants to Chinese…",
-   "date": "2026-12-20T17:21:40+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "The economics of restaurant evaluation",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-economics-of-restaurant-evaluation.html?utm_source=rss&utm_medium=rss&utm_campaign=the-economics-of-restaurant-evaluation",
-   "excerpt": "Michelin recommends more than 2,400 restaurants across North America — but employs only seven inspectors in that region, according to three former Michelin employees who declined to be identified while discussing…",
-   "date": "2026-12-20T08:41:46+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "The Effects of Teacher-Facing Generative AI",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-effects-of-teacher-facing-generative-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=the-effects-of-teacher-facing-generative-ai",
-   "excerpt": "This is for K-12, and AI comes through this looking fine, more of a positive than phones often are a negative: Generative artificial intelligence (AI) is rapidly reshaping schools and education markets, but its effects…",
-   "date": "2026-12-20T05:49:53+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
   },
