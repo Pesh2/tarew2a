@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:34:34.384815+00:00",
+ "updated": "2026-12-24T01:05:04.755854+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,6 +64,22 @@
  ],
  "articles": [
   {
+   "title": "US-China trade truce extended by six months",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "date": "2026-12-24T00:39:29+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "The market is pricing AI for drug discovery",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-market-is-pricing-ai-for-drug-discovery.html?utm_source=rss&utm_medium=rss&utm_campaign=the-market-is-pricing-ai-for-drug-discovery",
+   "excerpt": "Life sciences equipment companies added almost $270bn to their valuations in 2026, as investors bet on the makers of genetic sequencers and lab supplies becoming the picks and shovels of an AI drug discovery boom. A…",
+   "date": "2026-12-23T19:54:09+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
    "title": "Christmas hamper scheme marks 15th anniversary",
    "link": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss",
    "excerpt": "Muslim and Christian women come together to pack and deliver Christmas hampers.",
@@ -94,6 +110,14 @@
    "date": "2026-12-23T15:14:00+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "A magical night: MIT music ensembles perform for the New England Patriots and their fans",
+   "link": "https://news.mit.edu/2026/mit-music-ensembles-perform-for-new-england-patriots-and-fans-1223",
+   "excerpt": "MIT musicians entertain over 60,000 at Gillette Stadium, with one participant stating: “It was a truly magical, unforgettable life experience. My heart is so full of love for Music at MIT!”",
+   "date": "2026-12-23T15:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
   },
   {
    "title": "Anthropic's internal AI agents could cheat safety controls, report says",
@@ -264,14 +288,6 @@
    "topic": "Economy"
   },
   {
-   "title": "UK government borrows less than expected in November",
-   "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
-   "date": "2026-12-22T10:32:49+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "The top 10 MIT discoveries of 2026",
    "link": "https://news.mit.edu/2026/mit-top-research-stories-1222",
    "excerpt": "A black hole star, a robot that swims and flies, and a strategy for healthier sleep were some of most popular stories of the year on MIT News.",
@@ -374,22 +390,6 @@
    "date": "2026-12-21T09:57:30+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "The Lucas Museum of Narrative Art, Los Angeles",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-lucas-museum-of-narrative-art-los-angeles.html?utm_source=rss&utm_medium=rss&utm_campaign=the-lucas-museum-of-narrative-art-los-angeles",
-   "excerpt": "I was quite excited for my visit, but came away with mixed feelings. Most of all, this museum is incredibly popular, especially with young people. People look at the art and other items, mill around, take pictures, talk…",
-   "date": "2026-12-21T06:00:30+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Study opens a route toward more sustainable ammonia production",
-   "link": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
-   "excerpt": "Nitrogen-molecule-busting lithium electrolytes could help produce ammonia in electricity-driven reactors, without the extreme heat and pressure needed today.",
-   "date": "2026-12-21T05:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
   },
   {
    "title": "How to Add Picture-in-Picture to a Flutter Video Call on Android and iOS",
