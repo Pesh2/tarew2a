@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:45:41.840228+00:00",
+ "updated": "2026-12-24T18:12:51.954801+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,6 +64,86 @@
  ],
  "articles": [
   {
+   "title": "Thursday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-583",
+   "excerpt": "1. Andrew Batson jazz recommendations. 2. Arnold Kling on the struggle to matter. 3. Data on economics articles written with AI. 4. Fingerprinting chess players with their move timings. 5. Bring back the boarding house.…",
+   "date": "2026-12-24T16:55:11+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+   "date": "2026-12-24T16:40:54+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Council seeks to reassure people over bank details request",
+   "link": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Colchester City Council has been contacting about 15,000 households about banking details.",
+   "date": "2026-12-24T15:44:29+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+   "date": "2026-12-24T15:28:06+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "US and China agree to extend trade truce by six months",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "date": "2026-12-24T14:25:11+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Giant airship company goes into administration",
+   "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The company says it has been unable to secure the necessary funding to take it into production.",
+   "date": "2026-12-24T13:34:28+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Santa: An Interesting Perspective",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/santa-an-interesting-perspective.html?utm_source=rss&utm_medium=rss&utm_campaign=santa-an-interesting-perspective",
+   "excerpt": "Modern man supposes that he has disproved the existence of Santa Claus upon discovering that his father and mother fill the stockings. But he has disproved nothing. He has merely discovered that a bishop who lived…",
+   "date": "2026-12-24T12:18:17+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "MIT at COP31: Progress beyond the negotiating table",
+   "link": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
+   "excerpt": "From climate finance and carbon markets to clean energy innovation, the MIT community brought perspectives to global climate discussions that led to real-world progress.",
+   "date": "2026-12-24T11:40:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Surfacing the hidden architecture of synapses",
+   "link": "https://news.mit.edu/2026/surfacing-hidden-architecture-synapses-1224",
+   "excerpt": "MIT neuroscientists shed new light on the features and function of the brain’s signaling stations.",
+   "date": "2026-12-24T10:50:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
+  },
+  {
+   "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+   "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+   "date": "2026-12-24T10:01:04+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
    "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
    "link": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
    "excerpt": "Christmas comes with new challenges and opportunities for young people not in employment or education.",
@@ -96,22 +176,6 @@
    "topic": "Business"
   },
   {
-   "title": "Foodbank welcomes Christmas vouchers to help families",
-   "link": "https://www.bbc.co.uk/news/articles/cxr554yl58nzo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "North Tyneside families can apply for £50 vouchers to help with the cost of food over Christmas.",
-   "date": "2026-12-24T06:13:23+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Charity food market helps families at Christmas",
-   "link": "https://www.bbc.co.uk/news/articles/c65yywykjyplo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Customers can give donations if able in return for products including fruit, vegetables and meat.",
-   "date": "2026-12-24T06:10:51+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Conduct in U.S. Labor Markets",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html?utm_source=rss&utm_medium=rss&utm_campaign=conduct-in-u-s-labor-markets",
    "excerpt": "This new working paper seems to be one of the more important papers of this year: A consensus has emerged that many labor markets are not perfectly competitive. What assumption replaces perfect competition? We develop a…",
@@ -120,12 +184,12 @@
    "topic": "Economy"
   },
   {
-   "title": "US and China agree to extend trade truce by six months",
-   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-   "date": "2026-12-24T04:50:47+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
+   "title": "MIT engineers turn plastic waste into food ingredients",
+   "link": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
+   "excerpt": "The researchers engineered bacteria that can convert compounds derived from plastic waste into riboflavin, beta-carotene, and bovine protein.",
+   "date": "2026-12-24T05:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
   },
   {
    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
@@ -144,6 +208,14 @@
    "topic": "Tech"
   },
   {
+   "title": "How to Build a Cheap Personal VPN on AWS Lightsail or EC2 with WireGuard",
+   "link": "https://www.freecodecamp.org/news/how-to-build-a-cheap-personal-vpn-on-aws-lightsail-or-ec2-with-wireguard/",
+   "excerpt": "Public Wi-Fi is convenient, but it can be a little risky, too. Hotels, airports, and cafés share the same problem: you don't know who's on the network or who runs it. A virtual private network (VPN) h",
+   "date": "2026-12-23T23:59:35+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
    "title": "The market is pricing AI for drug discovery",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-market-is-pricing-ai-for-drug-discovery.html?utm_source=rss&utm_medium=rss&utm_campaign=the-market-is-pricing-ai-for-drug-discovery",
    "excerpt": "Life sciences equipment companies added almost $270bn to their valuations in 2026, as investors bet on the makers of genetic sequencers and lab supplies becoming the picks and shovels of an AI drug discovery boom. A…",
@@ -152,12 +224,36 @@
    "topic": "Economy"
   },
   {
+   "title": "Christmas presents from the freeCodeCamp community to help you crush it in 2027",
+   "link": "https://www.freecodecamp.org/news/christmas-presents-from-the-freecodecamp-community-to-help-you-crush-it-in-2027/",
+   "excerpt": "The freeCodeCamp community has built SO MUCH this year. I'm proud to announce the following MAJOR improvements to freeCodeCamp. Improvement #1: We just launched the world's first ever FREE Spanish, En",
+   "date": "2026-12-23T19:16:32+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
    "title": "Wednesday assorted links",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-585.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-585",
    "excerpt": "1. Does using AI in recruitment favor women? 2. Progress with respect to U.S. clinical trials. 3. Tariffs and the missing trade collapse? 4. From Engelsberg Ideas, a very good books of the year set of lists. Truly…",
    "date": "2026-12-23T16:48:47+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
+  },
+  {
+   "title": "How to Dockerize a MERN E-Commerce Microservices App Using Docker, Docker Compose, and Nginx",
+   "link": "https://www.freecodecamp.org/news/how-to-dockerize-a-mern-e-commerce-microservices-app/",
+   "excerpt": "A microservices architecture, often just simply called microservices, is a popular approach to building applications. It breaks down a large system into small, independent services, each designed to d",
+   "date": "2026-12-23T16:04:14+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "How to Become a Design Engineer: A Beginner's Guide",
+   "link": "https://www.freecodecamp.org/news/how-to-become-a-design-engineer-beginners-guide/",
+   "excerpt": "I've been a design engineer for a long time. It's what I was doing before the term was even coined. I didn't know this job existed back in 2016 when I got started, I've always just enjoyed creating be",
+   "date": "2026-12-23T15:59:19+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
   },
   {
    "title": "The Year Mathematics Changed Forever",
@@ -208,14 +304,6 @@
    "topic": "Tech"
   },
   {
-   "title": "Why new US chip controls will be all but impossible to enforce",
-   "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-   "date": "2026-12-23T09:57:01+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Samuel Madden named head of the Department of Electrical Engineering and Computer Science",
    "link": "https://news.mit.edu/2026/samuel-madden-named-eecs-department-head-1223",
    "excerpt": "A leading database-systems researcher, Madden brings a record of scholarly achievement, teaching, and Institute-wide leadership to the role.",
@@ -240,28 +328,12 @@
    "topic": "Economy"
   },
   {
-   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-   "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-   "date": "2026-12-23T03:03:02+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Clint Eastwood, RIP",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/clint-eastwood-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=clint-eastwood-rip",
    "excerpt": "The post Clint Eastwood, RIP appeared first on Marginal REVOLUTION .",
    "date": "2026-12-23T02:28:59+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Why TV prices are beating inflation",
-   "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "When most things are getting more expensive, televisions have become better value. Why is that?",
-   "date": "2026-12-23T00:01:37+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "How TypeScript 7.1 Makes Coding Agents Smarter",
@@ -328,22 +400,6 @@
    "topic": "Tech"
   },
   {
-   "title": "*The Race for Rare Earths*",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-race-for-rare-earths.html?utm_source=rss&utm_medium=rss&utm_campaign=the-race-for-rare-earths",
-   "excerpt": "The author is Keith Bradsher (of the NYT) and the subtitle is Why China is Winning the Contest for the World’s Most Critical Resources. This forthcoming book is clearly the best I have seen on its topic, and it also has…",
-   "date": "2026-12-22T06:11:18+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production",
-   "link": "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
-   "excerpt": "A new system navigates fluctuating conditions to determine how hydrogen electrolyzers should ramp up or down, minimizing materials degradation.",
-   "date": "2026-12-22T05:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "How to Build a Typosquatting Checker for Your Domain in Python",
    "link": "https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/",
    "excerpt": "In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like jobs-fifa.com. If",
@@ -352,35 +408,11 @@
    "topic": "Tech"
   },
   {
-   "title": "Study: Raising flood insurance subsidies for homeowners would save the government money",
-   "link": "https://news.mit.edu/2026/raising-flood-insurance-subsidies-homeowners-would-save-government-money-1222",
-   "excerpt": "The move would reduce post-flood FEMA payouts, economists say.",
-   "date": "2026-12-22T00:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
-   "title": "Creating flexible electronic devices to save lives",
-   "link": "https://news.mit.edu/2026/canan-dagdeviren-creates-flexible-electronic-devices-to-save-lives-1222",
-   "excerpt": "Associate Professor Canan Dagdeviren designs stretchable electronics that can conform to the body to deliver treatment or diagnose disease.",
-   "date": "2026-12-22T00:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
    "excerpt": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement…",
    "date": "2026-12-21T21:00:00+00:00",
    "source": "Federal Reserve",
-   "topic": "Economy"
-  },
-  {
-   "title": "Who Benefits from U.S. Permitting Reform?",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html?utm_source=rss&utm_medium=rss&utm_campaign=who-benefits-from-u-s-permitting-reform",
-   "excerpt": "The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) aims to accelerate U.S. energy infrastructure through sweeping reforms to federal permitting. The breadth and complexity of these reforms make their net…",
-   "date": "2026-12-21T19:50:48+00:00",
-   "source": "Marginal Revolution",
    "topic": "Economy"
   },
   {
@@ -464,44 +496,12 @@
    "topic": "Economy"
   },
   {
-   "title": "Introducing Contributor Cohorts",
-   "link": "https://www.freecodecamp.org/news/introducing-contributor-cohorts/",
-   "excerpt": "Contributor Cohorts are freeCodeCamp's new program for people who want to start contributing to our codebase, and eventually grow into long-term collaborators. Over 12 weeks, you'll get comfortable wi",
-   "date": "2026-12-16T21:57:46+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
-   "title": "What Happens When RSA Encryption Actually Breaks",
-   "link": "https://www.freecodecamp.org/news/what-happens-when-rsa-encryption-actually-breaks/",
-   "excerpt": "RSA-2048 protects a large part of the internet, and its security depends on integer factorization: multiplying two large prime numbers is easy, but factoring their 617-digit product back into those pr",
-   "date": "2026-12-16T16:15:40+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
    "title": "These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They?",
    "link": "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216/",
    "excerpt": "Newly discovered ‘superfast rotators’ are challenging what scientists assumed about the makeup of asteroids. The post These Asteroids Are Spinning So Fast, They Should Self-Destruct. Why Don’t They? first appeared on…",
    "date": "2026-12-16T14:55:43+00:00",
    "source": "Quanta Magazine",
    "topic": "Math & Science"
-  },
-  {
-   "title": "How Rate Limiting Works: Token Bucket, Leaky Bucket, and Sliding Window Explained",
-   "link": "https://www.freecodecamp.org/news/how-rate-limiting-works-token-bucket-leaky-bucket-and-sliding-window-explained/",
-   "excerpt": "Let's say you've just launched a public API. Your traffic is steady and everything is working as you expect. Then one consumer of the API keeps calling it in a loop. Within a few minutes, it's sending",
-   "date": "2026-12-15T19:16:43+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
-   "title": "How to Build a Data Lake on AWS Using Amazon S3, Glue, and Athena",
-   "link": "https://www.freecodecamp.org/news/build-a-data-lake-using-s3-glue-and-athena/",
-   "excerpt": "Most teams don't push every dataset into one expensive database. They drop raw files into cheap storage, describe those files in a catalog, and let analysts query them with SQL whenever they need to.",
-   "date": "2026-12-15T00:46:47+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
   },
   {
    "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
