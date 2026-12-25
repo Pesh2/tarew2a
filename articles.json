@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:12:51.954801+00:00",
+ "updated": "2026-12-25T01:01:42.268795+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -63,6 +63,22 @@
   }
  ],
  "articles": [
+  {
+   "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
+   "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
+   "date": "2026-12-24T22:54:03+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Demand for cash jumps in Canada after cyber-attack warning",
+   "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+   "date": "2026-12-24T19:16:27+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
   {
    "title": "Thursday assorted links",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-583",
@@ -164,14 +180,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o?at_medium=RSS&at_campaign=rss",
    "excerpt": "Some customers were found to be missing out on up to 70p worth of beer per pint, a council says.",
    "date": "2026-12-24T06:25:07+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Record numbers juggling two jobs, university says",
-   "link": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Research suggests more people than ever are taking on two jobs to sustain reasonable living costs.",
-   "date": "2026-12-24T06:22:37+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -278,14 +286,6 @@
    "date": "2026-12-23T15:00:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
-  },
-  {
-   "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-   "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-   "date": "2026-12-23T12:36:17+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Physicists use light to “see” an atom, without actually illuminating it",
