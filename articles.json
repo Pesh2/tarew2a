@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:48:26.588462+00:00",
+ "updated": "2026-12-25T18:14:10.719255+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,6 +64,22 @@
  ],
  "articles": [
   {
+   "title": "Honolulu notes",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/honolulu-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=honolulu-notes",
+   "excerpt": "I would say that being here makes me love Mexico all the more. Even the worst part of Mexico — Cancun — offers a better deal than what you get in Honolulu Food, hotel quality, and beach quality are all better in Mexico.…",
+   "date": "2026-12-25T16:59:08+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Merry Puzzle Christmas!",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/merry-puzzle-christmas.html?utm_source=rss&utm_medium=rss&utm_campaign=merry-puzzle-christmas",
+   "excerpt": "This post has a Christmas sliding puzzle. To play it, open the post on the website in your web browser. The post Merry Puzzle Christmas! appeared first on Marginal REVOLUTION .",
+   "date": "2026-12-25T12:16:44+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
    "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
    "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
    "excerpt": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
@@ -94,6 +110,14 @@
    "date": "2026-12-24T19:16:27+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "freeCodeCamp's Top Open Source Contributors of 2026",
+   "link": "https://www.freecodecamp.org/news/freecodecamp-s-top-open-source-contributors-of-2026/",
+   "excerpt": "2026 has been a super productive year for the global freeCodeCamp community. As we enter our 13th year as a community, we’re firing on all cylinders. We're getting more done than ever so we can help e",
+   "date": "2026-12-24T18:57:26+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
   },
   {
    "title": "Thursday assorted links",
@@ -352,22 +376,6 @@
    "topic": "Tech"
   },
   {
-   "title": "A Theory of Complexity Aversion",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/a-theory-of-complexity-aversion.html?utm_source=rss&utm_medium=rss&utm_campaign=a-theory-of-complexity-aversion",
-   "excerpt": "New work from Xavier Gabaix, one of my favorite economists: This paper proposes a tractable model of “complexity aversion.” The key ingredient is first-order complexity aversion: when people know they are making a…",
-   "date": "2026-12-22T19:07:54+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Tuesday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-600.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-600",
-   "excerpt": "1. AI-driven cost-benefit study of sports gambling. Note it does not consider the enjoyment of gambling. 2. The Zvi, trying to save the argument. 3. Are buttons allowing dogs to talk with their humans? (Does Spinoza…",
-   "date": "2026-12-22T16:58:35+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "MIT community in 2026: A year in review",
    "link": "https://news.mit.edu/2026/mit-community-year-review-1222",
    "excerpt": "Top stories highlighted the planned Quantum Systems Laboratory, the grand opening of the Met Warehouse, conversations about the growth and influence of AI, and more.",
@@ -454,14 +462,6 @@
    "date": "2026-12-18T14:37:27+00:00",
    "source": "Quanta Magazine",
    "topic": "Math & Science"
-  },
-  {
-   "title": "How to Handle Errors and Retries in n8n Workflows",
-   "link": "https://www.freecodecamp.org/news/n8n-error-handling-and-retries/",
-   "excerpt": "A workflow that runs successfully during testing can behave quite differently when you schedule it to run every day. An external API might stop responding, an authentication token might expire, or a s",
-   "date": "2026-12-18T01:30:53+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
   },
   {
    "title": "Top of the Charts: our most popular work in 2026",
