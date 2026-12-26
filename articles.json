@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:14:38.938634+00:00",
+ "updated": "2026-12-26T21:18:36.288649+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,12 +64,28 @@
  ],
  "articles": [
   {
-   "title": "Boxing Day sales off to steady start, early data suggests",
+   "title": "Saturday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-592",
+   "excerpt": "1. Joshua Gans and his experience using AI for economic research. 2. Italian town votes rights for bees. 3. Michael Holroyd obituary (NYT). 4. New LeBron profile (New Yorker). 5. George Whitesides, RIP (NYT). 6. Rumors…",
+   "date": "2026-12-26T18:25:37+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Boxing Day sales footfall down 11% year on year",
    "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
-   "date": "2026-12-26T16:51:44+00:00",
+   "excerpt": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
+   "date": "2026-12-26T18:08:04+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "Why Are We Conscious?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html?utm_source=rss&utm_medium=rss&utm_campaign=why-are-we-conscious",
+   "excerpt": "From the QJE yet!: Despite much scholarly attention, we still have no satisfactory account of the function of consciousness, let alone an account of the specific conditions under which it will emerge via natural…",
+   "date": "2026-12-26T17:19:03+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
   },
   {
    "title": "Watch: Are Boxing Day sales as popular as they used to be?",
@@ -264,14 +280,6 @@
    "topic": "Economy"
   },
   {
-   "title": "Conduct in U.S. Labor Markets",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html?utm_source=rss&utm_medium=rss&utm_campaign=conduct-in-u-s-labor-markets",
-   "excerpt": "This new working paper seems to be one of the more important papers of this year: A consensus has emerged that many labor markets are not perfectly competitive. What assumption replaces perfect competition? We develop a…",
-   "date": "2026-12-24T06:00:32+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "MIT engineers turn plastic waste into food ingredients",
    "link": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
    "excerpt": "The researchers engineered bacteria that can convert compounds derived from plastic waste into riboflavin, beta-carotene, and bovine protein.",
@@ -294,14 +302,6 @@
    "date": "2026-12-23T23:59:35+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
-  },
-  {
-   "title": "The market is pricing AI for drug discovery",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-market-is-pricing-ai-for-drug-discovery.html?utm_source=rss&utm_medium=rss&utm_campaign=the-market-is-pricing-ai-for-drug-discovery",
-   "excerpt": "Life sciences equipment companies added almost $270bn to their valuations in 2026, as investors bet on the makers of genetic sequencers and lab supplies becoming the picks and shovels of an AI drug discovery boom. A…",
-   "date": "2026-12-23T19:54:09+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "Christmas presents from the freeCodeCamp community to help you crush it in 2027",
