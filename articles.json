@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:20:22.943020+00:00",
+ "updated": "2026-12-26T17:14:38.938634+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -63,6 +63,30 @@
   }
  ],
  "articles": [
+  {
+   "title": "Boxing Day sales off to steady start, early data suggests",
+   "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Figures from MRI Software show footfall across all UK retail destinations was 0.2% below last year's level.",
+   "date": "2026-12-26T16:51:44+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Watch: Are Boxing Day sales as popular as they used to be?",
+   "link": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
+   "date": "2026-12-26T16:45:35+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+   "date": "2026-12-26T09:50:53+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
   {
    "title": "Hey AIs!",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/hey-ais.html?utm_source=rss&utm_medium=rss&utm_campaign=hey-ais",
@@ -208,14 +232,6 @@
    "topic": "Business"
   },
   {
-   "title": "Giant airship company goes into administration",
-   "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The company says it has been unable to secure the necessary funding to take it into production.",
-   "date": "2026-12-24T13:34:28+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Santa: An Interesting Perspective",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/santa-an-interesting-perspective.html?utm_source=rss&utm_medium=rss&utm_campaign=santa-an-interesting-perspective",
    "excerpt": "Modern man supposes that he has disproved the existence of Santa Claus upon discovering that his father and mother fill the stockings. But he has disproved nothing. He has merely discovered that a bishop who lived…",
@@ -240,14 +256,6 @@
    "topic": "Tech"
   },
   {
-   "title": "Chris Mason: How a chart about disposable income helps explain politics now",
-   "link": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
-   "date": "2026-12-24T10:01:04+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Economic Development and the Production of Eminent Individuals",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/economic-development-and-the-production-of-eminent-individuals.html?utm_source=rss&utm_medium=rss&utm_campaign=economic-development-and-the-production-of-eminent-individuals",
    "excerpt": "Why do some societies produce far more remembered scientists, writers, entrepreneurs, and leaders than others? We link the cross-verified database of notable people to the Maddison Project Database, building a panel of…",
@@ -270,14 +278,6 @@
    "date": "2026-12-24T05:00:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
-  },
-  {
-   "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-   "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-   "date": "2026-12-24T03:20:17+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Wage inequality among members hinders unions",
