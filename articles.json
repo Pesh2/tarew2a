@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:56:09.618960+00:00",
+ "updated": "2026-12-27T12:32:39.527321+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -63,6 +63,54 @@
   }
  ],
  "articles": [
+  {
+   "title": "The Top MR Posts of 2026",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-posts-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-posts-of-2026",
+   "excerpt": "Here are the top MR posts from 2026 as measured by user engagement. One interesting feature of the analytics is that our human readership is up but our AI readership is way up (fyi, user engagement mostly captures human…",
+   "date": "2026-12-27T12:16:39+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "The Top MR Comments of 2026",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-comments-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-comments-of-2026",
+   "excerpt": "We had many excellent comments in 2026. Here are five of the best, most analytically astute, and memorable Marginal Revolution comments of 2026, each with brief context and lightly edited for length: Tyler’s Agentic…",
+   "date": "2026-12-27T12:10:39+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Kauai notes",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/kauai-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=kauai-notes",
+   "excerpt": "It is really very nice here. It is what Hawaii is supposed to be. Those are my Kauai notes. Here are my earlier Honolulu notes. The post Kauai notes appeared first on Marginal REVOLUTION .",
+   "date": "2026-12-27T08:08:10+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "The woman who went from bankruptcy to helping others with money woes",
+   "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
+   "date": "2026-12-27T07:22:19+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "The parkour coach helping children find their courage",
+   "link": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "A Hereford holiday scheme gives children the chance to try parkour and breakdancing.",
+   "date": "2026-12-27T07:20:53+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "It is the humans who need greater alignment",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/it-is-the-humans-who-need-greater-alignment.html?utm_source=rss&utm_medium=rss&utm_campaign=it-is-the-humans-who-need-greater-alignment",
+   "excerpt": "That is why I am skeptical about the widespread deployment of humanoid robots, whenever that might become possible. That is the theme of my latest Free Press column, and here is one excerpt: We hardly have a definitive…",
+   "date": "2026-12-27T06:17:20+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
   {
    "title": "Saturday assorted links",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-592",
@@ -184,14 +232,6 @@
    "topic": "Business"
   },
   {
-   "title": "Merry Christmas!",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/merry-christmas-18.html?utm_source=rss&utm_medium=rss&utm_campaign=merry-christmas-18",
-   "excerpt": "The post Merry Christmas! appeared first on Marginal REVOLUTION .",
-   "date": "2026-12-25T06:01:11+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "Demand for cash jumps in Canada after cyber-attack warning",
    "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
    "excerpt": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
@@ -208,26 +248,10 @@
    "topic": "Tech"
   },
   {
-   "title": "Thursday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-583",
-   "excerpt": "1. Andrew Batson jazz recommendations. 2. Arnold Kling on the struggle to matter. 3. Data on economics articles written with AI. 4. Fingerprinting chess players with their move timings. 5. Bring back the boarding house.…",
-   "date": "2026-12-24T16:55:11+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "Sale of Meta smart glasses banned in Netherlands",
    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
    "excerpt": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
    "date": "2026-12-24T16:40:54+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Council seeks to reassure people over bank details request",
-   "link": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Colchester City Council has been contacting about 15,000 households about banking details.",
-   "date": "2026-12-24T15:44:29+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -238,22 +262,6 @@
    "date": "2026-12-24T15:28:06+00:00",
    "source": "BBC Business",
    "topic": "Business"
-  },
-  {
-   "title": "US and China agree to extend trade truce by six months",
-   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-   "date": "2026-12-24T14:25:11+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Santa: An Interesting Perspective",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/santa-an-interesting-perspective.html?utm_source=rss&utm_medium=rss&utm_campaign=santa-an-interesting-perspective",
-   "excerpt": "Modern man supposes that he has disproved the existence of Santa Claus upon discovering that his father and mother fill the stockings. But he has disproved nothing. He has merely discovered that a bishop who lived…",
-   "date": "2026-12-24T12:18:17+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "MIT at COP31: Progress beyond the negotiating table",
@@ -270,14 +278,6 @@
    "date": "2026-12-24T10:50:00-05:00",
    "source": "MIT News",
    "topic": "Tech"
-  },
-  {
-   "title": "Economic Development and the Production of Eminent Individuals",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/economic-development-and-the-production-of-eminent-individuals.html?utm_source=rss&utm_medium=rss&utm_campaign=economic-development-and-the-production-of-eminent-individuals",
-   "excerpt": "Why do some societies produce far more remembered scientists, writers, entrepreneurs, and leaders than others? We link the cross-verified database of notable people to the Maddison Project Database, building a panel of…",
-   "date": "2026-12-24T07:08:45+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "MIT engineers turn plastic waste into food ingredients",
