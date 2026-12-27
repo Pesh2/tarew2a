@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:32:39.527321+00:00",
+ "updated": "2026-12-27T19:23:00.195399+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,6 +64,30 @@
  ],
  "articles": [
   {
+   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+   "date": "2026-12-27T19:16:26+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Sunday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-596",
+   "excerpt": "1. “Middleware is over.” 2. Arnold Kling AI predictions for 2027. 3. “if AIs were in general capable of pretending to be good all the time, but weren’t actually, you wouldnt see the failure modes we do see. what we…",
+   "date": "2026-12-27T18:21:40+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Historic Paris BHV department store closes after 170 years",
+   "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+   "date": "2026-12-27T16:09:39+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
    "title": "The Top MR Posts of 2026",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-posts-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-posts-of-2026",
    "excerpt": "Here are the top MR posts from 2026 as measured by user engagement. One interesting feature of the analytics is that our human readership is up but our AI readership is way up (fyi, user engagement mostly captures human…",
@@ -86,6 +110,14 @@
    "date": "2026-12-27T08:08:10+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
+  },
+  {
+   "title": "Record rush to court before no-fault evictions ended",
+   "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+   "date": "2026-12-27T08:03:38+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
   },
   {
    "title": "The woman who went from bankruptcy to helping others with money woes",
@@ -208,14 +240,6 @@
    "topic": "Business"
   },
   {
-   "title": "Merry Puzzle Christmas!",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/merry-puzzle-christmas.html?utm_source=rss&utm_medium=rss&utm_campaign=merry-puzzle-christmas",
-   "excerpt": "This post has a Christmas sliding puzzle. To play it, open the post on the website in your web browser. The post Merry Puzzle Christmas! appeared first on Marginal REVOLUTION .",
-   "date": "2026-12-25T12:16:44+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
    "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
    "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
    "excerpt": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
@@ -232,36 +256,12 @@
    "topic": "Business"
   },
   {
-   "title": "Demand for cash jumps in Canada after cyber-attack warning",
-   "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-   "date": "2026-12-24T19:16:27+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "freeCodeCamp's Top Open Source Contributors of 2026",
    "link": "https://www.freecodecamp.org/news/freecodecamp-s-top-open-source-contributors-of-2026/",
    "excerpt": "2026 has been a super productive year for the global freeCodeCamp community. As we enter our 13th year as a community, we’re firing on all cylinders. We're getting more done than ever so we can help e",
    "date": "2026-12-24T18:57:26+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
-  },
-  {
-   "title": "Sale of Meta smart glasses banned in Netherlands",
-   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-   "date": "2026-12-24T16:40:54+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-   "date": "2026-12-24T15:28:06+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "MIT at COP31: Progress beyond the negotiating table",
