@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:23:00.195399+00:00",
+ "updated": "2026-12-28T00:30:33.344710+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -63,6 +63,14 @@
   }
  ],
  "articles": [
+  {
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+   "date": "2026-12-27T22:57:46+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
   {
    "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
    "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
@@ -244,14 +252,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
    "excerpt": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
    "date": "2026-12-25T08:19:46+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Christmas shows 'our fears can be met with hope beyond measure'",
-   "link": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
-   "date": "2026-12-25T07:52:16+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
