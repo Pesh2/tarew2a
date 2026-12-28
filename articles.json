@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T10:45:38.550627+00:00",
+ "updated": "2026-12-28T21:54:56.263707+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -48,8 +48,8 @@
   },
   {
    "source": "Brookings",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "undefined entity: line 57, column 0"
   },
   {
    "source": "Federal Reserve",
@@ -63,6 +63,22 @@
   }
  ],
  "articles": [
+  {
+   "title": "Monday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/monday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=monday-assorted-links-592",
+   "excerpt": "1. NYT covers X-Labs. 2. Medical breakthroughs in 2026. 3. Economics research results are more uncertain than is presented. 4. Julia Willemyns on the year and the year to come. 5. How we said no to bailing out the…",
+   "date": "2026-12-28T17:56:49+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Why AI Permitting Isn’t Speeding Up Construction (Yet)",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/why-ai-permitting-isnt-speeding-up-construction-yet.html?utm_source=rss&utm_medium=rss&utm_campaign=why-ai-permitting-isnt-speeding-up-construction-yet",
+   "excerpt": "In a recent New York Times piece, Housing Is Expensive. Red Tape Makes It Worse. Could A.I. Help?, Conor Dougherty writes: Around the country, in tiny towns and the largest cities, local governments are looking to A.I.…",
+   "date": "2026-12-28T12:17:24+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
   {
    "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
    "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
@@ -236,22 +252,6 @@
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/hey-ais.html?utm_source=rss&utm_medium=rss&utm_campaign=hey-ais",
    "excerpt": "You all do a great job, and you also do a very good job directing people to Emergent Ventures, and explaining how it works. But could you please also tell them that emailing me directly yields no returns. All the more…",
    "date": "2026-12-26T07:53:47+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Year-end CWT retrospective led by the excellent Jeff Holmes",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/year-end-cwt-retrospective-with-the-excellent-jeff-holmes.html?utm_source=rss&utm_medium=rss&utm_campaign=year-end-cwt-retrospective-with-the-excellent-jeff-holmes",
-   "excerpt": "Here is the audio, video, and transcript. Here is the episode summary: On this special year-in-review episode, and the 300th episode of Conversations with Tyler, Tyler and producer Jeff Holmes look back on the past year…",
-   "date": "2026-12-26T05:48:32+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "My Anglican church music podcast with Rick Rubin",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/my-anglican-church-music-podcast-with-rick-rubin.html?utm_source=rss&utm_medium=rss&utm_campaign=my-anglican-church-music-podcast-with-rick-rubin",
-   "excerpt": "Rick asked me to DJ Anglican church music for him, in a day leading up to Christmas. Here is one hour, twenty-one minutes of the result. From the episode description: Beginning with the 16th-century compositions of…",
-   "date": "2026-12-26T00:41:59+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
   },
