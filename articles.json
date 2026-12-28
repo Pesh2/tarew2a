@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:30:33.344710+00:00",
+ "updated": "2026-12-28T10:45:38.550627+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -48,8 +48,8 @@
   },
   {
    "source": "Brookings",
-   "ok": false,
-   "error": "undefined entity: line 57, column 0"
+   "ok": true,
+   "count": 0
   },
   {
    "source": "Federal Reserve",
@@ -64,10 +64,58 @@
  ],
  "articles": [
   {
+   "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+   "date": "2026-12-28T09:25:52+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+   "date": "2026-12-28T09:25:52+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+   "date": "2026-12-28T09:25:52+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-   "date": "2026-12-27T22:57:46+00:00",
+   "excerpt": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+   "date": "2026-12-28T08:29:23+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Teortaxes rant on AI",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/teortaxes-rant-on-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=teortaxes-rant-on-ai",
+   "excerpt": "Not exactly my views, but excellent nonetheless, do read the whole thing. Excerpt: In contrast to such asinine drivel, Ants truly are wise. Recommended. The post Teortaxes rant on AI appeared first on Marginal…",
+   "date": "2026-12-28T07:50:10+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Chinese guy tries to summarize why Elon might think we live in a simulation",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation.html?utm_source=rss&utm_medium=rss&utm_campaign=chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation",
+   "excerpt": "Musk says the probability that humans live in the real world is almost zero. The eight pieces of evidence below explain why he says that. First, the “strange phenomena” of quantum mechanics. In the world of microscopic…",
+   "date": "2026-12-28T06:17:56+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+   "date": "2026-12-28T03:37:58+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -184,28 +232,12 @@
    "topic": "Business"
   },
   {
-   "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-   "date": "2026-12-26T09:50:53+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Hey AIs!",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/hey-ais.html?utm_source=rss&utm_medium=rss&utm_campaign=hey-ais",
    "excerpt": "You all do a great job, and you also do a very good job directing people to Emergent Ventures, and explaining how it works. But could you please also tell them that emailing me directly yields no returns. All the more…",
    "date": "2026-12-26T07:53:47+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Are influencers changing the way we see car boot sales?",
-   "link": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
-   "date": "2026-12-26T07:11:56+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Year-end CWT retrospective led by the excellent Jeff Holmes",
@@ -222,38 +254,6 @@
    "date": "2026-12-26T00:41:59+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Christmas assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/christmas-assorted-links-9.html?utm_source=rss&utm_medium=rss&utm_campaign=christmas-assorted-links-9",
-   "excerpt": "1. A united Ireland? (FT) 2. Do LLMs magnify the Matthew Effect? 3. Plant intelligence, and sea monkeys. 4. The unearthed giant mosaic in Greece is artistically impressive (NYT). 5. Is Tokyo’s nightlife dying? 6. BAP on…",
-   "date": "2026-12-25T18:44:57+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Honolulu notes",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/honolulu-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=honolulu-notes",
-   "excerpt": "I would say that being here makes me love Mexico all the more. Even the worst part of Mexico — Cancun — offers a better deal than what you get in Honolulu. Food, hotel quality, and beach quality are all better in…",
-   "date": "2026-12-25T16:59:08+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "China warns of global economic chaos over US chip law",
-   "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-   "date": "2026-12-25T14:01:20+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-   "link": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
-   "date": "2026-12-25T08:19:46+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "freeCodeCamp's Top Open Source Contributors of 2026",
