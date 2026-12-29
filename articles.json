@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T05:39:54.447955+00:00",
+ "updated": "2026-12-29T14:26:12.141524+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -48,8 +48,8 @@
   },
   {
    "source": "Brookings",
-   "ok": false,
-   "error": "undefined entity: line 57, column 0"
+   "ok": true,
+   "count": 0
   },
   {
    "source": "Federal Reserve",
@@ -63,6 +63,38 @@
   }
  ],
  "articles": [
+  {
+   "title": "Discount retailer Poundstretcher on brink of administration",
+   "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
+   "date": "2026-12-29T13:21:02+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "AI and the Pipeline of Experts",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-and-the-pipeline-of-experts.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-and-the-pipeline-of-experts",
+   "excerpt": "A common concern is that artificial intelligence displaces the junior work through which young workers become experts. We show that, in a model of vintage human capital in which experience is specific to a technology…",
+   "date": "2026-12-29T07:49:29+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Man who sofa surfed for two years calls for housing action",
+   "link": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
+   "date": "2026-12-29T07:10:17+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Cost of living increases debt concerns",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
+   "date": "2026-12-29T06:28:44+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
   {
    "title": "How economists will be reemployed",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/how-economists-will-be-reemployed.html?utm_source=rss&utm_medium=rss&utm_campaign=how-economists-will-be-reemployed",
@@ -208,14 +240,6 @@
    "topic": "Business"
   },
   {
-   "title": "The parkour coach helping children find their courage",
-   "link": "https://www.bbc.co.uk/news/articles/cqgllkrpj407o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "A Hereford holiday scheme gives children the chance to try parkour and breakdancing.",
-   "date": "2026-12-27T07:20:53+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "It is the humans who need greater alignment",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/it-is-the-humans-who-need-greater-alignment.html?utm_source=rss&utm_medium=rss&utm_campaign=it-is-the-humans-who-need-greater-alignment",
    "excerpt": "That is why I am skeptical about the widespread deployment of humanoid robots, whenever that might become possible. That is the theme of my latest Free Press column, and here is one excerpt: We hardly have a definitive…",
@@ -230,30 +254,6 @@
    "date": "2026-12-26T18:25:37+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Boxing Day sales footfall down 11% year on year",
-   "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-   "date": "2026-12-26T18:08:04+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Why Are We Conscious?",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html?utm_source=rss&utm_medium=rss&utm_campaign=why-are-we-conscious",
-   "excerpt": "From the QJE yet!: Despite much scholarly attention, we still have no satisfactory account of the function of consciousness, let alone an account of the specific conditions under which it will emerge via natural…",
-   "date": "2026-12-26T17:19:03+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Watch: Are Boxing Day sales as popular as they used to be?",
-   "link": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
-   "date": "2026-12-26T16:45:35+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "freeCodeCamp's Top Open Source Contributors of 2026",
