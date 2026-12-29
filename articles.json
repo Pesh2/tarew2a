@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:26:12.141524+00:00",
+ "updated": "2026-12-29T21:41:45.999576+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -48,8 +48,8 @@
   },
   {
    "source": "Brookings",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "undefined entity: line 57, column 0"
   },
   {
    "source": "Federal Reserve",
@@ -64,10 +64,34 @@
  ],
  "articles": [
   {
+   "title": "Private equity markets in everything",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/private-equity-markets-in-everything.html?utm_source=rss&utm_medium=rss&utm_campaign=private-equity-markets-in-everything",
+   "excerpt": "The University of Utah is the only team in the postseason that can boast an undefeated record this season. It’s also the only team from an athletic department with a private equity deal. This summer, Utah sold a stake…",
+   "date": "2026-12-29T19:28:20+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+   "excerpt": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+   "date": "2026-12-29T19:00:00+00:00",
+   "source": "Federal Reserve",
+   "topic": "Economy"
+  },
+  {
+   "title": "Tuesday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-601",
+   "excerpt": "1. A visit to the Groypers? 2. Evan’s CWT rankings. 3. On receiving a referral from an AI? 4. The wisdom of Joshua Saxe. 5. Chicago taxi medallion price over time. 6. Hidden worlds in Basquiat paintings (NYT). The post…",
+   "date": "2026-12-29T17:17:10+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
    "title": "Discount retailer Poundstretcher on brink of administration",
    "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss",
    "excerpt": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
-   "date": "2026-12-29T13:21:02+00:00",
+   "date": "2026-12-29T16:18:28+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -238,22 +262,6 @@
    "date": "2026-12-27T07:22:19+00:00",
    "source": "BBC Business",
    "topic": "Business"
-  },
-  {
-   "title": "It is the humans who need greater alignment",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/it-is-the-humans-who-need-greater-alignment.html?utm_source=rss&utm_medium=rss&utm_campaign=it-is-the-humans-who-need-greater-alignment",
-   "excerpt": "That is why I am skeptical about the widespread deployment of humanoid robots, whenever that might become possible. That is the theme of my latest Free Press column, and here is one excerpt: We hardly have a definitive…",
-   "date": "2026-12-27T06:17:20+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Saturday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-592",
-   "excerpt": "1. Joshua Gans and his experience using AI for economic research. 2. Italian town votes rights for bees. 3. Michael Holroyd obituary (NYT). 4. New LeBron profile (New Yorker). 5. George Whitesides, RIP (NYT). 6. Rumors…",
-   "date": "2026-12-26T18:25:37+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "freeCodeCamp's Top Open Source Contributors of 2026",
@@ -598,14 +606,6 @@
    "date": "2026-11-30T00:00:00+00:00",
    "source": "Our World in Data",
    "topic": "Data"
-  },
-  {
-   "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-   "excerpt": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-   "date": "2026-11-25T20:00:00+00:00",
-   "source": "Federal Reserve",
-   "topic": "Economy"
   },
   {
    "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
