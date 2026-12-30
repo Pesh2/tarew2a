@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:33:24.581164+00:00",
+ "updated": "2026-12-30T21:00:35.667224+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,10 +64,42 @@
  ],
  "articles": [
   {
-   "title": "Gucci owner shares fall after its boss said they 'milk' big spenders 'like cows'",
+   "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+   "excerpt": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+   "date": "2026-12-30T19:00:00+00:00",
+   "source": "Federal Reserve",
+   "topic": "Economy"
+  },
+  {
+   "title": "Wednesday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-586.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-586",
+   "excerpt": "1. Inside the mind of a DeepSeek engineer. 2. Aleatory music, the early version. 3. Chinese conquests and the spread of seclusion. 4. AI learning at Ohio State (WSJ). 5. Arun Rao best books list. 6. Robert Fripp and…",
+   "date": "2026-12-30T17:34:10+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "What should I ask Ashlee Vance?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/what-should-i-ask-ashlee-vance.html?utm_source=rss&utm_medium=rss&utm_campaign=what-should-i-ask-ashlee-vance",
+   "excerpt": "Yes I will be doing a Conversation with him. Ashlee is well-known, but most recently he wrote a cover story, published a 10,000 word story, and debuted a two-part documentary on YouTube (parts one and two) as part of…",
+   "date": "2026-12-30T16:35:22+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
    "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
    "excerpt": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-   "date": "2026-12-30T13:27:36+00:00",
+   "date": "2026-12-30T16:27:31+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+   "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
+   "date": "2026-12-30T15:32:19+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
@@ -236,30 +268,6 @@
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/teortaxes-rant-on-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=teortaxes-rant-on-ai",
    "excerpt": "Not exactly my views, but excellent nonetheless, do read the whole thing. Excerpt: In contrast to such asinine drivel, Ants truly are wise. Recommended. The post Teortaxes rant on AI appeared first on Marginal…",
    "date": "2026-12-28T07:50:10+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Chinese guy tries to summarize why Elon might think we live in a simulation",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation.html?utm_source=rss&utm_medium=rss&utm_campaign=chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation",
-   "excerpt": "Musk says the probability that humans live in the real world is almost zero. The eight pieces of evidence below explain why he says that. First, the “strange phenomena” of quantum mechanics. In the world of microscopic…",
-   "date": "2026-12-28T06:17:56+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-   "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-   "date": "2026-12-28T03:37:58+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Sunday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-596",
-   "excerpt": "1. “Middleware is over.” 2. Arnold Kling AI predictions for 2027. 3. “if AIs were in general capable of pretending to be good all the time, but weren’t actually, you wouldnt see the failure modes we do see. what we…",
-   "date": "2026-12-27T18:21:40+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
   },
@@ -606,14 +614,6 @@
    "date": "2026-11-30T00:00:00+00:00",
    "source": "Our World in Data",
    "topic": "Data"
-  },
-  {
-   "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-   "excerpt": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "date": "2026-11-25T20:00:00+00:00",
-   "source": "Federal Reserve",
-   "topic": "Economy"
   },
   {
    "title": "No matter how you ask, more Americans are negative than positive about AI",
