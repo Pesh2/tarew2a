@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:41:45.999576+00:00",
+ "updated": "2026-12-30T04:40:09.414862+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -63,6 +63,22 @@
   }
  ],
  "articles": [
+  {
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+   "date": "2026-12-30T03:43:45+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "India's biggest corporate feuds that went public in 2026",
+   "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+   "date": "2026-12-30T01:40:10+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
   {
    "title": "Private equity markets in everything",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/private-equity-markets-in-everything.html?utm_source=rss&utm_medium=rss&utm_campaign=private-equity-markets-in-everything",
@@ -142,14 +158,6 @@
    "date": "2026-12-28T12:17:24+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-   "date": "2026-12-28T09:25:52+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
@@ -252,14 +260,6 @@
    "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss",
    "excerpt": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
    "date": "2026-12-27T08:03:38+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "The woman who went from bankruptcy to helping others with money woes",
-   "link": "https://www.bbc.co.uk/news/articles/ck9ddlx1gnz5o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Joy Edwards, from Huddersfield, says she wants to \"pay it forward\" after her own cash struggles.",
-   "date": "2026-12-27T07:22:19+00:00",
    "source": "BBC Business",
    "topic": "Business"
   },
