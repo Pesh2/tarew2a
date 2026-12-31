@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:47:57.271948+00:00",
+ "updated": "2026-12-31T21:10:17.591480+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -64,6 +64,22 @@
  ],
  "articles": [
   {
+   "title": "Thursday assorted links",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-584",
+   "excerpt": "1. Joanna Biggs on Ingeborg Bachmann. 2. Daniella Sheir on Ingmar Bergman. 3. On the Rondeau Couperin project (NYT). 4. Bill Allen, RIP. 5. Zhengdong Wang year-end letter on AI. 6. The Economist on what are possibly new…",
+   "date": "2026-12-31T16:51:21+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Why has the US banned Chinese cars?",
+   "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+   "date": "2026-12-31T15:16:36+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
    "title": "Christmas fact of the day",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/christmas-fact-of-the-day.html?utm_source=rss&utm_medium=rss&utm_campaign=christmas-fact-of-the-day",
    "excerpt": "Searches for “Christmas gift husband” peak on December 17 every year, while searches for “Christmas gift wife” peak on December 23. Here are many other things Kent Hendricks learned this year. The post Christmas fact of…",
@@ -78,6 +94,14 @@
    "date": "2026-12-31T12:06:55+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+   "link": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+   "excerpt": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
+   "date": "2026-12-31T11:00:00-05:00",
+   "source": "MIT News",
+   "topic": "Tech"
   },
   {
    "title": "Household energy bills forecast to fall in spring - but by just 1%",
@@ -134,6 +158,30 @@
    "date": "2026-12-31T01:52:39+00:00",
    "source": "BBC Business",
    "topic": "Business"
+  },
+  {
+   "title": "How to Build a Spin the Wheel App with HTML, CSS, and JavaScript",
+   "link": "https://www.freecodecamp.org/news/build-a-spin-the-wheel-app-with-html-css-and-javascript/",
+   "excerpt": "A spin-the-wheel picker is one of the most fun and practical front-end projects you can build. People use random wheels for classroom activities, giveaways, team standups, and everyday decisions like",
+   "date": "2026-12-31T00:29:14+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "How to Write to a File in Go and When to Use Each Approach",
+   "link": "https://www.freecodecamp.org/news/how-to-write-to-a-file-in-go-and-when-to-use-each-approach/",
+   "excerpt": "Writing data to a file is a common task in Go applications. You might need to save application logs, export data to CSV, generate reports, or store information for later use. Go provides several ways",
+   "date": "2026-12-31T00:27:16+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
+  },
+  {
+   "title": "How Wearables Detect Signs of Sleep Apnea Using Blood Oxygen and Breathing Rate",
+   "link": "https://www.freecodecamp.org/news/wearables-detect-sleep-apnea/",
+   "excerpt": "Sleep is often the one time in a day when your body can actually take a break. You lie down, close your eyes, and let the tiredness take over. Your breathing continues in the background and you probab",
+   "date": "2026-12-31T00:26:27+00:00",
+   "source": "freeCodeCamp",
+   "topic": "Tech"
   },
   {
    "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
@@ -232,14 +280,6 @@
    "topic": "Economy"
   },
   {
-   "title": "India's biggest corporate feuds that went public in 2026",
-   "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
-   "date": "2026-12-30T01:40:10+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "Private equity markets in everything",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/private-equity-markets-in-everything.html?utm_source=rss&utm_medium=rss&utm_campaign=private-equity-markets-in-everything",
    "excerpt": "The University of Utah is the only team in the postseason that can boast an undefeated record this season. It’s also the only team from an athletic department with a private equity deal. This summer, Utah sold a stake…",
@@ -260,14 +300,6 @@
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-601",
    "excerpt": "1. A visit to the Groypers? 2. Evan’s CWT rankings. 3. On receiving a referral from an AI? 4. The wisdom of Joshua Saxe. 5. Chicago taxi medallion price over time. 6. Hidden worlds in Basquiat paintings (NYT). The post…",
    "date": "2026-12-29T17:17:10+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "AI and the Pipeline of Experts",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-and-the-pipeline-of-experts.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-and-the-pipeline-of-experts",
-   "excerpt": "A common concern is that artificial intelligence displaces the junior work through which young workers become experts. We show that, in a model of vintage human capital in which experience is specific to a technology…",
-   "date": "2026-12-29T07:49:29+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
   },
@@ -416,14 +448,6 @@
    "topic": "Tech"
   },
   {
-   "title": "MIT in the media: 2026 in review",
-   "link": "https://news.mit.edu/2026/mit-media-review-1222",
-   "excerpt": "Faculty, researchers, students, alumni, and staff highlighted the importance of curiosity-driven science in media appearances throughout the year.",
-   "date": "2026-12-22T09:00:00-05:00",
-   "source": "MIT News",
-   "topic": "Tech"
-  },
-  {
    "title": "How to Build a Typosquatting Checker for Your Domain in Python",
    "link": "https://www.freecodecamp.org/news/build-a-typosquatting-checker-in-python/",
    "excerpt": "In May 2026, the FBI published a list of 36 fake domains made to look like the official FIFA World Cup sites. Some used a different ending, like fifa.click. Others added a word, like jobs-fifa.com. If",
@@ -446,30 +470,6 @@
    "date": "2026-12-21T16:25:56+00:00",
    "source": "Quanta Magazine",
    "topic": "Math & Science"
-  },
-  {
-   "title": "How to Add Picture-in-Picture to a Flutter Video Call on Android and iOS",
-   "link": "https://www.freecodecamp.org/news/how-to-add-picture-in-picture-to-a-flutter-video-call-on-android-and-ios/",
-   "excerpt": "Picture-in-picture (PiP) lets users keep watching a video call in a small floating window when they switch to another app. It's a modern feature that people have come to expect in any Android or iOS a",
-   "date": "2026-12-21T02:41:09+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
-   "title": "Socket.IO From Fundamentals to Production: Build Scalable Real-Time Systems with Node.js",
-   "link": "https://www.freecodecamp.org/news/socket-io-handbook-build-scalable-real-time-systems-with-node-js/",
-   "excerpt": "Modern apps aren't limited to the traditional request-response model anymore. Users expect updates to appear right away, without refreshing the page or asking the server over and over again for new da",
-   "date": "2026-12-18T21:54:09+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
-  },
-  {
-   "title": "Build a Multi-Layered Security Architecture for Enterprise Web Apps Using ASP.NET Core",
-   "link": "https://www.freecodecamp.org/news/multi-layered-security-in-aspnet-core/",
-   "excerpt": "In this article, you'll learn how to build a secure enterprise web application using ASP.NET Core with authentication, authorization, input validation, database security, and monitoring. I'll explain",
-   "date": "2026-12-18T21:52:14+00:00",
-   "source": "freeCodeCamp",
-   "topic": "Tech"
   },
   {
    "title": "Why Does Nature Rhyme?",
