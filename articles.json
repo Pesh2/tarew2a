@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:10:17.591480+00:00",
+ "updated": "2027-01-01T05:00:25.750159+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -48,8 +48,8 @@
   },
   {
    "source": "Brookings",
-   "ok": false,
-   "error": "undefined entity: line 57, column 0"
+   "ok": true,
+   "count": 0
   },
   {
    "source": "Federal Reserve",
@@ -63,6 +63,54 @@
   }
  ],
  "articles": [
+  {
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "date": "2027-01-01T04:10:27+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Will I get the £100 energy payment and when will I receive it?",
+   "link": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Here is what you need to know about the payment that millions will receive from January.",
+   "date": "2027-01-01T01:36:19+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Four things to consider as energy prices soar",
+   "link": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+   "date": "2027-01-01T01:34:37+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "2026 math and physics news?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/2026-math-and-physics-news.html?utm_source=rss&utm_medium=rss&utm_campaign=2026-math-and-physics-news",
+   "excerpt": "1. The chance that Einstein’s general theory implies determinism has fallen. And a bit more, still not verified but we are talking “p” here. Here is one assessment. And an explanation? And a further interpretation. And…",
+   "date": "2027-01-01T00:51:42+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
+   "link": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+   "date": "2027-01-01T00:15:13+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "Energy bills rise for millions as new price cap kicks in",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+   "date": "2027-01-01T00:03:35+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
   {
    "title": "Thursday assorted links",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-584.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-584",
@@ -184,14 +232,6 @@
    "topic": "Tech"
   },
   {
-   "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-   "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Questions are being raised about Britain's energy security and the system's increasing cost.",
-   "date": "2026-12-31T00:07:05+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "EV Arts Patronage Tranche update",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/ev-arts-patronage-tranche-update.html?utm_source=rss&utm_medium=rss&utm_campaign=ev-arts-patronage-tranche-update",
    "excerpt": "This tranche started with the original award to Helen DeWitt. We have now made several other awards for a range of projects. Here is a complete list. With thanks to Patrick Collison for supporting this tranche. Ned…",
@@ -224,22 +264,6 @@
    "topic": "Economy"
   },
   {
-   "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-   "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-   "date": "2026-12-30T16:27:31+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
-   "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-   "link": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-   "date": "2026-12-30T15:32:19+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "AI is Coming for Economics in 2027 (feat Alex Tabarrok)",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-is-coming-for-economics-in-2027-feat-alex-tabarrok.html?utm_source=rss&utm_medium=rss&utm_campaign=ai-is-coming-for-economics-in-2027-feat-alex-tabarrok",
    "excerpt": "Aniket Panjwani, an economist, software engineer, and AI expert, has a very good video on how AI is changing the practice and future of economics research. The video uses an interview with me as a starting point. There…",
@@ -248,28 +272,12 @@
    "topic": "Economy"
   },
   {
-   "title": "Google says cutting-edge AI code stolen in Christmas hack",
-   "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-   "date": "2026-12-30T10:47:35+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "What to Expect in 2027",
    "link": "https://marginalrevolution.com/marginalrevolution/2026/12/what-to-expect-in-2027.html?utm_source=rss&utm_medium=rss&utm_campaign=what-to-expect-in-2027",
    "excerpt": "‘Honestly’ returns with its annual predictions episode. Bari finds out what 2027 will bring with Ross Douthat, Mark Halperin, Suzy Weiss, Aaron MacLean, Tyler Cowen, John McWhorter, and Nellie Bowles. Here is the link.…",
    "date": "2026-12-30T07:18:56+00:00",
    "source": "Marginal Revolution",
    "topic": "Economy"
-  },
-  {
-   "title": "Young people have 'important part' in politics",
-   "link": "https://www.bbc.co.uk/news/articles/cw077zpv8kyko?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Young politicians across the Channel Islands say they want to bring a younger voice into politics.",
-   "date": "2026-12-30T06:38:21+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
   },
   {
    "title": "Come to Armenia",
@@ -293,14 +301,6 @@
    "excerpt": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
    "date": "2026-12-29T19:00:00+00:00",
    "source": "Federal Reserve",
-   "topic": "Economy"
-  },
-  {
-   "title": "Tuesday assorted links",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/tuesday-assorted-links-601.html?utm_source=rss&utm_medium=rss&utm_campaign=tuesday-assorted-links-601",
-   "excerpt": "1. A visit to the Groypers? 2. Evan’s CWT rankings. 3. On receiving a referral from an AI? 4. The wisdom of Joshua Saxe. 5. Chicago taxi medallion price over time. 6. Hidden worlds in Basquiat paintings (NYT). The post…",
-   "date": "2026-12-29T17:17:10+00:00",
-   "source": "Marginal Revolution",
    "topic": "Economy"
   },
   {
