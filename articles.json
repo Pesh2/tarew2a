@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:33:07.572375+00:00",
+ "updated": "2027-01-02T04:34:45.495468+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -63,6 +63,14 @@
   }
  ],
  "articles": [
+  {
+   "title": "Stewart Brand, RIP",
+   "link": "https://marginalrevolution.com/marginalrevolution/2027/01/stewart-brand-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=stewart-brand-rip",
+   "excerpt": "Here is the NYT obituary. Here is my earlier CWT with the great Stewart Brand. The post Stewart Brand, RIP appeared first on Marginal REVOLUTION .",
+   "date": "2027-01-02T02:53:50+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
   {
    "title": "Dan Wang’s yearly letter",
    "link": "https://marginalrevolution.com/marginalrevolution/2027/01/dan-wangs-yearly-letter.html?utm_source=rss&utm_medium=rss&utm_campaign=dan-wangs-yearly-letter",
@@ -278,14 +286,6 @@
    "date": "2026-12-31T00:26:27+00:00",
    "source": "freeCodeCamp",
    "topic": "Tech"
-  },
-  {
-   "title": "EV Arts Patronage Tranche update",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/ev-arts-patronage-tranche-update.html?utm_source=rss&utm_medium=rss&utm_campaign=ev-arts-patronage-tranche-update",
-   "excerpt": "This tranche started with the original award to Helen DeWitt. We have now made several other awards for a range of projects. Here is a complete list. With thanks to Patrick Collison for supporting this tranche. Ned…",
-   "date": "2026-12-30T22:04:42+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
