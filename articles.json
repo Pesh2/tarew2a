@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T04:34:45.495468+00:00",
+ "updated": "2027-01-02T12:55:15.689467+00:00",
  "status": [
   {
    "source": "Quanta Magazine",
@@ -63,6 +63,30 @@
   }
  ],
  "articles": [
+  {
+   "title": "Middle East conflict could tip world closer to recession, economist warns",
+   "link": "https://www.bbc.co.uk/news/articles/cmwyywkxe011o?at_medium=RSS&at_campaign=rss",
+   "excerpt": "Higher energy costs and mortgage rates are \"almost inevitable\" if the latest escalation between the US, Israel, and Iran continues, Professor Mohamed El-Erian says.",
+   "date": "2027-01-02T10:51:56+00:00",
+   "source": "BBC Business",
+   "topic": "Business"
+  },
+  {
+   "title": "John Burn-Murdoch on mental health",
+   "link": "https://marginalrevolution.com/marginalrevolution/2027/01/john-burn-murdoch-on-mental-health.html?utm_source=rss&utm_medium=rss&utm_campaign=john-burn-murdoch-on-mental-health",
+   "excerpt": "Last month I wrote about promising signs that youth mental health may be improving after a decade of deterioration. Having pored over hundreds of measures of youth wellbeing in dozens of countries, and spoken to experts…",
+   "date": "2027-01-02T08:12:47+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
+  {
+   "title": "Will mathematical economics (“theory”) just die?",
+   "link": "https://marginalrevolution.com/marginalrevolution/2027/01/will-mathematical-economics-theory-just-die.html?utm_source=rss&utm_medium=rss&utm_campaign=will-mathematical-economics-theory-just-die",
+   "excerpt": "My impression is yes. With AI, we now have the ability to solve a large number of problems in math, and presumably in “economic theory” as well. But is there any outstanding problem in “theory” that people really care…",
+   "date": "2027-01-02T05:32:16+00:00",
+   "source": "Marginal Revolution",
+   "topic": "Economy"
+  },
   {
    "title": "Stewart Brand, RIP",
    "link": "https://marginalrevolution.com/marginalrevolution/2027/01/stewart-brand-rip.html?utm_source=rss&utm_medium=rss&utm_campaign=stewart-brand-rip",
@@ -168,14 +192,6 @@
    "topic": "Business"
   },
   {
-   "title": "Could you be entitled to a £100 energy payment?",
-   "link": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
-   "excerpt": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite…",
-   "date": "2027-01-01T06:18:08+00:00",
-   "source": "BBC Business",
-   "topic": "Business"
-  },
-  {
    "title": "What will 2027 be like?",
    "link": "https://marginalrevolution.com/marginalrevolution/2027/01/what-will-2027-be-like.html?utm_source=rss&utm_medium=rss&utm_campaign=what-will-2027-be-like",
    "excerpt": "I am more skeptical about progress in robotics than many people I know, but I pass along this new Tesla video in any case: Happy New Year! I do wish such videos came with price tags attached, but that is just the…",
@@ -246,22 +262,6 @@
    "date": "2026-12-31T09:21:59+00:00",
    "source": "BBC Business",
    "topic": "Business"
-  },
-  {
-   "title": "Myths, Morals, and Movies",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/myths-morals-and-movies.html?utm_source=rss&utm_medium=rss&utm_campaign=myths-morals-and-movies",
-   "excerpt": "From the most recent American Economic Review: Why are certain movies more successful in some markets than others? Are the entertainment products we consume reflective of our core beliefs? To answer these questions, we…",
-   "date": "2026-12-31T08:33:09+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
-  },
-  {
-   "title": "Arthur Jafa and Tyler Cowen in conversation",
-   "link": "https://marginalrevolution.com/marginalrevolution/2026/12/arthur-jafa-and-tyler-cowen-in-conversation.html?utm_source=rss&utm_medium=rss&utm_campaign=arthur-jafa-and-tyler-cowen-in-conversation",
-   "excerpt": "Yes, Arthur Jafa the famous artist. As a fan of CWT he requested me as his interviewer for a session at The New Museum, to accompany his major exhibit there. Please do note that several times Arthur deploys a word that…",
-   "date": "2026-12-31T06:13:46+00:00",
-   "source": "Marginal Revolution",
-   "topic": "Economy"
   },
   {
    "title": "How to Build a Spin the Wheel App with HTML, CSS, and JavaScript",
